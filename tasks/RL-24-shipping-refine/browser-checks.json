@@ -1,0 +1,8 @@
+{
+  "desktop": {"journey_visual_inspection": true, "plane_animation":"rs-airframe-vibration", "wind_animation":"rs-wind-back", "truck_animation":"none", "map_aircraft_preserved":4, "top_progress_present":false, "shortcuts_present":false},
+  "phone_375": {"html_client_width":360,"html_scroll_width":360,"dialog_all_10_results":{"top":10,"height":610,"input_top":87,"input_height":48},"dialog_one_result":{"top":10,"height":610,"input_top":87,"input_height":48},"dialog_zero_results":{"top":10,"height":610,"input_top":87,"input_height":48},"battery_matches_batteries":true,"selection_closes_dialog":true,"selection_updates_hash_and_bottom_progress":true,"heading_after_click":{"outline":"none","box_shadow":"none","user_select":"none","tabindex":null,"font_px":19,"weight":600}},
+  "tablet_768":{"html_client_width":753,"html_scroll_width":753},
+  "constrained_375_by_390":{"dialog_all_10_results":{"top":10,"height":370,"input_top":87},"dialog_one_result":{"top":10,"height":370,"input_top":87},"dialog_zero_results":{"top":10,"height":370,"input_top":87}},
+  "narrow_320":{"root_width":305,"scroll_width":305,"find_button_right":290,"logo_right":138,"visual_header_inspection":true},
+  "limits":"Desktop Chromium frames, including a constrained available-height case. No physical mobile keyboard or OS reduced-motion emulation tested. visualViewport handling is implemented, not claimed device-certified."
+}
