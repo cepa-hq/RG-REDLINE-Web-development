@@ -1,0 +1,9 @@
+{
+  "status": 200,
+  "policy_elements_exact": 58,
+  "noindex": true,
+  "five_static_images": true,
+  "no_inline_svg_motion": true,
+  "desktop_upward_reentry_checks": "6 alternating End/Home after Read policy; no observed crash; not physical Safari",
+  "iPhone_model": "12"
+}
