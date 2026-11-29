@@ -1,0 +1,21 @@
+{
+  "pages": 18,
+  "numbered_policy_sections": 26,
+  "unique_pending_fields": 55,
+  "word_comments": 55,
+  "comment_anchors": 55,
+  "internal_pdf_links": 26,
+  "all_document_paragraphs_present_in_pdf": true,
+  "all_placeholder_fields_present_in_docx_and_pdf": true,
+  "visual_review": "All18 final pages inspected; no clipping,overlap,missing glyphs or broken table rows observed.",
+  "files": {
+    "RG-REDLINE-Privacy-Policy-India.docx": {
+      "bytes": 87419,
+      "sha256": "3a2dc404d0ef36db31d064a58fdb2a7a8ce133c575123ca5fc7331c22fc18ab9"
+    },
+    "RG-REDLINE-Privacy-Policy-India.pdf": {
+      "bytes": 305951,
+      "sha256": "795bc7098fe95d10fc2134078bf2996902c5f7cc645ab1cf2e3714f55e48c7e1"
+    }
+  }
+}
