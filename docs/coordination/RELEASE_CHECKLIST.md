@@ -11,6 +11,10 @@ Use for each website deployment; skip inapplicable items with a reason.
 - [ ] No whole-database replacement without a separately reviewed, authorized migration plan.
 - [ ] Applicable syntax/build, functional and commerce checks passed; unrun tests disclosed.
 - [ ] Desktop/phone/tablet, keyboard and reduced-motion behavior checked.
+- [ ] [Browser stability contract](../website/BROWSER_STABILITY.md) read; static guard run on exact final native HTML candidate; blockers resolved and rendering warnings reviewed against computed styles.
+- [ ] Rapid scrolling down AND up, deep anchor entry, illustration exit/re-entry, back/forward and back-to-top tested; no crash/reload loop.
+- [ ] Real iPhone Safari evidence recorded for new/changed animated graphics or scrolling/compositing behavior; device/OS/browser stated when known. If unavailable, retain draft/preview unless an owner-authorized diagnostic release explicitly records the gap and retest.
+- [ ] Continuous visible motion, correct OS reduced-motion query, finite offscreen scheduling and bounded graphics buffers checked; no on-site pause controls or native SVG timing restarts.
 - [ ] Errors, asset sizes/loading and animation overhead reviewed.
 - [ ] WooCommerce variation/cart/checkout/order/payment behavior checked when affected.
 - [ ] Correct domain/canonicals, robots/noindex, sitemap, icon and metadata checked.
