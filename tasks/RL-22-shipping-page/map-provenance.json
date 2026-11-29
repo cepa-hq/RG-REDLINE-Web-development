@@ -1,0 +1,15 @@
+{
+  "source": "https://github.com/datameet/maps/blob/master/Country/india-composite.geojson",
+  "source_blob_sha": "daa8ab27772cf6618239684f5a67cf83862c567c",
+  "source_sha256": "5e44c39b18aa8fe57267d8018fa4ad4a10eaa3aa4cb7cb7382a1813ef8eb8c53",
+  "source_bytes": 10761294,
+  "source_license": "CC0 as declared in Country/README.md",
+  "license_reference": "https://github.com/datameet/maps/blob/master/Country/README.md",
+  "rendering": "Custom Ramer Douglas Peucker simplification at .025 degrees; source multipolygon retains all80parts. Projection and island inset are presentation adaptations. No state administrative boundaries asserted.",
+  "polygon_count": 80,
+  "main_and_coastal_parts": 17,
+  "andaman_nicobar_parts": 49,
+  "lakshadweep_parts": 14,
+  "svg_bytes": 32516,
+  "points": 2141
+}
