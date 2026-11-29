@@ -6,6 +6,16 @@ Applies to all brand, design, code, WordPress and WooCommerce work coordinated h
 
 REDLINE must always use the **fat/weighted Roun Groun wordmark**. The original thin parent-brand wordmark is prohibited for REDLINE, including previews, header/footer lockups, watermarks, social visuals and packaging. Do not substitute typed text or silently fall back to the thin mark when an asset is unavailable. Preserve the recognisable weighted letterforms and use an appropriate approved colour treatment. Refer to the logo section of docs/brand/BRAND_BRIEF.md; preserve source provenance and distinguish concept conversions from approved production masters.
 
+## Browser stability and continuous motion — owner-confirmed 29 November 2026
+
+Read [BROWSER_STABILITY.md](docs/website/BROWSER_STABILITY.md) before creating or changing a page. The owner confirmed repeated iPhone 12 retests no longer reproduce the [mobile scroll crash](docs/incidents/2026-11-29-mobile-scroll-crash.md), and other pages work. Preserve the accepted safer rendering approach; earlier concepts are not safe implementation templates.
+
+Visible decorative motion remains continuous by default. Do not add on-site pause/resume or motion-disable controls; OS reduced motion and hidden/offscreen efficiency are independent accommodations. This supersedes any older pause-control instruction.
+
+Do not reintroduce native SVG animateMotion, SVG timing restarts on scroll/re-entry, or animated SVG use/filter combinations. Prefer cropped static artwork moved by bounded HTML CSS transform/opacity. Avoid full-page blur/filter/mask layers, unbounded graphics buffers and resize-driven allocation churn. Run `python3 tools/check_page_stability.py PATH_TO_FINAL_NATIVE_HTML`, resolve blockers and review warnings, then perform the stability contract's bidirectional/anchor/re-entry checks. New animated pages require real iPhone Safari evidence; if unavailable, keep them preview/draft unless the owner authorizes a diagnostic release and retest.
+
+Record actual device/browser evidence and scoped rollback. A static pass, desktop Chromium check or these rules do not guarantee all future crashes are impossible, and do not technically intercept WordPress writes.
+
 ## Read and verify
 
 Read README.md, docs/brand/BRAND_BRIEF.md, docs/website/ARCHITECTURE.md and docs/coordination/README.md before work. Inspect the current default branch, active branches, open PRs and open task Issues. When implementation lives elsewhere, inspect that source and its instructions too. Re-read relevant state after a long interruption.
