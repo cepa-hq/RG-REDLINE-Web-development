@@ -1,0 +1,12 @@
+{
+  "before": "bee6dc9fcb914d7bf8c5d5f7ca1d4229077426328ac8727dc966748c45b093b2",
+  "after": "622b0fce9fb68a6fce03a384a529ac3f2bba9810f6aa03e87f11ff3beb63e996",
+  "bytes": 189666,
+  "policy_elements_exact": 58,
+  "static_svg_image_assets": 5,
+  "no_SMIL_or_SVG_timing_APIs": true,
+  "no_asset_filters_or_use_shadow_trees": true,
+  "CSS_cycle_seconds": 14,
+  "correct_reduced_motion_query": true,
+  "device_reported": "iPhone12; iOS unknown"
+}
