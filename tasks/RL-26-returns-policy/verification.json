@@ -1,0 +1,28 @@
+{
+  "pages_total": 7,
+  "customer_policy_pages": 5,
+  "owner_notes_and_sources_pages": 2,
+  "customer_sections": 14,
+  "unique_fill_in_fields": 9,
+  "field_occurrences": 12,
+  "word_review_comments": 19,
+  "commercial_commitment_comments": 7,
+  "word_matches_customer_source": true,
+  "pdf_matches_word_customer_policy": true,
+  "source_links": 10,
+  "all_pages_visually_inspected": true,
+  "layout_findings": "All seven pages inspected. No clipping, overlap, blank pages or missing glyphs; customer pages1-5 and internal notes/pages6-7 clearly separated.",
+  "website_published": false,
+  "files": [
+    {
+      "name": "RG-REDLINE-Returns-and-Refunds-Policy-India.docx",
+      "bytes": 70471,
+      "sha256_before_library_metadata": "aff11e100ca8b708264ec86e3fd460f6fd917a14dee2632fb047313ef1c59837"
+    },
+    {
+      "name": "RG-REDLINE-Returns-and-Refunds-Policy-India.pdf",
+      "bytes": 153746,
+      "sha256_before_library_metadata": "756f4c6bed375c08656323eb8af318222ed3449a3ed6c05332b9a1df1961fb0c"
+    }
+  ]
+}
