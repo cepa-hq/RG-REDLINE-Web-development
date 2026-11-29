@@ -1,0 +1,38 @@
+[
+  {
+    "id": 14,
+    "http_status": 200,
+    "text_exact": true,
+    "noindex": true
+  },
+  {
+    "id": 19,
+    "http_status": 200,
+    "text_exact": true,
+    "noindex": true
+  },
+  {
+    "id": 21,
+    "http_status": 200,
+    "text_exact": true,
+    "noindex": true
+  },
+  {
+    "id": 3,
+    "http_status": 200,
+    "text_exact": true,
+    "noindex": true
+  },
+  {
+    "id": 28,
+    "http_status": 200,
+    "text_exact": true,
+    "noindex": true
+  },
+  {
+    "id": 9,
+    "http_status": 200,
+    "text_exact": true,
+    "noindex": true
+  }
+]
