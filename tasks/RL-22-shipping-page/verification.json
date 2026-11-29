@@ -1,0 +1,30 @@
+{
+  "shipping-native-block.html": {
+    "policy_text_elements": 28,
+    "text_equality": true,
+    "pending_TODOs": 13,
+    "owner_appendix_excluded": true,
+    "unique_ids": true,
+    "internal_anchors_valid": true
+  },
+  "rendered-shipping.html": {
+    "policy_text_elements": 28,
+    "text_equality": true,
+    "pending_TODOs": 13,
+    "owner_appendix_excluded": true,
+    "unique_ids": true,
+    "internal_anchors_valid": true
+  },
+  "release": {
+    "content_sha256": "b39027f2f80c13ffa510308e78940e0d1d7fc6c14fcc6abfcf3327035b342e63",
+    "bytes": 202815,
+    "native_html_blocks": 1,
+    "sections": 10,
+    "no_pause_toggle": true,
+    "external_animation_libraries": 0,
+    "continuous_js_animation_loops": 0,
+    "map_svg_bytes": 32516,
+    "map_polygon_count": 80,
+    "os_reduced_motion_css": true
+  }
+}
