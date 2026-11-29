@@ -1,0 +1,21 @@
+{
+  "id": 28,
+  "title": "Shipping Policy",
+  "content": "<!-- wp:html -->\n<!-- RL22 Shipping Policy draft checkpoint. Page design in progress. -->\n<div id=\"rg-shipping\"><h1>Shipping Policy</h1></div>\n<!-- /wp:html -->",
+  "excerpt": "",
+  "status": "draft",
+  "date": "2026-11-29T12:07:15",
+  "modified": "2026-11-29T12:07:15",
+  "slug": "shipping-policy",
+  "parent": 0,
+  "menu_order": 0,
+  "template": "page-no-title",
+  "author": 2,
+  "link": "https://rg-redline.com/?page_id=28",
+  "meta": {
+    "_themeisle_gutenberg_block_has_review": false,
+    "footnotes": ""
+  },
+  "content_sha256": "ec34c7cfff036c14250cbbc8a8aa2ada077d49fea8f107bb54801d456874f541",
+  "content_bytes": 160
+}
