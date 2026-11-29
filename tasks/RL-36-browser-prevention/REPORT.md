@@ -1,0 +1,11 @@
+# RL-36 — Confirmed incident closure and future-page safeguards
+
+Owner explicitly confirms repeated iPhone12 retests no longer reproduce Returns crash and other REDLINE pages work, and requests logging/prevention in Git.29November2026 India time. Agent codex-redline-prevention; base095c3b135178745e7f762ed114cd5d80c829b4e6; isolated branch agent/codex-redline-prevention/rl-36-prevention.
+
+Scope is repository documentation/static guard only. Recorded acceptance and closed incident Issues32/34 as completed. Earlier source PR33/35 remain independent unmerged checkpoints; they are not merged by this task. No WordPress page, shared live setting, plugin, access control or commerce record changed.
+
+Added incident record separating device observations, partial RL32 mitigation, RL34 final content hash and owner resolution from unproven engine-level cause. New stability contract linked by AGENTS, README and architecture. Release checklist now requires the known-risk source guard, bidirectional/anchor/re-entry and real iPhone Safari evidence, pixel-budget and offscreen scheduling checks. Reconciled the obsolete architecture pause-control sentence with the owner's continuous visible-motion instruction. Existing agent and collaboration rules otherwise preserved.
+
+Added standard-library static checker and12 tests. Known native SVG motion/timing APIs, reduced-motion query typo and motion toggle regressions are blockers; blur/mask/filter/reload declarations are reviewed as warnings to avoid treating overridden legacy CSS as active effects. Final accepted Returns artifact passes blockers and produces two expected legacy-declaration warnings; computed inactive blur/mask states were checked in RL32/RL34. All12 tests pass. Guard is not a Safari emulator, crash proof, CI requirement or WordPress write interceptor; future releases still require recorded device evidence.
+
+Own documentation/guard PR is prepared for default-branch publication as requested, with expected-head merge guard and fresh upstream/blob checks. No earlier agent PR is merged and no repository protection settings are changed. Recovery is revert this task's docs/guard changes without restoring the website. Release/file claims released when publication is confirmed.
