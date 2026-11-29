@@ -29,6 +29,8 @@ Issues are the canonical live task ledger. Documentation, exported code and rele
 
 - [Brand direction](docs/brand/BRAND_BRIEF.md)
 - [Website architecture and page delivery](docs/website/ARCHITECTURE.md)
+- [Browser stability contract and mandatory page checks](docs/website/BROWSER_STABILITY.md)
+- [Resolved mobile scroll incident](docs/incidents/2026-11-29-mobile-scroll-crash.md)
 - [Agent rules](AGENTS.md)
 - [Coordination workflow](docs/coordination/README.md)
 - [Task plan template](docs/coordination/TASK_PLAN_TEMPLATE.md)
