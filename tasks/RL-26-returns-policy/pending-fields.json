@@ -1,0 +1,21 @@
+{
+  "sections": 14,
+  "policy_words": 2038,
+  "unique_fields": 9,
+  "field_occurrences": 12,
+  "commercial_review_comments": 7,
+  "fields": [
+    "[EFFECTIVE DATE]",
+    "[SELLER LEGAL NAME]",
+    "[REGISTERED BUSINESS ADDRESS]",
+    "[CONTACT PAGE URL]",
+    "[RETURNS SUPPORT EMAIL]",
+    "[PAYMENT PROVIDER CREDIT ESTIMATE]",
+    "[CUSTOMER CARE PHONE]",
+    "[GRIEVANCE OFFICER NAME AND DESIGNATION]",
+    "[GRIEVANCE OFFICER EMAIL AND PHONE]"
+  ],
+  "docx_sha256": "aff11e100ca8b708264ec86e3fd460f6fd917a14dee2632fb047313ef1c59837",
+  "draft": true,
+  "website_published": false
+}
