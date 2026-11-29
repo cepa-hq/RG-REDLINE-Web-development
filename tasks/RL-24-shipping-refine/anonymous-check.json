@@ -1,0 +1,11 @@
+{
+  "status": 200,
+  "url": "https://rg-redline.com/shipping-policy/",
+  "robots": [
+    "<meta name='robots' content='noindex, nofollow' />"
+  ],
+  "canonical": [
+    "<link rel=\"canonical\" href=\"https://rg-redline.com/shipping-policy/\" />"
+  ],
+  "script_exact": true
+}
