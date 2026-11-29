@@ -24,6 +24,10 @@ The owner supplied a bold reference earlier (`Banner 8.png`) and reiterated the 
 
 The original thin mark embedded in earlier REDLINE explorations is superseded by this owner decision. This rule does not by itself authorise modifying live WordPress pages or unrelated assets.
 
+## Continuous motion — owner-confirmed 29 November 2026
+
+RG REDLINE decorative motion runs continuously by default. Do not add pause/resume buttons, motion on/off switches, or user-toggle state/logic to any REDLINE page or future preview. The owner explicitly removed the pause-motion concept from the entire website. This supersedes earlier sample controls and any older instruction requiring an on-site pause/stop control. Preserve operating-system reduced-motion accommodations and hidden-tab/offscreen efficiency independently; neither adds an on-site motion switch. Seriousness applies to information and claims; visual interaction may remain expressive, animated and engaging.
+
 ## Proposed design language — starting point, not final approval
 
 - Near-black graphite surfaces; controlled signal red; off-white primary text and legible grey supporting text.
@@ -66,4 +70,5 @@ Do not copy the parent Roun Groun site, catalogue, support contacts, policies, c
 ## Decision record
 
 Future changes must identify the owner instruction, date, responsible task, changed decision and affected assets/pages. Keep proposed and approved work distinguishable.
+
 
