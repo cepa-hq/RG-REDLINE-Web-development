@@ -1,0 +1,17 @@
+{
+  "page_id": 21,
+  "slug": "terms-and-conditions",
+  "template": "page-no-title",
+  "source_docx_sha256": "68ea6f1128611c84b440634bd34388bb0ed8a52601e3d960a25c63502b9ddf7f",
+  "sections": 32,
+  "policy_paragraphs": 142,
+  "pending_occurrences": 26,
+  "pending_distinct": 26,
+  "block_sha256": "516d95aa8899c83d6f58f6a8b390adfef956de269b3a6e29a7e4ed29971efe24",
+  "block_bytes": 165548,
+  "js_sha256": "112dc8ae9774c8f85686251a355a36b447a8ee48d780aab8d519c347afee059c",
+  "font": "Exo 2",
+  "headings": "Brushed Silver #C4C8CD",
+  "no_circuit_canvas": true,
+  "settings_changes": []
+}
