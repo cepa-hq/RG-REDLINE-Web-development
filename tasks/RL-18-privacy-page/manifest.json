@@ -1,0 +1,18 @@
+{
+  "page_id": 3,
+  "slug": "privacy-policy",
+  "template": "page-no-title",
+  "source_docx_sha256": "3a2dc404d0ef36db31d064a58fdb2a7a8ce133c575123ca5fc7331c22fc18ab9",
+  "sections": 26,
+  "policy_text_elements": 134,
+  "pending_fields": 55,
+  "pending_unique": 55,
+  "block_sha256": "71416400fa17ff79170b739805736ed09de41178f334f04964391b68c46543a2",
+  "block_bytes": 213986,
+  "js_sha256": "7818b01e6737cb3aa372184b36e987ffee5b62b0443ee0d685cf75df04227145",
+  "font": "Exo 2",
+  "headings": "Brushed Silver #C4C8CD",
+  "external_libraries": 0,
+  "continuous_js_loops": 0,
+  "settings_changes": []
+}
