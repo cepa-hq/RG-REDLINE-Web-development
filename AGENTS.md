@@ -6,6 +6,10 @@ Applies to all brand, design, code, WordPress and WooCommerce work coordinated h
 
 REDLINE must always use the **fat/weighted Roun Groun wordmark**. The original thin parent-brand wordmark is prohibited for REDLINE, including previews, header/footer lockups, watermarks, social visuals and packaging. Do not substitute typed text or silently fall back to the thin mark when an asset is unavailable. Preserve the recognisable weighted letterforms and use an appropriate approved colour treatment. Refer to the logo section of docs/brand/BRAND_BRIEF.md; preserve source provenance and distinguish concept conversions from approved production masters.
 
+## Continuous motion — owner-confirmed 29 November 2026
+
+RG REDLINE decorative motion runs continuously by default. Do not add pause/resume buttons, motion on/off switches, or user-toggle state/logic to any REDLINE page or future preview. The owner explicitly removed the pause-motion concept from the entire website. This supersedes earlier sample controls and any older instruction requiring an on-site pause/stop control. Preserve operating-system reduced-motion accommodations and hidden-tab/offscreen efficiency independently; neither adds an on-site motion switch. Seriousness applies to information and claims; visual interaction may remain expressive, animated and engaging.
+
 ## Read and verify
 
 Read README.md, docs/brand/BRAND_BRIEF.md, docs/website/ARCHITECTURE.md and docs/coordination/README.md before work. Inspect the current default branch, active branches, open PRs and open task Issues. When implementation lives elsewhere, inspect that source and its instructions too. Re-read relevant state after a long interruption.
@@ -55,4 +59,5 @@ No secrets, personal customer data, private analytics, database dumps or unredac
 ## Limits of these rules
 
 AGENTS.md, Issues and branches coordinate work; they do not technically lock WordPress or enforce reviews. Do not claim branch protection or required status checks are enabled unless verified in GitHub settings. Propose enforcement separately; do not change repository access/security settings under a content task.
+
 
