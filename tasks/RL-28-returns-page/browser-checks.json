@@ -1,0 +1,92 @@
+{
+  "desktop": {
+    "visual_review": true,
+    "font_loaded": true,
+    "horizontal_overflow": false,
+    "package_and_checklist_animation_present": true,
+    "warehouse_tick_dashoffset_seen": 0,
+    "customer_tick_dashoffset_seen": 30,
+    "native_motion_elements": 1,
+    "section14_navigation_hash": "#returns-14",
+    "section14_progress": "100%",
+    "active_nav14_visible": true,
+    "nav_scroll_top": 128,
+    "back_to_top_clicked": true,
+    "robots": "noindex, nofollow"
+  },
+  "phone375": {
+    "document_client_width": 360,
+    "document_scroll_width": 360,
+    "body_font_px": 16,
+    "body_weight": 400,
+    "heading_font_px": 19,
+    "dialog_all14": {
+      "top": 10,
+      "height": 610,
+      "input_top": 87
+    },
+    "dialog_one": {
+      "top": 10,
+      "height": 610,
+      "input_top": 87
+    },
+    "dialog_none": {
+      "top": 10,
+      "height": 610,
+      "input_top": 87
+    },
+    "battery_matches_batteries": true,
+    "selection_closes_dialog": true,
+    "section10_top": 90.78125,
+    "sticky_header_bottom": 73,
+    "section10_progress": "72%",
+    "heading_outline": "none",
+    "heading_shadow": "none",
+    "heading_selection": "none",
+    "heading_tabindex": null
+  },
+  "keyboard_sized375x390": {
+    "all14": {
+      "top": 10,
+      "height": 370,
+      "input_top": 87
+    },
+    "one": {
+      "top": 10,
+      "height": 370,
+      "input_top": 87
+    },
+    "none": {
+      "top": 10,
+      "height": 370,
+      "input_top": 87
+    }
+  },
+  "narrow320": {
+    "client_width": 305,
+    "scroll_width": 305,
+    "button_right": 290,
+    "card_width": 275,
+    "visual_header_review": true
+  },
+  "tablet768": {
+    "client_width": 753,
+    "scroll_width": 753,
+    "body_font_px": 16
+  },
+  "limits": "Desktop Chromium and same-origin srcdoc frames; no physical mobile keyboard/device or OS reduced-motion emulation. Frame history/hash is not asserted because srcdoc has a special URL. Real WordPress preview desktop hash tested. Extension-only metadata log errors are unrelated to page code; no page-script error observed in normal preview. CSS reduced-motion branch inspected statically. Anonymous production checks follow publication.",
+  "published_page": {
+    "url": "https://rg-redline.com/returns-and-refunds/",
+    "all58_policy_elements": true,
+    "14_sections": true,
+    "canonical_correct": true,
+    "noindex_retained": true,
+    "harness_removed": true,
+    "horizontal_overflow": false,
+    "manual_reading_section7": "60%",
+    "manual_End_section14": "100%",
+    "automatic_nav_scroll_to14": 128,
+    "offscreen_scene_suspends": true,
+    "final_live_design_review": true
+  }
+}
