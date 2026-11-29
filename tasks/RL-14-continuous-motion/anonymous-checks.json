@@ -1,0 +1,23 @@
+{
+  "14": {
+    "url": "https://rg-redline.com/",
+    "status": 200,
+    "robots": "noindex, nofollow",
+    "rendered_script_exact": true,
+    "pause_controls": 0
+  },
+  "19": {
+    "url": "https://rg-redline.com/about/",
+    "status": 200,
+    "robots": "noindex, nofollow",
+    "rendered_script_exact": true,
+    "pause_controls": 0
+  },
+  "21": {
+    "url": "https://rg-redline.com/terms-and-conditions/",
+    "status": 200,
+    "robots": "noindex, nofollow",
+    "rendered_script_exact": true,
+    "pause_controls": 0
+  }
+}
