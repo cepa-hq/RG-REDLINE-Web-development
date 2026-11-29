@@ -1,0 +1,14 @@
+{
+  "http_status": 200,
+  "canonical": [
+    "<link rel=\"canonical\" href=\"https://rg-redline.com/terms-and-conditions/\" />"
+  ],
+  "robots": [
+    "<meta name='robots' content='noindex, nofollow' />"
+  ],
+  "policy_text_exact": true,
+  "paragraphs": 142,
+  "rendered_js_exact": true,
+  "todo_comments": 26,
+  "canvas_in_custom_root": false
+}
