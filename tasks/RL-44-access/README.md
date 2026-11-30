@@ -22,11 +22,13 @@ Continuous bounded CSS transform/opacity motion, static SVG, no animation librar
 
 ## Build and checks
 
-`python3 build.py` decodes the unchanged Google PNG source, packages only runtime files into build/rg-redline-access-1.0.0.zip, and writes MANIFEST.json plus candidate-scan.html. ZIP timestamps are deterministic. Source PNG is tracked as google-g.png.base64; the actual PNG is generated into the install package. CSS embeds the approved font. Weighted SVG and official transparent G are unchanged; G source https://developers.google.com/static/identity/images/g-logo.png . Artwork was authored in RL42 from the owner's supplied visual reference.
+`python3 build.py` decodes the unchanged Google PNG source, packages only runtime files into build/rg-redline-access-1.0.2.zip, and writes MANIFEST.json plus candidate-scan.html. ZIP timestamps are deterministic. Source PNG is tracked as google-g.png.base64; the actual PNG is generated into the install package. CSS embeds the approved font. Weighted SVG and official transparent G are unchanged; G source https://developers.google.com/static/identity/images/g-logo.png . Artwork was authored in RL42 from the owner's supplied visual reference.
 
 Backend checks: PHP tests/backend.php (isolated WordPress/Woo doubles),56 assertions pass for native login/nonces/generic errors/role/redirect/registration/recovery/reset/rate limits/exact routes/email URL/form markup. Interface checks: npm install in tests then node --test tests/interface.test.cjs,6 offline jsdom cases pass for native forms, popup lifecycle/focus, server panel navigation, real POST payload/error rendering/password clearing and repeated teardown. Tests use non-real fixtures only. They are not a real WordPress database, email delivery or browser/Safari test.
 
 Final PHP/JS syntax and repository stability guard run before release. Guard scan concatenates the exact runtime CSS, JS artwork/runtime and fixture-rendered form; it is a source guard, not proof of visual layout or physical-device stability. Actual browser, live native authentication/route/cookie and physical iPhone Safari evidence must be recorded separately in DEPLOYMENT.md.
+
+Manager-only `?preview=1` on the full access route exposes a popup preview control without signing the manager out. Panel preview propagation is capability checked on the server. Customers do not receive this control. Version 1.0.2 also sizes the desktop popup artwork host explicitly: centering a flex child had otherwise collapsed its width and clipped the shield.
 
 ## Deployment and recovery
 
