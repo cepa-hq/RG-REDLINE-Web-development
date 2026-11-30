@@ -360,3 +360,6 @@ body.rgra-auth-page{margin:0!important;padding:0!important;background:#070c12!im
 #rg-access-root .success-actions{display:grid;gap:14px}
 #rg-access-root .success-actions a.primary{text-decoration:none}
 @media(max-width:900px){#rg-access-root .login-grid{grid-template-columns:minmax(0,1fr);max-width:480px;padding:0 14px 27px;gap:14px;min-height:0}#rg-access-root .hero{display:block}#rg-access-root .app-head{max-width:480px}#rg-access-root .hero-engine .engine{height:214px}#rg-access-root .hero-engine .engine-rig{transform:translate(-50%,-50%) scale(.62)}}
+
+/* Size the artwork host within the centered desktop flex column. */
+#rg-access-root .popup-aside>div:not(.eyebrow){width:100%;min-width:0}
