@@ -1,8 +1,10 @@
 {
   "google_g": "https://developers.google.com/static/identity/images/g-logo.png",
   "google_button_guidance": "https://developers.google.com/identity/branding-guidelines",
-  "google_font_request": "https://fonts.googleapis.com/css2?family=Google+Sans:wght@500&display=swap&text=Continue%20with%20Google",
-  "google_font_asset": "https://fonts.gstatic.com/l/font?kit=4Ua_rENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RFD48TE63OOYKtrw2IKlitSHKUGVdMOOlXqn9Ajhy&skey=c30756b8cf584a60&v=v76",
   "weighted_wordmark": "RL40/RL38 vector; geometry preserved; owner weighted-only mark",
-  "exo2": "RL40 approved Exo2 embedded asset; unchanged"
+  "exo2": "RL40 approved Exo2 embedded asset; unchanged",
+  "google_mark": "Unchanged transparent RGBA PNG200x204; no white tile, recolouring or filter",
+  "provider_button": "Owner-requested custom dark/cyan concept treatment; Exo2, not a provider approval claim",
+  "shield": "Original code-authored vector composition inspired by owner attachment Example animation.jpg, inspected30Nov2026",
+  "copy_rule": "No motivating/encouraging phrases or account-feature descriptions in login designs; direct authentication wording only"
 }
