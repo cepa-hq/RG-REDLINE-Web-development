@@ -1,0 +1,22 @@
+<?php
+define('ABSPATH',__DIR__.'/');define('MINUTE_IN_SECONDS',60);define('DAY_IN_SECONDS',86400);define('MONTH_IN_SECONDS',2592000);
+$GLOBALS['calls']=array();$GLOBALS['transients']=array();$GLOBALS['filters']=array();$GLOBALS['user']=0;$GLOBALS['force_reset_error']=false;
+class WP_Error{private $codes=array();public function __construct($code='',$message=''){if($code)$this->codes[$code]=$message;}public function add($code,$message){$this->codes[$code]=$message;}public function has_errors(){return !!$this->codes;}public function get_error_code(){return key($this->codes);}public function get_error_message(){return current($this->codes);}}
+class WP_User{public $ID;public $user_login;public function __construct($id=7){$this->ID=$id;$this->user_login='fixture-user';}}
+function add_action(...$args){}function add_filter(...$args){}function add_shortcode(...$args){}function register_activation_hook(...$args){}function register_deactivation_hook(...$args){}
+function home_url($path='/'){return 'https://rg-redline.com'.$path;}function admin_url($path=''){return 'https://rg-redline.com/wp-admin/'.$path;}function plugins_url($path,$file=''){return 'https://rg-redline.com/wp-content/plugins/rg-redline-access/'.$path;}
+function wp_parse_url($value,$part=-1){return parse_url($value,$part);}function wp_unslash($v){return stripslashes($v);}function esc_url_raw($v){return $v;}function esc_url($v){return htmlspecialchars($v,ENT_QUOTES,'UTF-8');}function esc_attr($v){return htmlspecialchars((string)$v,ENT_QUOTES,'UTF-8');}function esc_html($v){return htmlspecialchars((string)$v,ENT_QUOTES,'UTF-8');}
+function sanitize_key($v){return preg_replace('/[^a-z0-9_-]/','',strtolower($v));}function sanitize_email($v){return filter_var($v,FILTER_SANITIZE_EMAIL);}function is_email($v){return filter_var($v,FILTER_VALIDATE_EMAIL);}function absint($v){return abs((int)$v);}function is_wp_error($v){return $v instanceof WP_Error;}function is_ssl(){return true;}function is_user_logged_in(){return !!$GLOBALS['user'];}function current_user_can($cap){return $GLOBALS['user']===1;}
+function wp_verify_nonce($v,$action){return $v==='valid-'.$action;}function wp_nonce_field($action,$name='_wpnonce',$ref=true){echo '<input type="hidden" name="'.esc_attr($name).'" value="valid-'.esc_attr($action).'">';}
+function wp_salt($v){return 'local-fixture-salt-not-a-secret';}function get_transient($k){return $GLOBALS['transients'][$k]??false;}function set_transient($k,$v,$ttl){$GLOBALS['transients'][$k]=$v;}
+function wp_signon($credentials,$ssl){$GLOBALS['calls'][]=array('signon',$credentials,$ssl);return $credentials['user_password']==='fixture-correct-password'?new WP_User():new WP_Error('bad','Private account details must not leak');}
+function wp_set_current_user($id){$GLOBALS['user']=$id;$GLOBALS['calls'][]=array('current_user',$id);}
+function wc_create_new_customer($email,$username,$password,$args){$GLOBALS['calls'][]=array('create',$email,$username,$password,$args);return $email==='duplicate@example.invalid'?new WP_Error('duplicate','Private account email'):9;}
+function wc_set_customer_auth_cookie($id){$GLOBALS['calls'][]=array('customer_cookie',$id);$GLOBALS['user']=$id;}function get_user_by($field,$id){return new WP_User((int)$id);}
+function do_action($hook,...$args){$GLOBALS['calls'][]=array('action',$hook);if($hook==='validate_password_reset'&&$GLOBALS['force_reset_error'])$args[0]->add('blocked','Do not reset');}
+function apply_filters($hook,$value,...$args){return $GLOBALS['filters'][$hook]??$value;}
+function retrieve_password($identity){$GLOBALS['calls'][]=array('recover',$identity);return $identity==='known@example.invalid'?true:new WP_Error('unknown','Private user status');}
+function reset_password($user,$password){$GLOBALS['calls'][]=array('reset',$user->ID,$password);}
+function wc_get_page_permalink($v){return home_url('/my-account/');}function wp_is_mobile(){return false;}function get_option($key,$default=''){return $key==='admin_email'?'fixture@example.invalid':$default;}
+function add_query_arg($a,$b=null,$c=null){if(is_array($a)){$params=$a;$url=$b;}else{$params=array($a=>$b);$url=$c;}return $url.(strpos($url,'?')===false?'?':'&').http_build_query($params);}
+function language_attributes(){echo 'lang="en"';}function bloginfo($v){echo 'UTF-8';}function wp_head(){}function wp_footer(){}function wp_body_open(){}function wp_enqueue_style(...$a){}function wp_enqueue_script(...$a){}function show_admin_bar($v){}function nocache_headers(){}

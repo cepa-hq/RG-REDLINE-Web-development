@@ -1,0 +1,54 @@
+{
+  "files": {
+    "assets/access.css": {
+      "bytes": 90105,
+      "sha256": "2ce33c8b8a6a21adaf5c3fb3c062c092d7a4a1c2df49fd4e5a6e21d16375598e",
+      "git_blob_sha": "38c661537857468f3d65b38c25dcf39a1951c3ba"
+    },
+    "assets/access.js": {
+      "bytes": 9123,
+      "sha256": "fc33c2f85ca6abbee6825052d61d3756cb74a4fa547c3e72681bbea9203897b2",
+      "git_blob_sha": "88675775d723d25078308bbaec65d0f7ef015bfd"
+    },
+    "assets/artwork.js": {
+      "bytes": 10583,
+      "sha256": "b2960f244529e0b8107f61fc65b27b740cbac65846e5d335668b0260d41918d4",
+      "git_blob_sha": "3ca7b089b4e349f26a6271558af2b7ca03a4e2ce"
+    },
+    "assets/google-g.png": {
+      "bytes": 33661,
+      "sha256": "d1ce9c2af0b10a7333abc99bc706f9a6a199e5b65bf3e3009624f076b8638e6a",
+      "git_blob_sha": "cd6d16acd67bbfda71f8252edc769921c5a521a1"
+    },
+    "assets/loader.js": {
+      "bytes": 1484,
+      "sha256": "32a1efba1974c4112cb434cf69fb6c40e1def59ee3e0f68d1264539e40d64a65",
+      "git_blob_sha": "3bf098832751ea14c5366f445d3343fbcd6e5d85"
+    },
+    "assets/weighted-wordmark.svg": {
+      "bytes": 24774,
+      "sha256": "87289fc4675766fb2228af4debc2fb170aa0a10d73ac8c3c7cae5d6f6d16bdcf",
+      "git_blob_sha": "9dec11835cb165b1dcc8e7c49bc3e14369030b11"
+    },
+    "auth-service.php": {
+      "bytes": 6109,
+      "sha256": "dbe765033ee203c6e18609d36a5070ead3beecd884a883f695f5b65f8de50e27",
+      "git_blob_sha": "7ecf48ade52ec06cb267f72a2305aeec1fe8f1a0"
+    },
+    "rg-redline-access.php": {
+      "bytes": 23976,
+      "sha256": "5455253956d97daa170c9369939701846bfdd116e9014fe36921a6953c5b83a9",
+      "git_blob_sha": "f8a21663ff17833a961bf657e6302a3fee14955c"
+    },
+    "woo-login.php": {
+      "bytes": 163,
+      "sha256": "05bf46a8617c33a83b7fd5b68d0cd1050f593afd61b6d2091b760e543499cefa",
+      "git_blob_sha": "b9fdf0cfb245d4c6a391e612e4f2d2ea9634b1dd"
+    }
+  },
+  "zip": {
+    "filename": "rg-redline-access-1.0.2.zip",
+    "bytes": 106004,
+    "sha256": "e75a15b47e6f841af035317646240fdf5530436698b7a9d45d981d9151c66b20"
+  }
+}
