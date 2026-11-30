@@ -49,15 +49,15 @@ body.rgwl-account-endpoint{background:#080c0f;color:#c2ccd2}
 window.RGWishlistConfig={root:'/rgwl-demo/',account:false,nonce:'',limit:200,url:'#wishlist',shop:'https://rg-redline.com/shop/'};
 const demoProducts=Array.from({length:6},(_,i)=>({id:101+i,name:'Demonstration equipment '+String(i+1).padStart(2,'0'),url:'https://rg-redline.com/shop/',image:'https://rg-redline.com/wp-content/plugins/woocommerce/assets/images/placeholder.png',price:'₹'+(1999+i*1250).toLocaleString('en-IN'),price_value:1999+i*1250,stock:i===3?'Currently out of stock':'In stock',in_stock:i!==3,action:i===2?'Choose options':'View equipment'}));
 window.fetch=async(url,options)=>{if(!String(url).includes('/rgwl-demo/'))throw Error('Preview network request blocked');const ids=JSON.parse(options.body).ids;return {ok:true,json:async()=>({products:demoProducts.filter(x=>ids.includes(x.id))})}};
-function demoReset(){for(let i=0;i<6;i++)localStorage.removeItem('rg-redline-wishlist-v1:item:'+(101+i));}
-if(!sessionStorage.getItem('rgwl-demo-started')){demoReset();for(let i=0;i<6;i++)localStorage.setItem('rg-redline-wishlist-v1:item:'+(101+i),String(Date.now()+i));sessionStorage.setItem('rgwl-demo-started','1');}
+function demoReset(){for(let i=0;i<6;i++)localStorage.removeItem('rg-redline-wishlist-demo-v1:item:'+(101+i));}
+if(!sessionStorage.getItem('rgwl-demo-started')){demoReset();for(let i=0;i<6;i++)localStorage.setItem('rg-redline-wishlist-demo-v1:item:'+(101+i),String(Date.now()+i));sessionStorage.setItem('rgwl-demo-started','1');}
 /* REDLINE Wishlist v1. No analytics, third-party requests, timers or DOM dependencies. */
 (function (root, factory) {
   if (typeof module === 'object' && module.exports) module.exports = factory;
   else root.RGWishlistStore = factory;
 })(typeof window === 'undefined' ? this : window, function createStore(options) {
   'use strict';
-  const prefix = 'rg-redline-wishlist-v1:item:';
+  const prefix = 'rg-redline-wishlist-demo-v1:item:';
   const storage = options.storage;
   const request = options.request;
   const account = !!options.account;
@@ -131,7 +131,7 @@ if(!sessionStorage.getItem('rgwl-demo-started')){demoReset();for(let i=0;i<6;i++
         if (account) {
           accept(await request('items', 'POST', { product_id: id, saved }));
           // Notify other account tabs without storing private saved IDs locally.
-          try { storage.setItem('rg-redline-wishlist-account-change', String(Date.now()) + ':' + Math.random()); } catch (_) { /* Optional sync. */ }
+          try { storage.setItem('rg-redline-wishlist-demo-account-change', String(Date.now()) + ':' + Math.random()); } catch (_) { /* Optional sync. */ }
         } else {
           const current = guestSnapshot();
           if (saved && !current.some(x => x.id === id) && current.length >= limit) throw new Error('Your wishlist can hold 200 items. Remove one to make room.');
