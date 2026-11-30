@@ -1,14 +1,14 @@
 {
-  "version": "1.0.0",
+  "version": "1.0.3",
   "files": {
     "rg-redline-wishlist/assets/heart.css": "f16f3348efbedcd50b487d400266dbe9d9047872366cf1e7d5d4b12d70024586",
-    "rg-redline-wishlist/assets/page.css": "0b5b3b39e565ffe610812135b91538d262a8b019833bbc3316642242f42f87ff",
+    "rg-redline-wishlist/assets/page.css": "4f5d3cb2810aac518ca8f443c895b3d7960c57115e83159a6bab8cd2bd39ef60",
     "rg-redline-wishlist/assets/store.js": "369c81e5277d7ee9383b933079dd6ec0d62bbca05c4ccc9821cd239adbc5021f",
-    "rg-redline-wishlist/assets/weighted-wordmark.svg": "498983b90861e15107d145d78742d1cfad6bdc7eee12304f03aee646c1ac140b",
-    "rg-redline-wishlist/assets/wishlist.js": "ec1af18a68e1bc4ec6551ce3040b0ed7fa402741720d54c0c9dd9959f6961910",
-    "rg-redline-wishlist/rg-redline-wishlist.php": "fdd6154e58418dca5124716cdf9ac13fda696184c3e3e93d0546b0ed413bcf96",
+    "rg-redline-wishlist/assets/weighted-wordmark.svg": "87289fc4675766fb2228af4debc2fb170aa0a10d73ac8c3c7cae5d6f6d16bdcf",
+    "rg-redline-wishlist/assets/wishlist.js": "5507be7217cfec76a026f9b84bd8f69558f86ae93d8c00fb267a865a86e007f0",
+    "rg-redline-wishlist/rg-redline-wishlist.php": "ce061fd3515b0510fb2612f10dea8fa0b9ccd177605f6452676bdfe11a1e390b",
     "rg-redline-wishlist/view.php": "c9edca7b90ae83d928fbea3f066ee79de0b21e2ab2e3ed7945726228bdc9fe9d",
     "rg-redline-wishlist/wishlist-store.php": "fd837d60397eec2678960ec9d5c3f4765c6391360d39cdf8d137f75942bf0644"
   },
-  "zip_sha256": "42a0e3de066892037d64160bb6f6e71c603337d35010bdb1c578d819d5154b74"
+  "zip_sha256": "9bcd708ada01c0364ddf3633501e07e64418e66350e29002dde985fa5636b44c"
 }
