@@ -22,9 +22,9 @@ html='<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="vie
 (root/'build/RG-REDLINE-Wishlist-Preview.html').write_text(html)
 # Exact rendered candidate for the stability guard (same view/styles/runtime, no fake catalog).
 (root/'build/wishlist-candidate.html').write_text('<!doctype html><html lang="en"><meta name="viewport" content="width=device-width,initial-scale=1"><style>'+css+'</style>'+body+'<script>'+js+'</script></html>')
-with zipfile.ZipFile(root/'build/rg-redline-wishlist-1.0.0.zip','w',zipfile.ZIP_DEFLATED) as z:
+with zipfile.ZipFile(root/'build/rg-redline-wishlist-1.0.3.zip','w',zipfile.ZIP_DEFLATED) as z:
  for p in sorted(plugin.rglob('*')):
   if p.is_file():z.write(p,p.relative_to(root))
-manifest={'version':'1.0.0','files':{str(p.relative_to(root)):hashlib.sha256(p.read_bytes()).hexdigest() for p in sorted(plugin.rglob('*')) if p.is_file()},'zip_sha256':hashlib.sha256((root/'build/rg-redline-wishlist-1.0.0.zip').read_bytes()).hexdigest()}
+manifest={'version':'1.0.3','files':{str(p.relative_to(root)):hashlib.sha256(p.read_bytes()).hexdigest() for p in sorted(plugin.rglob('*')) if p.is_file()},'zip_sha256':hashlib.sha256((root/'build/rg-redline-wishlist-1.0.3.zip').read_bytes()).hexdigest()}
 (root/'build/manifest.json').write_text(json.dumps(manifest,indent=2)+'\n')
-print('ZIP', (root/'build/rg-redline-wishlist-1.0.0.zip').stat().st_size,'bytes; preview',len(html.encode()),'bytes')
+print('ZIP', (root/'build/rg-redline-wishlist-1.0.3.zip').stat().st_size,'bytes; preview',len(html.encode()),'bytes')
