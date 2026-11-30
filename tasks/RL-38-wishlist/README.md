@@ -4,7 +4,7 @@ A WooCommerce plugin, not a local-storage-only page. New native account endpoint
 
 ## Release state
 
-**Prepared and locally tested; not installed or released yet.** Default is shop-manager/admin preview. The ordinary customer experience does not change until WooCommerce → REDLINE Wishlist → Make wishlist available to all customers is enabled. Obtain desktop Chrome and real iPhone Safari evidence before that release. The repository rule follows the recently resolved mobile scroll crash. There are no published products in the inspected catalog, so no real merchandise or orders were invented for testing.
+**Prepared and locally tested; draft interface preview saved as WordPress page44; plugin not installed or released yet.** Default is shop-manager/admin preview. The ordinary customer experience does not change until WooCommerce → REDLINE Wishlist → Make wishlist available to all customers is enabled. Obtain desktop Chrome and real iPhone Safari evidence before that release. The repository rule follows the recently resolved mobile scroll crash. There are no published products in the inspected catalog, so no real merchandise or orders were invented for testing.
 
 Install `build/rg-redline-wishlist-1.0.0.zip` through WordPress Plugins → Add New → Upload. Requires WooCommerce active, WordPress 6.3+, PHP 7.4+. Activation creates only the plugin table and endpoint rewrite. No core/theme files or account page content are replaced. Use a single release owner; verify the current plugin inventory and account-page hash before installation.
 
@@ -25,6 +25,8 @@ php -l rg-redline-wishlist/rg-redline-wishlist.php
 php -l rg-redline-wishlist/wishlist-store.php
 php -l rg-redline-wishlist/view.php
 php tests/backend.php
+npm ci --prefix tests/interface
+node --test tests/interface.test.cjs
 node --check rg-redline-wishlist/assets/store.js
 node --check rg-redline-wishlist/assets/wishlist.js
 node --test tests/store.test.cjs
@@ -40,3 +42,5 @@ The backend suite uses isolated WP/Woo/database doubles and explicit concurrent-
 First disable customer visibility, or deactivate only `RG REDLINE Wishlist`. Saved rows remain for recovery; do not drop its table as routine rollback. The native account page remains unchanged. Reactivation restores the endpoint. WordPress privacy export/erasure callbacks include account wishlists, and WordPress account deletion removes the associated row. Guest data is browser-local, never telemetry. No third-party service, shareable public list, email or analytics is added.
 
 See [CONTRACT.md](CONTRACT.md) for future agent integration and [CHECKPOINT.md](CHECKPOINT.md) for current status and exact resource scope.
+
+The seven offline DOM tests verify initial count/pressed state, search all/one/none and input identity, sorting, remove/undo, empty state, fixture-storage isolation and safe metadata text rendering. They are not browser layout, Chrome or Safari evidence. Draft preview44 returned HTTP200 with X-Robots-Tag noindex,nofollow; exact saved iframe/source hash was verified. Browser control became unavailable during the ZIP attachment step, before installation.
