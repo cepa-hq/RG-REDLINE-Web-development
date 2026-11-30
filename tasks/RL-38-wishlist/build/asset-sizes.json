@@ -1,0 +1,22 @@
+{
+  "assets/store.js": {
+    "raw": 4672,
+    "gzip": 1748
+  },
+  "assets/wishlist.js": {
+    "raw": 12005,
+    "gzip": 3901
+  },
+  "assets/heart.css": {
+    "raw": 2104,
+    "gzip": 917
+  },
+  "assets/page.css": {
+    "raw": 68544,
+    "gzip": 43406
+  },
+  "assets/weighted-wordmark.svg": {
+    "raw": 24774,
+    "gzip": 7724
+  }
+}

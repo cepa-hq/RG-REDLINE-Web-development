@@ -1,0 +1,26 @@
+const test = require('node:test');
+const assert = require('node:assert/strict');
+const factory = require('../rg-redline-wishlist/assets/store.js');
+class Storage {
+  constructor(){this.data=new Map()}
+  get length(){return this.data.size}
+  key(n){return [...this.data.keys()][n] ?? null}
+  getItem(k){return this.data.get(k) ?? null}
+  setItem(k,v){this.data.set(k,String(v))}
+  removeItem(k){this.data.delete(k)}
+}
+function server(){let ids=[],revision=0,calls=[];return{calls,request:async(path,method,body)=>{calls.push([path,method,body]);if(path==='items'&&method==='GET')return{ids:[...ids],revision};if(path==='merge'){ids=[...new Set([...ids,...body.ids])];revision++}else if(path==='items'){ids=ids.filter(x=>x!==body.product_id);if(body.saved)ids.push(body.product_id);revision++}return{ids:[...ids],revision}},ids:()=>ids}}
+test('guest saves persist on reload and deduplicate',async()=>{const storage=new Storage();const s=factory({storage});await s.set(12,true);await s.set(12,true);const t=factory({storage});await t.init();assert.deepEqual(t.ids(),[12]);await t.set(12,false);assert.deepEqual(t.ids(),[])});
+test('guest tabs do not overwrite different products',async()=>{const storage=new Storage();const a=factory({storage}),b=factory({storage});await Promise.all([a.set(11,true),b.set(22,true)]);await a.refresh();assert.deepEqual(new Set(a.ids()),new Set([11,22]));await b.set(11,false);await a.refresh();assert.deepEqual(a.ids(),[22])});
+test('guest storage failure is reported without claiming persistence',async()=>{const s=factory({storage:{get length(){throw Error('blocked')}}});await assert.rejects(s.set(11,true),/blocked/);assert.deepEqual(s.ids(),[])});
+test('account list merges guest items and clears acknowledged guest records',async()=>{const storage=new Storage(),api=server();const g=factory({storage});await g.set(12,true);const a=factory({storage,account:true,request:api.request});await a.init();assert.deepEqual(a.ids(),[12]);assert.equal(storage.length,0);assert.equal(api.calls.filter(x=>x[0]==='merge').length,1);await a.init();assert.equal(api.calls.filter(x=>x[0]==='merge').length,1)});
+test('failed merge retains all guest data for retry',async()=>{const storage=new Storage(),api=server();await factory({storage}).set(12,true);let fail=true;const a=factory({storage,account:true,request:async(...args)=>{if(args[0]==='merge'&&fail)throw Error('offline');return api.request(...args)}});await assert.rejects(a.init(),/offline/);assert.equal(storage.length,1);fail=false;await a.init();assert.deepEqual(a.ids(),[12]);assert.equal(storage.length,0)});
+test('logout does not expose account IDs in guest storage',async()=>{const storage=new Storage(),api=server();const a=factory({storage,account:true,request:api.request});await a.set(99,true);const guest=factory({storage});await guest.init();assert.deepEqual(guest.ids(),[]);assert(![...storage.data.values()].some(x=>x==='[99]'))});
+test('account access failure never silently becomes guest mode',async()=>{const storage=new Storage();const a=factory({storage,account:true,request:async()=>{throw Error('Sign in again')}});await assert.rejects(a.set(4,true),/Sign in again/);assert.equal(storage.length,0)});
+test('queued desired states finish in click order',async()=>{const api=server();const a=factory({storage:new Storage(),account:true,request:api.request});await Promise.all([a.set(8,true),a.set(8,false),a.set(9,true)]);assert.deepEqual(a.ids(),[9]);assert.deepEqual(api.ids(),[9])});
+test('guest max limit does not evict existing saves',async()=>{const a=factory({storage:new Storage(),limit:2});await a.set(1,true);await a.set(2,true);await assert.rejects(a.set(3,true),/200 items/);assert.deepEqual(new Set(a.ids()),new Set([1,2]))});
+test('invalid IDs and nonboolean states are rejected',async()=>{const a=factory({storage:new Storage()});for(const id of [0,-1,1.5,'12',NaN])await assert.rejects(a.set(id,true),/valid product/);await assert.rejects(a.set(12,'true'),/valid product/)});
+test('public product metadata chunks at 40 and caps list',async()=>{const calls=[];const a=factory({storage:new Storage(),request:async(path,m,body)=>{calls.push(body.ids.length);return{products:body.ids.map(id=>({id}))}}});const data=await a.products(Array.from({length:85},(_,i)=>i+1));assert.deepEqual(calls,[40,40,5]);assert.equal(data.length,85)});
+test('blocked local storage does not prevent account saves',async()=>{const api=server();const a=factory({storage:null,account:true,request:api.request});await a.set(77,true);assert.deepEqual(a.ids(),[77])});
+test('older responses cannot replace a newer account revision',async()=>{let n=0;const a=factory({storage:new Storage(),account:true,request:async()=>++n===1?{ids:[3],revision:5}:{ids:[2],revision:4}});await a.init();await a.refresh();assert.deepEqual(a.ids(),[3])});
+test('guest record changed during merge is retained',async()=>{const storage=new Storage(),api=server();await factory({storage}).set(12,true);const a=factory({storage,account:true,request:async(...args)=>{const data=await api.request(...args);if(args[0]==='merge')storage.setItem('rg-redline-wishlist-v1:item:12','future-change');return data}});await a.init();assert.equal(storage.length,1)});

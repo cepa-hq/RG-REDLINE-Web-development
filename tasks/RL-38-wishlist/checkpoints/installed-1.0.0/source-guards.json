@@ -1,0 +1,17 @@
+{
+  "assets/page.css": {
+    "length": 64538,
+    "fnv": 1766516397,
+    "sha256": "0b5b3b39e565ffe610812135b91538d262a8b019833bbc3316642242f42f87ff"
+  },
+  "assets/weighted-wordmark.svg": {
+    "length": 24744,
+    "fnv": 1712897755,
+    "sha256": "498983b90861e15107d145d78742d1cfad6bdc7eee12304f03aee646c1ac140b"
+  },
+  "rg-redline-wishlist.php": {
+    "length": 15943,
+    "fnv": 1996918935,
+    "sha256": "fdd6154e58418dca5124716cdf9ac13fda696184c3e3e93d0546b0ed413bcf96"
+  }
+}
