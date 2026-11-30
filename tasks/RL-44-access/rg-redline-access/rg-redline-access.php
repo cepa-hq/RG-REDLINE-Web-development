@@ -2,7 +2,7 @@
 /**
  * Plugin Name: RG REDLINE Access
  * Description: ION customer access, registration and recovery with clean routes and native authentication.
- * Version: 1.0.0
+ * Version: 1.0.2
  * Author: CEPA Group
  * Requires at least: 6.3
  * Requires PHP: 7.4
@@ -10,7 +10,7 @@
 defined('ABSPATH') || exit;
 require_once __DIR__.'/auth-service.php';
 final class RGRA_Access {
-    const VERSION='1.0.0';
+    const VERSION='1.0.2';
     private static $stage='login';
     private static $message='';
     private static $error=false;
@@ -190,7 +190,7 @@ final class RGRA_Access {
     public static function popup_root(){if(is_user_logged_in()||self::is_access()!==false)return;?><div id="rg-access-root" class="rgra-root" data-phone="<?php echo wp_is_mobile()?'true':'false'; ?>" data-rgra-access="<?php echo esc_url(self::url()); ?>" data-rgra-logo="<?php echo esc_url(self::asset('weighted-wordmark.svg')); ?>" data-rgra-css="<?php echo esc_url(self::asset('access.css').'?ver='.self::VERSION); ?>" data-rgra-art="<?php echo esc_url(self::asset('artwork.js').'?ver='.self::VERSION); ?>" data-rgra-js="<?php echo esc_url(self::asset('access.js').'?ver='.self::VERSION); ?>"><div class="fallback-shade" hidden></div><dialog class="popup" aria-modal="true"></dialog></div><?php }
     private static function document(){
         self::headers();self::assets();show_admin_bar(false);$stage=self::$stage;
-        ?><!doctype html><html <?php language_attributes(); ?>><head><meta charset="<?php bloginfo('charset'); ?>"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#070c12"><title><?php echo esc_html('Access REDLINE'); ?></title><?php wp_head(); ?></head><body class="rgra-auth-page <?php echo $stage==='complete'&&self::request('interim-login')?'interim-login-success':''; ?>"><?php wp_body_open(); ?><div id="rg-access-root" class="rgra-root" data-phone="<?php echo wp_is_mobile()?'true':'false'; ?>" data-rgra-access="<?php echo esc_url(self::url()); ?>"><div class="viewport"><main class="app"><header class="app-head"><?php echo self::brand(); ?><span class="head-note"><i aria-hidden="true"></i>RG / ACCESS</span></header><div class="login-grid"><div class="hero" aria-hidden="true"><div class="hero-engine"><div data-rgra-art></div></div></div><?php echo self::form('page',$stage); ?></div><footer class="app-foot"><span class="foot-accent">RG REDLINE · CEPA GROUP</span><span>ION / 04</span></footer></main></div><div class="fallback-shade" hidden></div><dialog class="popup" aria-modal="true"></dialog></div><?php wp_footer(); ?></body></html><?php
+        ?><!doctype html><html <?php language_attributes(); ?>><head><meta charset="<?php bloginfo('charset'); ?>"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#070c12"><title><?php echo esc_html('Access REDLINE'); ?></title><?php wp_head(); ?></head><body class="rgra-auth-page <?php echo $stage==='complete'&&self::request('interim-login')?'interim-login-success':''; ?>"><?php wp_body_open(); ?><div id="rg-access-root" class="rgra-root" data-phone="<?php echo wp_is_mobile()?'true':'false'; ?>" data-rgra-access="<?php echo esc_url(self::url()); ?>" data-rgra-preview="<?php echo current_user_can('manage_options')&&self::request('preview')==='1'?'1':'0'; ?>"><div class="viewport"><main class="app"><header class="app-head"><?php echo self::brand(); ?><span class="head-note"><i aria-hidden="true"></i>RG / ACCESS<?php if(current_user_can('manage_options')&&self::request('preview')==='1'): ?><button class="text-action" type="button" data-rgra-open>Preview popup</button><?php endif; ?></span></header><div class="login-grid"><div class="hero" aria-hidden="true"><div class="hero-engine"><div data-rgra-art></div></div></div><?php echo self::form('page',$stage); ?></div><footer class="app-foot"><span class="foot-accent">RG REDLINE · CEPA GROUP</span><span>ION / 04</span></footer></main></div><div class="fallback-shade" hidden></div><dialog class="popup" aria-modal="true"></dialog></div><?php wp_footer(); ?></body></html><?php
     }
 }
 RGRA_Access::init();
