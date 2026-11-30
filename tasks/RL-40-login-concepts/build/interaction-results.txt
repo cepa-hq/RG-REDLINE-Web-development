@@ -1,0 +1,22 @@
+✔ ion: one selected page/form, exact weighted asset and no credential serialization (145.971387ms)
+✔ ion: popup, Escape, reset and return focus (79.478207ms)
+✔ ion: password visibility and preview submission never persist (27.641533ms)
+✔ phase: one selected page/form, exact weighted asset and no credential serialization (36.737007ms)
+✔ phase: popup, Escape, reset and return focus (37.105734ms)
+✔ phase: password visibility and preview submission never persist (26.424151ms)
+✔ vector: one selected page/form, exact weighted asset and no credential serialization (36.015444ms)
+✔ vector: popup, Escape, reset and return focus (44.929832ms)
+✔ vector: password visibility and preview submission never persist (59.985243ms)
+✔ tab keyboard navigation cycles all three designs (19.568859ms)
+✔ modal focus cycles and closes by its button (26.68726ms)
+✔ switching designs and modal open/close do not accumulate stale forms (110.552746ms)
+✔ all active form ids are unique in page and popup (17.691418ms)
+✔ recovery and registration stay inside the preview (13.294286ms)
+ℹ tests 14
+ℹ suites 0
+ℹ pass 14
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1246.744322
