@@ -1,25 +1,27 @@
-# RL42 revision checkpoint — ION / 03
+# RL42 revision checkpoint — ION / 04
 
 - Agent: codex-redline-ion-v2
-- Date: 30 November 2026, Asia/Kolkata
-- Status: standalone concept ready for design review; no live release
+- Date:30 November2026, Asia/Kolkata
+- Status: standalone concept complete, design review; no live release
 - Branch: agent/codex-redline-ion-v2/rl-42-ion-v2
 - Draft PR: https://github.com/cepa-hq/RG-REDLINE-Web-development/pull/43
-- Before commit: d7565db31f0caeb409131b90dea26d90d8e2ee0e
-- Final revision commit: recorded in Issue42 after upload, avoiding self-reference.
-- Authorization: owner explicitly requests reference-inspired cyan shield, Google below credentials/OR with transparent logo and themed surface, and removal of motivational/feature copy.
+- Before:25a7007b2324fa103987f3e59e1df42f6ac4fd05
+- Final after commit: recorded in Issue42 after upload, avoiding self-reference.
+- Authorization: owner requests much higher shield/SVG quality, Create new account fancy button, every-button hover response, improved desktop centering and more continuous motion throughout.
 
-Claim only tasks/RL-42-ion-v2/ revision. Current AGENTS unchanged. App baseline61f8835d873469acca0f64206010e4e98a33935c matched before edits. Open work checked; no overlap. No WordPress/authentication/wishlist/SEO/setting/shared-resource mutation.
+Claim restricted to existing tasks/RL-42-ion-v2/. Current AGENTS unchanged; appa94cd9ec5c27fb89fd72eac8f12ec26fef3fa163 matches before. Open work rechecked; no overlap. No WordPress/authentication/wishlist/shared-setting mutation.
 
-Changes: replace chip/orbit with code-authored metallic shield and eight circuit-connected icon nodes; continuous bounded light pulses. Credentials→Sign in→OR→Google order. Official Google source PNG already transparent; remove only white wrapper, use dark cyan surface and Exo2. Remove all motivational text and feature descriptions from every visible mode. Preserve weighted logo, account form behaviour and popup lifecycle.
+Changes: refined metal shield/bevels, detailed lock and8 redrawn32px glyphs; floating icon pods, rotating arcs,8 routed current packets and stronger illumination. Four continuous card/popup strip lights plus sticky-header current. Once-only decorative light on every button, global hover/focus/press responses and action-specific icon motion. Full-width Create new account button. Centred desktop composition, shield on horizontal midpoint at1400px+; centred launch view, responsive stack at900px. Prior direct copy, Google placement/transparent mark, Exo2/weighted logo and modal lifecycle preserved.
 
 | Check | Actual result | Limit |
 | --- | --- | --- |
-| Offline DOM interactions | 24 pass | No CSS/layout/device assertion |
-| Final runtime syntax | Pass | Not real browser execution |
-| Final source stability guard | No known blocker, all three exports | Not a Safari guarantee |
-| Asset integrity | Weighted wordmark and Google G bytes unchanged | No new production approval |
-| Payload | ~175.5KiB raw /98.8KiB gzip each | Not load/frame timing |
-| Browser / physical device | Unrun | Prior local-file restriction respected; no workaround |
+| Offline DOM suite |25 pass | Not visual CSS/hover/device evidence |
+| Final runtime syntax |Pass | Not browser execution |
+| Final source stability guard |No known blocker on3 exports | Not a Safari guarantee |
+| Asset integrity |Weighted logo and Google G unchanged | No new production approval |
+| Payload |~180.6KiB raw /100.5KiB gzip each | Not measured page speed/frame rate |
+| Visual / physical iPhone Safari |Unrun | Prior local-file browser policy respected without workaround |
 
-Exact final hashes are in MANIFEST.json. No credentials sent/stored; provider actions remain local previews. No site deployment, PR merge, data mutation or global brand-token change. Preserve prior version at the before commit. Scoped rollback: restore only this concept folder after rechecking current work, never website/database restore. Remaining work is owner design review; any live implementation requires a separate resource claim and browser/physical iPhone Safari evidence. Issue42 remains open.
+No animation library, canvas/video/WebGL, native SVG timing, SVG filters, full-page blur/masks or continuous JS rendering. All animated layers are bounded to buttons/edges/artwork. No motion-pause control; OS reduced motion retained. Google/recovery/registration remain local previews; no credentials transmitted/persisted. Exact final artifact hashes in MANIFEST.json.
+
+No deployment/merge, customer-data change or live resource claim. Before remains recoverable at the exact commit above. Rollback only this task folder after fresh ownership checks, never a website/database restore. Ready for owner review; physical iPhone Safari and browser/layout performance validation remain prerequisites to a separately scoped live implementation. Issue42 stays open.
