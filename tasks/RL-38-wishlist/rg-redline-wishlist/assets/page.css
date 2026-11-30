@@ -21,3 +21,38 @@ body.rgwl-account-endpoint{background:#080c0f;color:#c2ccd2}
 @media(max-width:370px){.rgwl{padding:0 14px}.rgwl-grid{grid-template-columns:1fr}.rgwl-card-media{aspect-ratio:1.2}.rgwl h3{min-height:0}.rgwl-back{max-width:80px}.rgwl-hero{padding-top:27px}.rgwl-tools{flex-direction:column}.rgwl-tools>label:first-child,.rgwl-tools>label:last-child{width:100%}}
 @media(prefers-reduced-motion:reduce){.rgwl *,.rgwl *:before,.rgwl *:after{animation:none!important;transition:none!important}}
 @media print{.rgwl-beacon,.rgwl-tools,.rgwl-heart,.rgwl-toast{display:none!important}.rgwl{background:#fff;color:#222;border:0}.rgwl h1,.rgwl h2,.rgwl h3{color:#222}.rgwl-card{break-inside:avoid}}
+/* RL-38: isolate the endpoint from default theme shell and Woo specificity. */
+body.rgwl-account-endpoint .wp-site-blocks>header,body.rgwl-account-endpoint .wp-site-blocks>footer{display:none!important}
+body.rgwl-account-endpoint .wp-site-blocks>main{max-width:1500px!important;width:100%;margin:0 auto!important;padding:24px!important;box-sizing:border-box}
+body.rgwl-account-endpoint .wp-site-blocks>main>.wp-block-group{padding:0!important;margin:0!important;max-width:none!important}
+body.rgwl-account-endpoint .wp-block-post-content{max-width:none!important;margin:0!important}
+body.rgwl-account-endpoint .woocommerce{max-width:none!important;width:100%!important;margin:0!important;padding:0 0 40px!important;box-sizing:border-box}
+body.logged-in.rgwl-account-endpoint .woocommerce{display:grid!important;grid-template-columns:190px minmax(0,1fr);gap:24px;align-items:start}
+body.rgwl-account-endpoint .woocommerce .woocommerce-MyAccount-navigation{float:none!important;width:190px!important;padding:108px 0 0!important}
+body.rgwl-account-endpoint .woocommerce .woocommerce-MyAccount-navigation ul{display:grid;gap:7px;margin:0!important;padding:0!important;list-style:none!important}
+body.rgwl-account-endpoint .woocommerce .woocommerce-MyAccount-navigation li{padding:0!important;margin:0!important;line-height:1.5;border:0!important}
+body.rgwl-account-endpoint .woocommerce .woocommerce-MyAccount-content{float:none!important;width:100%!important;min-width:0}
+body.rgwl-account-endpoint .woocommerce .woocommerce-MyAccount-navigation a{font-size:13px;line-height:1.5;padding:12px 14px;min-height:44px;box-sizing:border-box}
+body.rgwl-account-endpoint .woocommerce form.login{max-width:560px;background:#101b23;border-color:#2a424f;color:#c2ccd2}
+body.rgwl-account-endpoint .woocommerce form.login input.input-text{background:#080e13;color:#d3e8f0;border:1px solid #375568;padding:12px;font:inherit}
+@media(max-width:760px){
+ body.rgwl-account-endpoint .wp-site-blocks>main{padding:12px!important}
+ body.logged-in.rgwl-account-endpoint .woocommerce{grid-template-columns:minmax(0,1fr);gap:12px}
+ body.rgwl-account-endpoint .woocommerce .woocommerce-MyAccount-navigation{width:100%!important;padding:0!important;min-width:0}
+ body.rgwl-account-endpoint .woocommerce .woocommerce-MyAccount-navigation ul{display:flex;gap:6px;padding:3px 3px 8px!important;overflow-x:auto}
+ body.rgwl-account-endpoint .woocommerce .woocommerce-MyAccount-navigation li{flex:none}
+ body.rgwl-account-endpoint .woocommerce .woocommerce-MyAccount-navigation a{font-size:12px;padding:10px 13px}
+}
+/* Woo clearfix pseudo-elements must not become grid cells. */
+body.rgwl-account-endpoint .woocommerce::before,body.rgwl-account-endpoint .woocommerce::after{display:none!important;content:none!important}
+body.logged-in.rgwl-account-endpoint .woocommerce>.woocommerce-MyAccount-navigation{grid-column:1;grid-row:1}
+body.logged-in.rgwl-account-endpoint .woocommerce>.woocommerce-MyAccount-content{grid-column:2;grid-row:1}
+body.logged-in.rgwl-account-endpoint .woocommerce>.woocommerce-notices-wrapper{grid-column:1/-1;grid-row:2}
+@media(max-width:760px){body.logged-in.rgwl-account-endpoint .woocommerce>.woocommerce-MyAccount-content{grid-column:1;grid-row:2}body.logged-in.rgwl-account-endpoint .woocommerce>.woocommerce-notices-wrapper{grid-column:1;grid-row:3}}
+/* Keep phone grids within the reading width and remove inherited inner gutters. */
+body.rgwl-account-endpoint .wp-block-post-content{padding:0!important;box-sizing:border-box}
+.rgwl-hero>*{min-width:0}
+body.rgwl-account-endpoint .woocommerce .woocommerce-MyAccount-navigation ul{scrollbar-width:thin;scrollbar-color:#2c7084 transparent}
+body.rgwl-account-endpoint .woocommerce .woocommerce-MyAccount-navigation ul::-webkit-scrollbar{height:3px}
+body.rgwl-account-endpoint .woocommerce .woocommerce-MyAccount-navigation ul::-webkit-scrollbar-thumb{background:#2c7084;border-radius:5px}
+@media(max-width:760px){.rgwl-hero{grid-template-columns:minmax(0,1fr)}}
