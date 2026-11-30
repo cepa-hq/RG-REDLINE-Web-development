@@ -1,0 +1,12 @@
+{
+  "/my-account/wishlist/": {
+    "status": 200,
+    "wishlist_assets_present": false,
+    "wishlist_view_present": false,
+    "preview_notice": false
+  },
+  "/wp-json/rg-redline-wishlist/v1/items": {
+    "status": 401,
+    "body": "{\"code\":\"rgwl_login\",\"message\":\"Sign in again to access your account wishlist.\",\"data\":{\"status\":401}}"
+  }
+}
