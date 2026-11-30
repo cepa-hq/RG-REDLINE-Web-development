@@ -2,7 +2,7 @@
 /**
  * Plugin Name: RG REDLINE Wishlist
  * Description: Private account wishlists, guest saves and cyan wishlist controls for REDLINE.
- * Version: 1.0.0
+ * Version: 1.0.3
  * Requires at least: 6.3
  * Requires PHP: 7.4
  * Requires Plugins: woocommerce
@@ -12,7 +12,7 @@
 if (!defined('ABSPATH')) { exit; }
 require_once __DIR__ . '/wishlist-store.php';
 final class RG_Redline_Wishlist {
-    const VERSION = '1.0.0';
+    const VERSION = '1.0.3';
     const NS = 'rg-redline-wishlist/v1';
     public static function boot() {
         add_action('init', [__CLASS__, 'endpoint']);
@@ -186,7 +186,7 @@ final class RG_Redline_Wishlist {
     public static function shortcode() { ob_start(); self::render(); return ob_get_clean(); }
     public static function render() {
         if (!self::enabled()) { echo '<p>Your wishlist will be available here soon.</p>'; return; }
-        $logo = plugin_dir_url(__FILE__) . 'assets/weighted-wordmark.svg';
+        $logo = plugin_dir_url(__FILE__) . 'assets/weighted-wordmark.svg?ver=' . self::VERSION;
         $shop = wc_get_page_permalink('shop');
         require __DIR__ . '/view.php';
     }
