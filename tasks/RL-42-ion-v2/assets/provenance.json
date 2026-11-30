@@ -5,6 +5,7 @@
   "exo2": "RL40 approved Exo2 embedded asset; unchanged",
   "google_mark": "Unchanged transparent RGBA PNG200x204; no white tile, recolouring or filter",
   "provider_button": "Owner-requested custom dark/cyan concept treatment; Exo2, not a provider approval claim",
-  "shield": "Original code-authored vector composition inspired by owner attachment Example animation.jpg, inspected30Nov2026",
-  "copy_rule": "No motivating/encouraging phrases or account-feature descriptions in login designs; direct authentication wording only"
+  "shield": "Original code-authored, refined bevel/engraving/fastener/lock vector and32px icon set; composition follows owner Example animation.jpg reference",
+  "copy_rule": "No motivating/encouraging phrases or account-feature descriptions in login designs; direct authentication wording only",
+  "revision": "ION04: explicit Create new account CTA, universal button interactions, four edge strips and expanded bounded CSS motion"
 }
