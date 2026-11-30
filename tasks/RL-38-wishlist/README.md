@@ -4,9 +4,9 @@ A WooCommerce plugin, not a local-storage-only page. New native account endpoint
 
 ## Release state
 
-**Prepared and locally tested; draft interface preview saved as WordPress page44; plugin not installed or released yet.** Default is shop-manager/admin preview. The ordinary customer experience does not change until WooCommerce → REDLINE Wishlist → Make wishlist available to all customers is enabled. Obtain desktop Chrome and real iPhone Safari evidence before that release. The repository rule follows the recently resolved mobile scroll crash. There are no published products in the inspected catalog, so no real merchandise or orders were invented for testing.
+**Installed and active on rg-redline.com as version1.0.3 in managers-only preview.** Native account endpoint verified in desktop Chromium and a375px Chromium frame, with no sideways overflow. Customer visibility remains false pending owner iPhone12 Safari evidence. Real catalog is empty, so real merchandise save-through-hook and cross-device customer checks remain for the first products. Draft interface/lab page44 is separate and remains unpublished. See DEPLOYMENT.md for exact release status and evidence.
 
-Install `build/rg-redline-wishlist-1.0.0.zip` through WordPress Plugins → Add New → Upload. Requires WooCommerce active, WordPress 6.3+, PHP 7.4+. Activation creates only the plugin table and endpoint rewrite. No core/theme files or account page content are replaced. Use a single release owner; verify the current plugin inventory and account-page hash before installation.
+Install `build/rg-redline-wishlist-1.0.3.zip` through WordPress Plugins → Add New → Upload. Requires WooCommerce active, WordPress 6.3+, PHP 7.4+. Activation creates only the plugin table and endpoint rewrite. No core/theme files or account page content are replaced. Use a single release owner; verify the current plugin inventory and account-page hash before installation.
 
 ## Behaviour
 
@@ -25,6 +25,7 @@ php -l rg-redline-wishlist/rg-redline-wishlist.php
 php -l rg-redline-wishlist/wishlist-store.php
 php -l rg-redline-wishlist/view.php
 php tests/backend.php
+python3 -m unittest discover -s tests -p test_assets.py
 npm ci --prefix tests/interface
 node --test tests/interface.test.cjs
 node --check rg-redline-wishlist/assets/store.js
@@ -43,4 +44,4 @@ First disable customer visibility, or deactivate only `RG REDLINE Wishlist`. Sav
 
 See [CONTRACT.md](CONTRACT.md) for future agent integration and [CHECKPOINT.md](CHECKPOINT.md) for current status and exact resource scope.
 
-The seven offline DOM tests verify initial count/pressed state, search all/one/none and input identity, sorting, remove/undo, empty state, fixture-storage isolation and safe metadata text rendering. They are not browser layout, Chrome or Safari evidence. Draft preview44 returned HTTP200 with X-Robots-Tag noindex,nofollow; exact saved iframe/source hash was verified. Browser control became unavailable during the ZIP attachment step, before installation.
+The seven offline DOM tests verify initial count/pressed state, search all/one/none and input identity, sorting, remove/undo, empty state, fixture-storage isolation and safe metadata text rendering. They are not browser layout, Chrome or Safari evidence. Draft preview44 returned HTTP200 with X-Robots-Tag noindex,nofollow; exact saved iframe/source hash was verified. The earlier ZIP attachment blocker was subsequently resolved; installation and scoped live fixes are recorded in DEPLOYMENT.md.
