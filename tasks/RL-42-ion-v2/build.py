@@ -6,7 +6,7 @@ logo='data:image/svg+xml;base64,'+base64.b64encode((root/'assets/weighted-wordma
 google='data:image/png;base64,'+(root/'assets/google-g.png.base64').read_text().strip()
 js=(root/'app.js').read_text().replace('__LOGO_URI__',json.dumps(logo)).replace('__GOOGLE_URI__',json.dumps(google))
 template=(root/'template.html').read_text()
-for key,path in [('FONT','assets/font.css'),('GOOGLE_FONT','assets/google-font.css'),('CSS','style.css')]:
+for key,path in [('FONT','assets/font.css'),('CSS','style.css')]:
     template=template.replace('__'+key+'__',(root/path).read_text())
 template=template.replace('__JS__',js)
 files=[('RG-REDLINE-ION-Premium.html','page','phone'),('ION-Full-Page.html','page','fit'),('ION-Mobile-Popup.html','popup','phone')]
