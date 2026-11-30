@@ -1,6 +1,6 @@
 # RG REDLINE — ION / 04 shield access concept
 
-Owner-requested revision of RL42, 30 November 2026 (Asia/Kolkata). Agent `codex-redline-ion-v2`, branch `agent/codex-redline-ion-v2/rl-42-ion-v2`, draft PR43. Previous shield checkpoint: `25a7007b2324fa103987f3e59e1df42f6ac4fd05`. No live website, WordPress page, account plugin, Google Cloud configuration or authentication behaviour changed.
+Owner-requested revision of RL42, 30 November 2026 (Asia/Kolkata). Agent `codex-redline-ion-v2`, branch `agent/codex-redline-ion-v2/rl-42-ion-v2`, draft PR43. Previous motion checkpoint: `c8d6a8e3fd03d2dbcc3cebc26cc31adf1f14f4da`. No live website, WordPress page, account plugin, Google Cloud configuration or authentication behaviour changed.
 
 Open `build/RG-REDLINE-ION-Premium.html`. Use **Full page / Popup** and **Fit screen / Phone**. `ION-Full-Page.html` starts at fit width; `ION-Mobile-Popup.html` opens the phone dialog. All three exports contain both layouts. Assets are embedded; no server/build step is needed to view them. The ZIP contains all three exports and these notes.
 
@@ -12,7 +12,7 @@ Every actual button is decorated once with an aria-hidden travelling light. Shar
 
 **Create new account** replaces the registration link. It is a full-width framed button with a separate illuminated account-plus icon, inner bevels and an arrow. It retains only the local registration preview action.
 
-All four card/popup edges have independently travelling strip lights; the sticky popup header has its own visible moving edge. Artwork is centred vertically in the desktop composition. At viewport widths1400px and above, the full-page shield itself sits on the horizontal centre line, with the form to the right. Smaller desktop layouts use a centred two-column group;900px and below stack responsively. The popup launch screen uses an explicitly centred artwork/title/button composition. Phone width preview remains selectable.
+All four card/popup edges have independently travelling strip lights; the sticky popup header has its own visible moving edge. Owner clarification: artwork is centred VERTICALLY within the left side of the desktop split layout, with the form on the right. The min-width1400px horizontal-centre override is removed. All other ION04 artwork, animations, buttons, popup and mobile rules are unchanged;900px and below still stack responsively. The popup launch screen uses an explicitly centred artwork/title/button composition. Phone width preview remains selectable.
 
 ## Owner corrections implemented
 
@@ -28,7 +28,7 @@ This is a clearly labelled design preview. Google/recovery/registration display 
 
 The native dialog has a focus-managed fallback, Escape/backdrop/close handling, focus return, a sticky solid header and keyboard viewport height management. Opening focuses Close so the keyboard stays closed initially. Its viewport listeners/content are removed on dismissal. A stale native close event cannot clear a reopened dialog. The form does not change width with keyboard viewport height.
 
-Continuous bounded CSS transform/opacity motion, static SVG artwork. No video, animation library, canvas/WebGL, SVG motion/timing APIs, SVG filters, page-wide blur/masks, JavaScript animation loop or on-site pause control. OS reduced motion is supported. Approximately180.6KiB raw /100.5KiB gzip per export, including all assets. Exact bytes and SHA-256 values are in `MANIFEST.json`. Payload measurements are not device speed/frame-rate evidence.
+Continuous bounded CSS transform/opacity motion, static SVG artwork. No video, animation library, canvas/WebGL, SVG motion/timing APIs, SVG filters, page-wide blur/masks, JavaScript animation loop or on-site pause control. OS reduced motion is supported. Approximately180.0KiB raw /100.4KiB gzip per export, including all assets. Exact bytes and SHA-256 values are in `MANIFEST.json`. Payload measurements are not device speed/frame-rate evidence.
 
 25 offline jsdom checks pass: existing form/modal/responsive lifecycle cases plus credential→OR→Google order, removal of promotional copy in every mode, shield/icon presence, unique SVG IDs and the new registration button action. JS syntax passes. The repository stability guard finds no known blocker in all three final HTML exports. jsdom tests strip CSS and do not verify layout, animation appearance, touch/keyboard position or physical iPhone stability.
 
