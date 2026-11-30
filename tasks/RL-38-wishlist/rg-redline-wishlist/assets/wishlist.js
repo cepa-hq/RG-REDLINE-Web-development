@@ -165,5 +165,13 @@
     mount(root = document) { if (root.querySelector(hearts) || root.matches?.(hearts) || root.querySelector(views)) return start(); return Promise.resolve(); },
     url: config.url,
   });
+  const accountNav = document.querySelector('body.rgwl-account-endpoint .woocommerce-MyAccount-navigation ul');
+  if (accountNav && accountNav.scrollWidth > accountNav.clientWidth) {
+    const active = accountNav.querySelector('.is-active');
+    if (active) {
+      const navRect = accountNav.getBoundingClientRect(), activeRect = active.getBoundingClientRect();
+      accountNav.scrollLeft += activeRect.left - navRect.left - (accountNav.clientWidth - activeRect.width) / 2;
+    }
+  }
   if (document.querySelector(hearts + ',' + views + ',[data-rg-wishlist-count]')) start().catch(() => {});
 })();
