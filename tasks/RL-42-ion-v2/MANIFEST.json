@@ -1,0 +1,17 @@
+{
+  "RG-REDLINE-ION-Premium.html": {
+    "bytes": 184371,
+    "gzip_bytes": 102781,
+    "sha256": "dd45ae788a81678490075e48ec55ed6f00ad40765004320846df6898a6f06240"
+  },
+  "ION-Full-Page.html": {
+    "bytes": 184367,
+    "gzip_bytes": 102780,
+    "sha256": "90f30b4d1e7388ab17545641de768ee28dd9eb8692ff832758bf78700533da03"
+  },
+  "ION-Mobile-Popup.html": {
+    "bytes": 184372,
+    "gzip_bytes": 102783,
+    "sha256": "94bf4c3261acb625c96133bb86f1f97e8191216abb2da081dba7cb5ac90ed3a4"
+  }
+}
