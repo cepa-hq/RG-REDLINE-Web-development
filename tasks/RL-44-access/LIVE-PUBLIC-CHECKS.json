@@ -1,0 +1,196 @@
+{
+  "date": "2026-11-30",
+  "version": "1.0.2",
+  "routes": [
+    {
+      "path": "/access/",
+      "status": 200,
+      "final_url": "https://rg-redline.com/access/",
+      "branded_form": true,
+      "native_login_form": false,
+      "preview_control": false,
+      "noindex": true,
+      "no_store": true
+    },
+    {
+      "path": "/access/register/",
+      "status": 200,
+      "final_url": "https://rg-redline.com/access/register/",
+      "branded_form": true,
+      "native_login_form": false,
+      "preview_control": false,
+      "noindex": true,
+      "no_store": true
+    },
+    {
+      "path": "/access/recover/",
+      "status": 200,
+      "final_url": "https://rg-redline.com/access/recover/",
+      "branded_form": true,
+      "native_login_form": false,
+      "preview_control": false,
+      "noindex": true,
+      "no_store": true
+    },
+    {
+      "path": "/wp-login.php",
+      "status": 200,
+      "final_url": "https://rg-redline.com/access/",
+      "branded_form": true,
+      "native_login_form": false,
+      "preview_control": false,
+      "noindex": true,
+      "no_store": true
+    },
+    {
+      "path": "/wp-login.php?action=register",
+      "status": 200,
+      "final_url": "https://rg-redline.com/access/register/",
+      "branded_form": true,
+      "native_login_form": false,
+      "preview_control": false,
+      "noindex": true,
+      "no_store": true
+    },
+    {
+      "path": "/wp-login.php?action=lostpassword",
+      "status": 200,
+      "final_url": "https://rg-redline.com/access/recover/",
+      "branded_form": true,
+      "native_login_form": false,
+      "preview_control": false,
+      "noindex": true,
+      "no_store": true
+    },
+    {
+      "path": "/my-account/",
+      "status": 200,
+      "final_url": "https://rg-redline.com/access/?redirect_to=https://rg-redline.com/my-account/",
+      "branded_form": true,
+      "native_login_form": false,
+      "preview_control": false,
+      "noindex": true,
+      "no_store": true
+    },
+    {
+      "path": "/my-account/wishlist/",
+      "status": 200,
+      "final_url": "https://rg-redline.com/access/?redirect_to=https://rg-redline.com/my-account/wishlist/",
+      "branded_form": true,
+      "native_login_form": false,
+      "preview_control": false,
+      "noindex": true,
+      "no_store": true
+    },
+    {
+      "path": "/wp-admin/",
+      "status": 200,
+      "final_url": "https://rg-redline.com/access/?redirect_to=https://rg-redline.com/wp-admin/&reauth=1",
+      "branded_form": true,
+      "native_login_form": false,
+      "preview_control": false,
+      "noindex": true,
+      "no_store": true
+    },
+    {
+      "path": "/access/reset/?key=invalid&login=invalid",
+      "status": 200,
+      "final_url": "https://rg-redline.com/access/reset/?key=invalid&login=invalid",
+      "branded_form": true,
+      "native_login_form": false,
+      "preview_control": false,
+      "noindex": true,
+      "no_store": true
+    },
+    {
+      "path": "/access/?panel=1",
+      "status": 200,
+      "final_url": "https://rg-redline.com/access/?panel=1",
+      "branded_form": true,
+      "native_login_form": false,
+      "preview_control": false,
+      "noindex": true,
+      "no_store": true
+    },
+    {
+      "path": "/",
+      "status": 200,
+      "final_url": "https://rg-redline.com/",
+      "branded_form": false,
+      "native_login_form": false,
+      "preview_control": false,
+      "noindex": true,
+      "no_store": false
+    }
+  ],
+  "assets": [
+    {
+      "path": "assets/access.css",
+      "status": 200,
+      "sha256": "2ce33c8b8a6a21adaf5c3fb3c062c092d7a4a1c2df49fd4e5a6e21d16375598e",
+      "matches_build": true,
+      "content_type": "text/css",
+      "bytes": 90105,
+      "image_pixels_match": false
+    },
+    {
+      "path": "assets/access.js",
+      "status": 200,
+      "sha256": "fc33c2f85ca6abbee6825052d61d3756cb74a4fa547c3e72681bbea9203897b2",
+      "matches_build": true,
+      "content_type": "application/x-javascript",
+      "bytes": 9123,
+      "image_pixels_match": false
+    },
+    {
+      "path": "assets/artwork.js",
+      "status": 200,
+      "sha256": "b2960f244529e0b8107f61fc65b27b740cbac65846e5d335668b0260d41918d4",
+      "matches_build": true,
+      "content_type": "application/x-javascript",
+      "bytes": 10583,
+      "image_pixels_match": false
+    },
+    {
+      "path": "assets/google-g.png",
+      "status": 200,
+      "sha256": "c5aa43bbd0023a660a1fb578e1eac03264013a466fb2e0b3d342120e75b8e3a3",
+      "matches_build": false,
+      "content_type": "image/png",
+      "bytes": 27082,
+      "image_pixels_match": true,
+      "pixel_sha256": "91d007cf2f831f33a98adea2e3dd05d39e15a5ddee668701b8e657f5de304e51"
+    },
+    {
+      "path": "assets/loader.js",
+      "status": 200,
+      "sha256": "32a1efba1974c4112cb434cf69fb6c40e1def59ee3e0f68d1264539e40d64a65",
+      "matches_build": true,
+      "content_type": "application/x-javascript",
+      "bytes": 1484,
+      "image_pixels_match": false
+    },
+    {
+      "path": "assets/weighted-wordmark.svg",
+      "status": 200,
+      "sha256": "87289fc4675766fb2228af4debc2fb170aa0a10d73ac8c3c7cae5d6f6d16bdcf",
+      "matches_build": true,
+      "content_type": "image/svg+xml",
+      "bytes": 24774,
+      "image_pixels_match": false
+    }
+  ],
+  "probe_cookie_flags": [
+    {
+      "name": "rgra_probe",
+      "secure": true,
+      "http_only": true,
+      "same_site": "Lax"
+    }
+  ],
+  "invalid_nonce_post": {
+    "status": 403,
+    "branded_error": true
+  },
+  "limits": "Anonymous HTTP only; no real sign-in, signup, reset email or physical Safari test."
+}
