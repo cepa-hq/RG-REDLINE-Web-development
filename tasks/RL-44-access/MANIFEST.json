@@ -1,14 +1,14 @@
 {
   "files": {
     "assets/access.css": {
-      "bytes": 89964,
-      "sha256": "bb59e8749b991cc2d919904667ecc16cabb77b3c76fadd56c8c0ad0c75a1dc01",
-      "git_blob_sha": "0d26901565e6ded48af990110cbbb027524ab671"
+      "bytes": 90105,
+      "sha256": "2ce33c8b8a6a21adaf5c3fb3c062c092d7a4a1c2df49fd4e5a6e21d16375598e",
+      "git_blob_sha": "38c661537857468f3d65b38c25dcf39a1951c3ba"
     },
     "assets/access.js": {
-      "bytes": 9053,
-      "sha256": "a13f77dbc157e6d34dc65242b7bb6fe58ca7dd358b9967a822ddd8897cfa203d",
-      "git_blob_sha": "ef143025cfeb367e9b64c0c57075c50e22f4c3f4"
+      "bytes": 9123,
+      "sha256": "fc33c2f85ca6abbee6825052d61d3756cb74a4fa547c3e72681bbea9203897b2",
+      "git_blob_sha": "88675775d723d25078308bbaec65d0f7ef015bfd"
     },
     "assets/artwork.js": {
       "bytes": 10583,
@@ -36,9 +36,9 @@
       "git_blob_sha": "7ecf48ade52ec06cb267f72a2305aeec1fe8f1a0"
     },
     "rg-redline-access.php": {
-      "bytes": 23692,
-      "sha256": "e8ed0906a32733b861ee725bae038e3cef5d6400c994ca43c7b96c466465ca2a",
-      "git_blob_sha": "240889ad848cb80b1a434b7d2b3ee6d59f37fc2b"
+      "bytes": 23976,
+      "sha256": "5455253956d97daa170c9369939701846bfdd116e9014fe36921a6953c5b83a9",
+      "git_blob_sha": "f8a21663ff17833a961bf657e6302a3fee14955c"
     },
     "woo-login.php": {
       "bytes": 163,
@@ -47,8 +47,8 @@
     }
   },
   "zip": {
-    "filename": "rg-redline-access-1.0.0.zip",
-    "bytes": 105867,
-    "sha256": "78f917f73ba21f69d5a526f1a325d4ccac8e1aadb21a0a6cf444420785e5b061"
+    "filename": "rg-redline-access-1.0.2.zip",
+    "bytes": 106004,
+    "sha256": "e75a15b47e6f841af035317646240fdf5530436698b7a9d45d981d9151c66b20"
   }
 }
