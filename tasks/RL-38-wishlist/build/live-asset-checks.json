@@ -1,0 +1,17 @@
+{
+  "assets/page.css": {
+    "status": 200,
+    "matches_local": true,
+    "sha256": "4f5d3cb2810aac518ca8f443c895b3d7960c57115e83159a6bab8cd2bd39ef60"
+  },
+  "assets/weighted-wordmark.svg": {
+    "status": 200,
+    "matches_local": true,
+    "sha256": "87289fc4675766fb2228af4debc2fb170aa0a10d73ac8c3c7cae5d6f6d16bdcf"
+  },
+  "assets/wishlist.js": {
+    "status": 200,
+    "matches_local": true,
+    "sha256": "5507be7217cfec76a026f9b84bd8f69558f86ae93d8c00fb267a865a86e007f0"
+  }
+}
