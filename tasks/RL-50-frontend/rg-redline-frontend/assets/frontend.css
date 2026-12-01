@@ -89,6 +89,14 @@ body.rgf-standard .wc-block-components-drawer__screen-overlay { background:#0309
 body.rgf-standard .wc-block-mini-cart__template-part { color:#d4e1e8; }
 body.rgf-standard .wc-block-components-product-name { color:#d4e1e8; }
 body.rgf-standard .wp-block-separator { border-color:#29414d; }
+body.rgf-standard.search .wp-block-post-template { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:20px; }
+body.rgf-standard.search .wp-block-post-template>li { margin:0; padding:26px; border:1px solid #29414d; border-radius:7px; background:linear-gradient(120deg,#11212b,#0d171e); }
+body.rgf-standard.search .wp-block-post-template>li>.wp-block-group { padding:0!important; }
+body.rgf-standard.search .wp-block-post-title { font-size:26px; line-height:1.25; margin:0 0 18px; }
+body.rgf-standard.search .wp-block-post-title a { text-decoration:none; }
+body.rgf-standard.search .rgf-search-link { margin:0; }
+body.rgf-standard.search .rgf-search-link a { display:inline-flex; align-items:center; gap:15px; min-height:44px; color:#78dce7; font-size:12px; text-decoration:none; }
+body.rgf-standard.search .wp-block-post-date { color:#7d9dab; font-size:11px; }
 @media(max-width:900px) {
   .rgf-header-inner { gap:20px; padding:20px 25px; }
   .rgf-links { gap:20px; }
@@ -117,6 +125,7 @@ body.rgf-standard .wp-block-separator { border-color:#29414d; }
   .rgf-checkout-label { display:none; }
   .rgf-account-link { font-size:11px; gap:6px; }
   body.rgf-standard .wc-block-cart__sidebar,body.rgf-standard .wc-block-checkout__sidebar { padding:20px; }
+  body.rgf-standard.search .wp-block-post-template { grid-template-columns:1fr; }
 }
 @media(max-width:360px) {
   .rgf-header-inner { padding-inline:15px; }

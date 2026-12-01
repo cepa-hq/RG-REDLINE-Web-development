@@ -19,6 +19,7 @@ final class RG_Redline_Frontend {
         add_action('template_redirect', [__CLASS__, 'prepare'], -110);
         add_filter('the_generator', [__CLASS__, 'generator'], PHP_INT_MAX);
         add_filter('render_block_core/template-part', [__CLASS__, 'part'], 100, 2);
+        add_filter('render_block_core/post-content', [__CLASS__, 'search_result'], 100, 3);
         add_filter('body_class', [__CLASS__, 'body']);
         add_action('wp_enqueue_scripts', [__CLASS__, 'assets'], 120);
         add_filter('gettext', [__CLASS__, 'copy'], 20, 3);
@@ -127,6 +128,14 @@ final class RG_Redline_Frontend {
         if ($original === 'Great things are on the horizon') { return 'Equipment catalogue.'; }
         if ($original === 'Something big is brewing! Our store is in the works and will be launching soon!') { return 'The equipment catalogue is being prepared. Your REDLINE account remains available.'; }
         return $translation;
+    }
+    public static function search_result($html, $block, $instance) {
+        if (is_admin() || !is_search()) { return $html; }
+        // The stock search template embeds complete native HTML pages, including their scripts/styles.
+        // Keep native result titles/query/pagination, and link to the actual document instead.
+        $id = isset($instance->context['postId']) ? (int) $instance->context['postId'] : 0;
+        $url = $id ? get_permalink($id) : '';
+        return $url ? '<p class="rgf-search-link"><a href="' . esc_url($url) . '">View page ' . self::icon('arrow') . '</a></p>' : '';
     }
 }
 RG_Redline_Frontend::boot();

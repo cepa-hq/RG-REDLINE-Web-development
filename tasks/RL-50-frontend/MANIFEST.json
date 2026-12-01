@@ -6,8 +6,8 @@
       "sha256": "1045e99581676c59f55f2921fca0c6fb5f5951279e2a8441b70f36ca56751a56"
     },
     "assets/frontend.css": {
-      "bytes": 13161,
-      "sha256": "95ef2ce1d9cb14fa49d4f196a8876488d0f873fc1fd5681ba192522dad9b888b"
+      "bytes": 14117,
+      "sha256": "16df87f4b93262168778ed47deccced258c97cc706ca6b48c7c762b2dea46894"
     },
     "assets/frontend.js": {
       "bytes": 586,
@@ -18,12 +18,12 @@
       "sha256": "87289fc4675766fb2228af4debc2fb170aa0a10d73ac8c3c7cae5d6f6d16bdcf"
     },
     "rg-redline-frontend.php": {
-      "bytes": 9321,
-      "sha256": "927ff2019ef05abbb79bc07c37282dc47296d78ec971052f9f3adeffeef14aac"
+      "bytes": 10019,
+      "sha256": "3d52ac45e4475b421fc491c568dfb74af32ea50695509b187baf08e1e665a3bb"
     }
   },
   "zip": {
-    "bytes": 53969,
-    "sha256": "0da76b9e891ffde6d275eea2ffd2ec8acf9ae7af78cc81edbcf36e267893814f"
+    "bytes": 54346,
+    "sha256": "77f6b3fab878e75027080ca2802c2733a1debb467e9e2a499b5378da46cbb420"
   }
 }
