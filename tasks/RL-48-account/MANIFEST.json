@@ -1,0 +1,45 @@
+{
+  "version": "1.0.1",
+  "files": {
+    "account-service.php": {
+      "bytes": 5252,
+      "sha256": "32e895bb511454186a0abe719be6bb93ee807b33aae052fb08c9f5208a7acd13"
+    },
+    "account-view.php": {
+      "bytes": 29279,
+      "sha256": "a0c1e129fc87db564f686e74d752e7c6d7b6974c96e0c65030558ac99e534ca7"
+    },
+    "assets/account.css": {
+      "bytes": 58110,
+      "sha256": "afbc53dba187f5f1319101e0bbb04c8749b10de22e331bc5e3ac48e82ab05a3f"
+    },
+    "assets/account.js": {
+      "bytes": 12567,
+      "sha256": "68b742fb3cf50bfa631e865ce56fa1650d1eb3984bc0dd08e1678f698b9a4d5f"
+    },
+    "assets/artwork.js": {
+      "bytes": 9693,
+      "sha256": "2358f3d280990b868c8fce6e816a207fc8844e768e68d926c7f68701e885c84b"
+    },
+    "assets/font.css": {
+      "bytes": 51578,
+      "sha256": "387ec9c103dcf38d8cdab12b05481ad5b8f7099da0712621b0fe96aeea06d4b7"
+    },
+    "assets/weighted-wordmark.svg": {
+      "bytes": 24774,
+      "sha256": "87289fc4675766fb2228af4debc2fb170aa0a10d73ac8c3c7cae5d6f6d16bdcf"
+    },
+    "rg-redline-account.php": {
+      "bytes": 11920,
+      "sha256": "44f6bbe988372bdfce717061c0f9c690b3bc12bf62cd5338b578d0ff190d5fb8"
+    },
+    "templates/document.php": {
+      "bytes": 4420,
+      "sha256": "b47f1a36ede703a4cbc7e95ab2f84ee04e2e16807de73660bdf9d8950e5dac57"
+    }
+  },
+  "zip": {
+    "bytes": 82839,
+    "sha256": "11acc9540d985384b634d2e7026f2333d55a62816329d58ba97dcfa74cfb9928"
+  }
+}
