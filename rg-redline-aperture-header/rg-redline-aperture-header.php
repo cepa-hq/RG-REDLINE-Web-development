@@ -2,7 +2,7 @@
 /**
  * Plugin Name: RG REDLINE Aperture Header
  * Description: Compact, centred REDLINE header with internal page colour selection.
- * Version: 1.0.3
+ * Version: 1.0.4
  * Requires at least: 6.3
  * Requires PHP: 7.4
  * Author: CEPA Group
@@ -11,7 +11,7 @@
 if (!defined('ABSPATH')) { exit; }
 
 final class RG_Redline_Aperture_Header {
-    const VERSION = '1.0.3';
+    const VERSION = '1.0.4';
     private static $rendered = false;
     private static $cart = null;
 
@@ -64,7 +64,10 @@ final class RG_Redline_Aperture_Header {
         $checkout_route = (function_exists('is_cart') && is_cart()) || (function_exists('is_checkout') && is_checkout());
         if (!$checkout_route && function_exists('do_blocks') && function_exists('WC') && class_exists('WP_Block_Type_Registry') && WP_Block_Type_Registry::get_instance()->is_registered('woocommerce/mini-cart')) {
             self::$cart = do_blocks('<!-- wp:woocommerce/mini-cart {"hasHiddenPrice":true,"iconColorValue":"#d9e0e5","cartAndCheckoutRenderStyle":"link"} /-->');
-        } else {
+        }
+        // Woo may intentionally return no block for guests while the store is held.
+        // Keep the header complete with a link to its existing native cart route.
+        if (!is_string(self::$cart) || trim(self::$cart) === '') {
             self::$cart = '<a class="rgah-control" href="' . esc_url(self::url('cart')) . '" aria-label="Open cart">' . self::icon('cart') . '</a>';
         }
         return self::$cart;
