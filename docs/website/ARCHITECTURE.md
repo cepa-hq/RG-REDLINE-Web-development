@@ -58,7 +58,7 @@ Suggested initial sequence: verify infrastructure/rendering boundary; agree shar
 - Scope page assets to the relevant routes. Avoid duplicating heavy animation libraries or globally loading every page script.
 - Progressive enhancement: core text, links, product decisions and checkout must remain accessible without nonessential animation.
 - Visible decorative motion is continuous by default; no on-site pause/resume or motion-disable controls. Respect OS reduced motion and manage hidden/offscreen rendering independently, per the owner's later instruction.
-- Follow [BROWSER_STABILITY.md](BROWSER_STABILITY.md), run the static candidate guard, and record bidirectional scrolling/anchor/re-entry and real iPhone Safari evidence before releasing new animated pages.
+- Follow [BROWSER_STABILITY.md](BROWSER_STABILITY.md), run the static candidate guard and record bidirectional scrolling/anchor/re-entry checks and actual real iPhone Safari evidence when available. Owner-confirmed 1 December 2026: requested implementations are public for their intended audience; never impose a manager-only testing release gate. Disclose unrun device checks and retain a scoped rollback. Normal sign-in and private account data isolation remain required.
 - Validate accessible contrast, touch targets, focus states, meaningful alt text and responsive overflow.
 - Preserve WooCommerce variation, stock, price, cart, checkout, payment and order-state behavior; respect existing authoritative plugins.
 - Never edit WordPress or WooCommerce core. Record any compatibility patch and its replacement/maintenance plan.

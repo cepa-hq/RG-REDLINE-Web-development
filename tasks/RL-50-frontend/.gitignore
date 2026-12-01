@@ -1,0 +1,4 @@
+/build/
+/reference/
+/tests/node_modules/
+*.zip

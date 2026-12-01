@@ -2,6 +2,10 @@
 
 Applies to all brand, design, code, WordPress and WooCommerce work coordinated here. Owner instructions in the active task take precedence; preserve authorization already given rather than requesting it repeatedly.
 
+## Public implementation default — owner-confirmed 1 December 2026
+
+Every website change the owner asks to implement is for all intended visitors/customers. Do not add administrator/shop-manager-only feature gates or leave an implementation restricted to managers for testing. A request to implement includes public deployment within the requested scope; an explicit preview-only request remains a preview until implementation is requested. Normal sign-in, own-account data isolation, permissions and security controls still apply. This standing instruction supersedes earlier manager-preview/device-validation release holds. Keep source/browser checks and scoped rollback, report physical-device testing limits truthfully, and release the authorised implementation to its intended audience without inventing a new permission stop. It does not launch unrelated unfinished store/payment infrastructure or authorise unrelated changes/PR merges. See Issue50.
+
 ## REDLINE logo identity — owner-confirmed 28 November 2026
 
 REDLINE must always use the **fat/weighted Roun Groun wordmark**. The original thin parent-brand wordmark is prohibited for REDLINE, including previews, header/footer lockups, watermarks, social visuals and packaging. Do not substitute typed text or silently fall back to the thin mark when an asset is unavailable. Preserve the recognisable weighted letterforms and use an appropriate approved colour treatment. Refer to the logo section of docs/brand/BRAND_BRIEF.md; preserve source provenance and distinguish concept conversions from approved production masters.
@@ -12,7 +16,7 @@ Read [BROWSER_STABILITY.md](docs/website/BROWSER_STABILITY.md) before creating o
 
 Visible decorative motion remains continuous by default. Do not add on-site pause/resume or motion-disable controls; OS reduced motion and hidden/offscreen efficiency are independent accommodations. This supersedes any older pause-control instruction.
 
-Do not reintroduce native SVG animateMotion, SVG timing restarts on scroll/re-entry, or animated SVG use/filter combinations. Prefer cropped static artwork moved by bounded HTML CSS transform/opacity. Avoid full-page blur/filter/mask layers, unbounded graphics buffers and resize-driven allocation churn. Run `python3 tools/check_page_stability.py PATH_TO_FINAL_NATIVE_HTML`, resolve blockers and review warnings, then perform the stability contract's bidirectional/anchor/re-entry checks. New animated pages require real iPhone Safari evidence; if unavailable, keep them preview/draft unless the owner authorizes a diagnostic release and retest.
+Do not reintroduce native SVG animateMotion, SVG timing restarts on scroll/re-entry, or animated SVG use/filter combinations. Prefer cropped static artwork moved by bounded HTML CSS transform/opacity. Avoid full-page blur/filter/mask layers, unbounded graphics buffers and resize-driven allocation churn. Run `python3 tools/check_page_stability.py PATH_TO_FINAL_NATIVE_HTML`, resolve blockers and review warnings, then perform the stability contract's bidirectional/anchor/re-entry checks. Seek real iPhone Safari evidence and record its availability. Follow the standing public implementation default above; unavailable physical-device testing must be disclosed and must not silently impose a manager-only or draft release gate.
 
 Record actual device/browser evidence and scoped rollback. A static pass, desktop Chromium check or these rules do not guarantee all future crashes are impossible, and do not technically intercept WordPress writes.
 
