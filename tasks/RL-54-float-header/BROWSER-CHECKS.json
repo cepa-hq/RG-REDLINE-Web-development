@@ -1,0 +1,319 @@
+{
+  "candidate": [
+    {
+      "width": 320,
+      "result": {
+        "client": 305,
+        "header": 110,
+        "logoCenter": 152.5,
+        "logoLoaded": true,
+        "position": "sticky",
+        "scroll": 305,
+        "shell": {
+          "bottom": 94,
+          "height": 78,
+          "left": 8,
+          "right": 297,
+          "top": 16,
+          "width": 289,
+          "x": 8,
+          "y": 16
+        },
+        "state": "natural"
+      }
+    },
+    {
+      "width": 360,
+      "result": {
+        "client": 345,
+        "header": 110,
+        "logoCenter": 172.5,
+        "logoLoaded": true,
+        "position": "sticky",
+        "scroll": 345,
+        "shell": {
+          "bottom": 94,
+          "height": 78,
+          "left": 8,
+          "right": 337,
+          "top": 16,
+          "width": 329,
+          "x": 8,
+          "y": 16
+        },
+        "state": "natural"
+      }
+    },
+    {
+      "width": 375,
+      "result": {
+        "client": 360,
+        "header": 110,
+        "logoCenter": 180,
+        "logoLoaded": true,
+        "position": "sticky",
+        "scroll": 360,
+        "shell": {
+          "bottom": 94,
+          "height": 78,
+          "left": 8,
+          "right": 352,
+          "top": 16,
+          "width": 344,
+          "x": 8,
+          "y": 16
+        },
+        "state": "natural"
+      }
+    },
+    {
+      "width": 390,
+      "result": {
+        "client": 375,
+        "header": 110,
+        "logoCenter": 187.5,
+        "logoLoaded": true,
+        "position": "sticky",
+        "scroll": 375,
+        "shell": {
+          "bottom": 94,
+          "height": 78,
+          "left": 8,
+          "right": 367,
+          "top": 16,
+          "width": 359,
+          "x": 8,
+          "y": 16
+        },
+        "state": "natural"
+      }
+    },
+    {
+      "width": 430,
+      "result": {
+        "client": 415,
+        "header": 110,
+        "logoCenter": 207.5,
+        "logoLoaded": true,
+        "position": "sticky",
+        "scroll": 415,
+        "shell": {
+          "bottom": 94,
+          "height": 78,
+          "left": 8,
+          "right": 407,
+          "top": 16,
+          "width": 399,
+          "x": 8,
+          "y": 16
+        },
+        "state": "natural"
+      }
+    },
+    {
+      "width": 680,
+      "result": {
+        "client": 665,
+        "header": 110,
+        "logoCenter": 332.5,
+        "logoLoaded": true,
+        "position": "sticky",
+        "scroll": 665,
+        "shell": {
+          "bottom": 94,
+          "height": 78,
+          "left": 8,
+          "right": 657,
+          "top": 16,
+          "width": 649,
+          "x": 8,
+          "y": 16
+        },
+        "state": "natural"
+      }
+    },
+    {
+      "width": 768,
+      "result": {
+        "client": 753,
+        "header": 130,
+        "logoCenter": 376.5,
+        "logoLoaded": true,
+        "position": "sticky",
+        "scroll": 753,
+        "shell": {
+          "bottom": 112,
+          "height": 88,
+          "left": 18,
+          "right": 735,
+          "top": 24,
+          "width": 717,
+          "x": 18,
+          "y": 24
+        },
+        "state": "natural"
+      }
+    },
+    {
+      "width": 1024,
+      "result": {
+        "client": 1009,
+        "header": 130,
+        "logoCenter": 504.5,
+        "logoLoaded": true,
+        "position": "sticky",
+        "scroll": 1009,
+        "shell": {
+          "bottom": 112,
+          "height": 88,
+          "left": 18,
+          "right": 991,
+          "top": 24,
+          "width": 973,
+          "x": 18,
+          "y": 24
+        },
+        "state": "natural"
+      }
+    }
+  ],
+  "live": [
+    {
+      "width": 320,
+      "result": {
+        "center": 152.5,
+        "client": 305,
+        "css": "https://rg-redline.com/wp-content/plugins/rg-redline-aperture-header/assets/header.css?ver=1.0.5",
+        "height": 110,
+        "logo": true,
+        "scroll": 305,
+        "shellWidth": 287,
+        "state": "natural",
+        "theme": "red"
+      }
+    },
+    {
+      "width": 360,
+      "result": {
+        "center": 172.5,
+        "client": 345,
+        "css": "https://rg-redline.com/wp-content/plugins/rg-redline-aperture-header/assets/header.css?ver=1.0.5",
+        "height": 110,
+        "logo": true,
+        "scroll": 345,
+        "shellWidth": 327,
+        "state": "natural",
+        "theme": "red"
+      }
+    },
+    {
+      "width": 375,
+      "result": {
+        "center": 180,
+        "client": 360,
+        "css": "https://rg-redline.com/wp-content/plugins/rg-redline-aperture-header/assets/header.css?ver=1.0.5",
+        "height": 110,
+        "logo": true,
+        "scroll": 360,
+        "shellWidth": 342,
+        "state": "natural",
+        "theme": "red"
+      }
+    },
+    {
+      "width": 390,
+      "result": {
+        "center": 187.5,
+        "client": 375,
+        "css": "https://rg-redline.com/wp-content/plugins/rg-redline-aperture-header/assets/header.css?ver=1.0.5",
+        "height": 110,
+        "logo": true,
+        "scroll": 375,
+        "shellWidth": 357,
+        "state": "natural",
+        "theme": "red"
+      }
+    },
+    {
+      "width": 430,
+      "result": {
+        "center": 207.5,
+        "client": 415,
+        "css": "https://rg-redline.com/wp-content/plugins/rg-redline-aperture-header/assets/header.css?ver=1.0.5",
+        "height": 110,
+        "logo": true,
+        "scroll": 415,
+        "shellWidth": 397,
+        "state": "natural",
+        "theme": "red"
+      }
+    },
+    {
+      "width": 680,
+      "result": {
+        "center": 332.5,
+        "client": 665,
+        "css": "https://rg-redline.com/wp-content/plugins/rg-redline-aperture-header/assets/header.css?ver=1.0.5",
+        "height": 110,
+        "logo": true,
+        "scroll": 665,
+        "shellWidth": 647,
+        "state": "natural",
+        "theme": "red"
+      }
+    },
+    {
+      "width": 768,
+      "result": {
+        "center": 376.5,
+        "client": 753,
+        "css": "https://rg-redline.com/wp-content/plugins/rg-redline-aperture-header/assets/header.css?ver=1.0.5",
+        "height": 130,
+        "logo": true,
+        "scroll": 753,
+        "shellWidth": 715,
+        "state": "natural",
+        "theme": "red"
+      }
+    },
+    {
+      "width": 1024,
+      "result": {
+        "center": 504.5,
+        "client": 1009,
+        "css": "https://rg-redline.com/wp-content/plugins/rg-redline-aperture-header/assets/header.css?ver=1.0.5",
+        "height": 130,
+        "logo": true,
+        "scroll": 1009,
+        "shellWidth": 971,
+        "state": "natural",
+        "theme": "red"
+      }
+    }
+  ],
+  "focus": {
+    "width": 320,
+    "viewport": 480,
+    "field": "rgah-mobile-query",
+    "preserved": true,
+    "buttonSubmission": "https://rg-redline.com/?s=shipping"
+  },
+  "sticky": {
+    "delay": 180,
+    "transformDuration": 0.44,
+    "opacityDuration": 0.28,
+    "desktopTop": 10,
+    "mobileTop": 8,
+    "naturalMobileTop": 16,
+    "singleLogo": true
+  },
+  "flows": [
+    "native mobile cart/Close",
+    "tall/short search Enter and button",
+    "account320",
+    "wishlist320/768",
+    "Access320",
+    "Returns mobile anchor/down/up/back-to-top",
+    "About desktop scroll/back/forward"
+  ]
+}
