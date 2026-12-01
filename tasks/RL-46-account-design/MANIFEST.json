@@ -1,0 +1,26 @@
+{
+  "assets/account.css": {
+    "bytes": 45984,
+    "sha256": "401b997f35640465cddc41e802b07a49344bedc3ec6e0e580597132a716577ae"
+  },
+  "assets/account.js": {
+    "bytes": 36677,
+    "sha256": "98abf99ad5d40a6f03cbd2083504c07570f5c6be141cc8abd5c8e6ea09d1b458"
+  },
+  "assets/font.css": {
+    "bytes": 51578,
+    "sha256": "387ec9c103dcf38d8cdab12b05481ad5b8f7099da0712621b0fe96aeea06d4b7"
+  },
+  "assets/weighted-wordmark.svg": {
+    "bytes": 24774,
+    "sha256": "87289fc4675766fb2228af4debc2fb170aa0a10d73ac8c3c7cae5d6f6d16bdcf"
+  },
+  "index.html": {
+    "bytes": 4101,
+    "sha256": "d7fd851fa3c2de618c03091f346af9e5b2c55b07b45d1aa57885bd0bbc42899d"
+  },
+  "phone.html": {
+    "bytes": 2375,
+    "sha256": "19efe099c5df3842b097805678550b37779d0fd3480c17b0e3fc22191d31eb37"
+  }
+}

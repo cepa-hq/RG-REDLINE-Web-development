@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="theme-color" content="#080d11">
+  <meta name="description" content="An interactive ION design preview for the REDLINE account section. Sample data only.">
+  <title>My account · REDLINE ION</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%235ce9f3' d='M16 2 29 9v14l-13 7L3 23V9Zm0 5-8 5v8l8 5 8-5v-8Z'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="assets/font.css">
+  <link rel="stylesheet" href="assets/account.css">
+  <script src="assets/account.js" defer></script>
+</head>
+<body>
+<div id="ion-account">
+  <div class="preview-bar"><span><i class="preview-dot"></i> DESIGN PREVIEW <b>/</b> SAMPLE DATA</span><div class="preview-tools"><a href="phone.html">Phone preview ↗</a><button type="button" data-action="reset-preview">Reset preview <span aria-hidden="true">↺</span></button></div></div>
+  <div class="account-shell">
+    <aside class="sidebar" aria-label="Account sidebar">
+      <a class="brand" href="#/overview" aria-label="REDLINE account overview"><img src="assets/weighted-wordmark.svg" alt="Roun Groun" width="170" height="27"><span>R E D L I N E <i></i></span></a>
+      <div class="side-caption">MY ACCOUNT <span>ION / 01</span></div>
+      <nav class="account-nav" aria-label="My account"></nav>
+      <div class="sidebar-bottom"><button class="signout-link" type="button" data-action="signout"><span data-icon="logout"></span> Sign out <span class="slant">↗</span></button><div class="member"><span class="avatar">SM</span><span><b class="member-name">Sample Member</b><small>Preview account</small></span><span data-icon="chevron"></span></div></div>
+    </aside>
+    <div class="workspace">
+      <header class="topbar"><a class="mobile-brand" href="#/overview" aria-label="REDLINE account overview"><img src="assets/weighted-wordmark.svg" alt="Roun Groun" width="118" height="19"><span>R E D L I N E</span></a><div class="breadcrumbs"><span>ACCOUNT</span><i>/</i><b id="crumb">OVERVIEW</b></div><div class="top-actions"><span class="private-label"><span data-icon="lock"></span> Private account</span><button class="round-button mobile-menu" type="button" data-action="menu" aria-label="Open account menu"><span data-icon="menu"></span></button><a class="mini-avatar" href="#/details" aria-label="Account details">SM</a></div></header>
+      <main id="account-view"><noscript><p>This interactive design preview needs JavaScript.</p></noscript></main>
+      <footer class="account-footer"><span>ROUN GROUN <b>/</b> REDLINE</span><span>ION ACCOUNT <i></i> DESIGN CONCEPT</span></footer>
+    </div>
+  </div>
+  <nav class="mobile-dock" aria-label="Quick account navigation"><a href="#/overview" data-dock="overview"><span data-icon="overview"></span><span>Overview</span></a><a href="#/orders" data-dock="orders"><span data-icon="box"></span><span>Orders</span></a><a href="#/wishlist" data-dock="wishlist"><span data-icon="heart"></span><span>Wishlist</span></a><button type="button" data-action="menu"><span data-icon="menu"></span><span>More</span></button></nav>
+  <dialog id="account-dialog" aria-labelledby="dialog-title"><div class="dialog-top"><span class="eyebrow">REDLINE / ACCOUNT</span><button type="button" class="round-button" data-action="close-dialog" aria-label="Close dialog"><span data-icon="close"></span></button></div><div id="dialog-content"></div></dialog>
+  <dialog id="menu-dialog" aria-label="Account menu"><div class="menu-top"><span>MY ACCOUNT</span><button type="button" class="round-button" data-action="close-menu" aria-label="Close menu"><span data-icon="close"></span></button></div><nav class="account-nav" aria-label="All account pages"></nav><button type="button" class="signout-link" data-action="signout"><span data-icon="logout"></span> Sign out</button></dialog>
+  <div id="account-toast" role="status" aria-live="polite"></div>
+</div>
+</body>
+</html>
