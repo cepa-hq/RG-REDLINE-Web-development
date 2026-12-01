@@ -1,0 +1,18 @@
+[
+  {
+    "check": "private_items",
+    "status": 401,
+    "code": "rgwl_login",
+    "products": 0
+  },
+  {
+    "check": "public_products",
+    "status": 200,
+    "code": null,
+    "products": 0
+  },
+  {
+    "check": "anonymous_shared_controller",
+    "loaded": true
+  }
+]

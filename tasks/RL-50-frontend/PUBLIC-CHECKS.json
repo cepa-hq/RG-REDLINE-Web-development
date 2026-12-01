@@ -1,0 +1,93 @@
+[
+  {
+    "route": "/",
+    "status": 200,
+    "bytes": 163355,
+    "sha256": "29962abca225dc7abac70cbcb70958aacf90e6d96b57783c09f63bb8b9441cff",
+    "generators": [],
+    "stock_credit": false,
+    "toolbar": false,
+    "branded_header": false,
+    "branded_footer": false,
+    "old_hold_heading": false,
+    "new_hold_heading": false
+  },
+  {
+    "route": "/shop/",
+    "status": 200,
+    "bytes": 76506,
+    "sha256": "69434082d90aa67ec92fe6937d102367e13586ef4e7ce803075d391fe7edd139",
+    "generators": [],
+    "stock_credit": false,
+    "toolbar": false,
+    "branded_header": true,
+    "branded_footer": true,
+    "old_hold_heading": false,
+    "new_hold_heading": true
+  },
+  {
+    "route": "/cart/",
+    "status": 200,
+    "bytes": 136713,
+    "sha256": "4b336078322cc2769c08355513f9a4d4a7a341ce405c46c048c2c79de4b32954",
+    "generators": [],
+    "stock_credit": false,
+    "toolbar": false,
+    "branded_header": true,
+    "branded_footer": true,
+    "old_hold_heading": false,
+    "new_hold_heading": true
+  },
+  {
+    "route": "/checkout/",
+    "status": 200,
+    "bytes": 136713,
+    "sha256": "4b336078322cc2769c08355513f9a4d4a7a341ce405c46c048c2c79de4b32954",
+    "generators": [],
+    "stock_credit": false,
+    "toolbar": false,
+    "branded_header": true,
+    "branded_footer": true,
+    "old_hold_heading": false,
+    "new_hold_heading": true
+  },
+  {
+    "route": "/?s=equipment",
+    "status": 200,
+    "bytes": 69039,
+    "sha256": "564f35bb631cc0eed75c22e9bb6da2dc0424eae3414bd4dad3d27f13d7c9e40f",
+    "generators": [],
+    "stock_credit": false,
+    "toolbar": false,
+    "branded_header": true,
+    "branded_footer": true,
+    "old_hold_heading": false,
+    "new_hold_heading": false
+  },
+  {
+    "route": "/redline-page-not-found/",
+    "status": 404,
+    "bytes": 68755,
+    "sha256": "c65c9a1b429ef15c5345afd5661cdd5a36b71ffb2f114249e37ffcb07eda2998",
+    "generators": [],
+    "stock_credit": false,
+    "toolbar": false,
+    "branded_header": true,
+    "branded_footer": true,
+    "old_hold_heading": false,
+    "new_hold_heading": false
+  },
+  {
+    "route": "/access/",
+    "status": 200,
+    "bytes": 39133,
+    "sha256": "58f2b235a5a48d29f8f5fa1cd6aa2cc3941b56aaa08290eb8ab57922abd21d05",
+    "generators": [],
+    "stock_credit": false,
+    "toolbar": false,
+    "branded_header": false,
+    "branded_footer": false,
+    "old_hold_heading": false,
+    "new_hold_heading": false
+  }
+]
