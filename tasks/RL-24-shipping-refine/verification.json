@@ -1,0 +1,24 @@
+{
+  "shipping-native-block.html": {
+    "exact_policy_elements": 28,
+    "unchanged_policy": true,
+    "pending_TODOs": 13,
+    "map_aircraft_preserved": 4,
+    "requested_labels_and_top_bar_and_shortcuts_removed": true,
+    "noninteractive_headings": true
+  },
+  "rendered-shipping.html": {
+    "exact_policy_elements": 28,
+    "unchanged_policy": true,
+    "pending_TODOs": 13,
+    "map_aircraft_preserved": 4,
+    "requested_labels_and_top_bar_and_shortcuts_removed": true,
+    "noninteractive_headings": true
+  },
+  "release": {
+    "hash": "6c801c074dbe685b224d3ebc6190d149b3238482e99d03b9d6ad955d640bfbd6",
+    "bytes": 211001,
+    "native_blocks": 1,
+    "settings_changes": []
+  }
+}

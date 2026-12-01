@@ -1,0 +1,17 @@
+# RL24 Shipping refinement before release
+
+29 November 2026 India time. Owner's eight requested edits apply only to Shipping Policy page28 at https://rg-redline.com/shipping-policy/. Baseline content202815bytes/SHA256b39027f2f80c13ffa510308e78940e0d1d7fc6c14fcc6abfcf3327035b342e63. before-page28.html is the exact rollback export. No change in main095c3b135178745e7f762ed114cd5d80c829b4e6; current Issues/PRs/branches inspected and RL22's explicit release read. New isolated branch agent/codex-redline-shipping-refine/rl-24-shipping-refine owns tasks/RL-24-shipping-refine/ only.
+
+## Proposed changes
+
+Remove four regional labels and public illustration caption from the liked map; retain geographic geometry, island inset, green lights and all four map-aircraft animations. Replace journey strip with exact owner wording, original metallic parcel/aircraft/truck SVGs, stationary inclined aircraft with subpixel vibration/backward wind, static truck. Remove all three unexplained shortcut tabs. Keep original28policy elements and13incomplete-field TODOs exactly. No business fields, delivery commitments, battery exceptions or policy text revised.
+
+Remove the top progress markup/styles/JS updates while keeping bottom-right progress. Headings have no tabindex or script focus and no touch outline/selection; actual controls retain focus indicators. Use a coherent Exo2 hierarchy: body16/400, card headings20/600 desktop and19/600 phone, navigation14/400, action labels14/500, journey16/500. Smooth native scrolling accounts for sticky header position and waits for keyboard viewport changes before navigating from the mobile dialog.
+
+Mobile Find sections button and dialog replace Sections. Dialog is top-anchored and fixed in height; fixed search/header and separately scrolling results. visualViewport resize/scroll events size the available area,16px input avoids iOS focus zoom. Battery search also matches plural Batteries. No pause/resume UI; OS reduced motion remains independent.
+
+## Actual checks before release
+
+Static comparison preserves28policy elements and13TODOs, removes all requested labels/shortcuts/top-bar and heading tabindex, retains4map aircraft; JavaScript syntax passed. Desktop journey inspected visually; computed animation confirms airframe vibration and backward wind, truck none. Normal phone375px dialog top10,height610,inputtop87,10/1/0rows all identical geometry. Half-height375x390 viewport dialog top10,height370,inputtop87 for10/1/0rows. Search battery finds section9; selection closes dialog, native smooth navigation updates hash/progress without heading focus. Touch-like heading click computed no outline/shadow/selection/tabindex. Phone/tablet client and scroll widths360/360 and753/753. Physical keyboard/devices and OS motion emulation not tested; half-height viewport verifies constrained geometry rather than claiming real device coverage.
+
+Final wind visibility/narrow-header guard added following these checks; final320px header and source hash to be recorded in REPORT.md. Before publication checkpoint exact current artifact/hash in manifest.json. Fresh site/page28 read immediately before serial content-only save; no atomic hash guard in API. No settings, global menu/template, other pages, plugins, shipping configuration or indexing changes. Rollback restores only page28 content from before export after verifying current ownership/hash, never a database restore. No Git merge.

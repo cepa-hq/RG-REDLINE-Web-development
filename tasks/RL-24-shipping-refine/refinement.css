@@ -1,0 +1,41 @@
+/* A small consistent type scale, without changing the established Exo 2 face. */
+#rg-shipping{font-size:16px;font-weight:400;line-height:1.85}
+#rg-shipping .rs-card p,#rg-shipping .rs-policy-intro{font-size:16px;font-weight:400;line-height:1.85;letter-spacing:.002em}
+#rg-shipping .rs-card h2{font-size:20px;font-weight:600;line-height:1.55;letter-spacing:.025em;outline:none!important;box-shadow:none!important;cursor:default;-webkit-tap-highlight-color:transparent}
+#rg-shipping .rs-card h2:focus,#rg-shipping .rs-card h2:active{outline:none!important;box-shadow:none!important;background:none!important}
+#rg-shipping .rs-nav-list a{font-size:14px;font-weight:400;line-height:1.6}
+#rg-shipping .rs-nav-title,#rg-shipping .rs-control{font-size:14px;font-weight:500}
+#rg-shipping .rs-search{font-size:16px;font-weight:400;line-height:1.5;min-height:48px}
+#rg-shipping .rs-hero-description{font-size:16px;font-weight:400;line-height:1.85}
+#rg-shipping .rs-reader{font-size:12px;font-weight:500}
+#rg-shipping .rs-layout{margin-top:38px}
+/* Modal height and search position do not depend on the number of matching rows. */
+#rg-shipping .rs-dialog{position:fixed;inset:var(--rs-dialog-top,10px) auto auto 50%;transform:translateX(-50%);margin:0;width:min(470px,calc(100% - 24px));height:min(610px,calc(var(--rs-dialog-room,100dvh) - 20px));max-height:none;min-height:0;border-radius:22px;padding:0;overflow:hidden}
+#rg-shipping .rs-dialog[open]{display:flex;flex-direction:column}
+#rg-shipping .rs-dialog-head{flex:none;min-height:64px;padding:12px 16px 4px;align-items:center;font-size:16px;font-weight:500}
+#rg-shipping .rs-dialog-head b{font-weight:500}
+#rg-shipping .rs-dialog>[data-nav-pane]{display:flex;flex-direction:column;flex:1;min-height:0;overflow:hidden}
+#rg-shipping .rs-dialog .rs-nav-top{flex:none;padding:12px 16px 15px}
+#rg-shipping .rs-dialog [data-nav-pane]>nav{display:flex;flex-direction:column;flex:1;min-height:0;overflow:hidden}
+#rg-shipping .rs-dialog .rs-nav-list{flex:1;min-height:0;max-height:none;height:100%;overflow-y:auto;overscroll-behavior:contain;scrollbar-gutter:stable;padding:8px}
+#rg-shipping .rs-dialog .rs-nav-list a{font-size:14px;font-weight:400;line-height:1.6;padding:12px 10px;min-height:48px}
+/* The journey is three clear steps with one consistent icon and text arrangement. */
+#rg-shipping .rs-journey{grid-template-columns:repeat(3,minmax(0,1fr));border-radius:22px;margin:26px 0 38px;background:linear-gradient(110deg,#0a110dc0,#0b1710c0,#080f0bc0)}
+#rg-shipping .rs-journey:before,#rg-shipping .rs-air-cargo:before{display:none}
+#rg-shipping .rs-journey-part{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:17px;min-height:187px;padding:26px 29px;background:none}
+#rg-shipping .rs-journey-part>svg{display:block;width:116px;height:72px;flex:none;stroke:none;background:none;overflow:visible;animation:none;transform:none;filter:drop-shadow(0 8px 9px #0005)}
+#rg-shipping .rs-journey-text{display:block;background:none}
+#rg-shipping .rs-journey-text b{display:block;color:#b5c6bc;font-size:16px;font-weight:500;line-height:1.55;letter-spacing:.012em}
+#rg-shipping .rs-cargo-airframe{transform-origin:91px 56px;animation:rs-airframe-vibration 2.8s ease-in-out infinite}
+#rg-shipping .rs-cargo-wind{fill:none;stroke:#9ac9ab;stroke-width:1.8;stroke-linecap:round;stroke-dasharray:16 76;animation:rs-wind-back 1.8s linear infinite;opacity:.7}
+#rg-shipping .rs-cargo-wind path:nth-child(2){stroke-dasharray:11 81}
+#rg-shipping .rs-cargo-wind path:nth-child(3){stroke-dasharray:24 68}
+#rg-shipping .rs-cargo-wind path:nth-child(4){stroke-dasharray:14 78}
+#rg-shipping .rs-truck *{animation:none!important}
+@keyframes rs-airframe-vibration{0%,100%{transform:rotate(-11deg) translate(0,0)}25%{transform:rotate(-10.6deg) translate(.4px,-.6px)}50%{transform:rotate(-11.3deg) translate(-.2px,.5px)}75%{transform:rotate(-10.8deg) translate(.3px,-.3px)}}
+@keyframes rs-wind-back{to{stroke-dashoffset:-92}}
+@media(max-width:1100px){#rg-shipping .rs-journey-part{padding:24px;min-height:180px}}
+@media(max-width:800px){#rg-shipping .rs-control{font-size:14px;padding:11px 14px}#rg-shipping .rs-journey-part{padding:22px 20px}#rg-shipping .rs-card h2{font-size:20px;font-weight:600}#rg-shipping .rs-layout{margin-top:30px}}
+@media(max-width:600px){#rg-shipping .rs-journey{grid-template-columns:1fr;margin:24px 0 30px}#rg-shipping .rs-journey-part{flex-direction:row;align-items:center;justify-content:flex-start;min-height:132px;gap:20px;padding:23px 21px}#rg-shipping .rs-journey-part>svg{width:100px;height:70px;margin:0}#rg-shipping .rs-journey-text{min-width:0}#rg-shipping .rs-journey-text b{font-size:16px;font-weight:500;line-height:1.6}#rg-shipping .rs-card h2{font-size:19px;font-weight:600;line-height:1.6;-webkit-user-select:none;user-select:none;touch-action:pan-y}#rg-shipping .rs-card p,#rg-shipping .rs-policy-intro{font-size:16px;font-weight:400;line-height:1.85}#rg-shipping .rs-hero-description{font-size:16px}#rg-shipping .rs-control{padding:11px 12px;gap:7px}#rg-shipping .rs-bar-link{font-size:12px}#rg-shipping .rs-reader{font-size:12px}#rg-shipping .rs-layout{margin-top:28px}}
+@media(prefers-reduced-motion:reduce){#rg-shipping .rs-cargo-airframe,#rg-shipping .rs-cargo-wind{animation:none!important}}
+@media(max-width:380px){#rg-shipping .rs-tools .rs-bar-link{display:none}#rg-shipping .rs-bar-inner{gap:10px}#rg-shipping .rs-mobile-toggle{white-space:nowrap}}

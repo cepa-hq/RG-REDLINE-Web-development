@@ -1,0 +1,24 @@
+{
+  "page_id": 28,
+  "before_sha256": "b39027f2f80c13ffa510308e78940e0d1d7fc6c14fcc6abfcf3327035b342e63",
+  "block_sha256": "6c801c074dbe685b224d3ebc6190d149b3238482e99d03b9d6ad955d640bfbd6",
+  "bytes": 211001,
+  "sections": 10,
+  "policy_text_elements": 28,
+  "pending_TODOs": 13,
+  "pending_unique": 12,
+  "map_aircraft_preserved": 4,
+  "shortcuts_removed": true,
+  "top_progress_removed": true,
+  "region_labels_removed": [
+    "NORTH",
+    "NORTH EAST",
+    "WEST",
+    "SOUTH"
+  ],
+  "mobile_button": "Find sections",
+  "font": "Exo 2",
+  "headings": "Brushed Silver",
+  "new_assets": "Original inline journey parcel/cargo aircraft/static delivery truck",
+  "settings_changes": []
+}
