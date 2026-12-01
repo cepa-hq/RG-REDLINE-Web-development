@@ -1,0 +1,29 @@
+{
+  "version": "1.0.2",
+  "files": [
+    {
+      "file": "frontend.css",
+      "bytes": 14369,
+      "sha256": "d98204ff1e044e0998e7272c0d997bcb7a104b16a5b8b043ee576794d435d1a4",
+      "matches": true
+    },
+    {
+      "file": "frontend.js",
+      "bytes": 586,
+      "sha256": "c0d567aee6977eb1c79b9133f1418a2795f142d1a28cf3fba57aef615a163587",
+      "matches": true
+    },
+    {
+      "file": "font.css",
+      "bytes": 51583,
+      "sha256": "1045e99581676c59f55f2921fca0c6fb5f5951279e2a8441b70f36ca56751a56",
+      "matches": true
+    },
+    {
+      "file": "weighted-wordmark.svg",
+      "bytes": 24774,
+      "sha256": "87289fc4675766fb2228af4debc2fb170aa0a10d73ac8c3c7cae5d6f6d16bdcf",
+      "matches": true
+    }
+  ]
+}
