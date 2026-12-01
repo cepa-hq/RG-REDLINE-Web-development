@@ -1,0 +1,111 @@
+<!doctype html><html><head><meta name="viewport" content="width=device-width,initial-scale=1"><style>@font-face{font-family:RGAperture;src:url(exo2.woff) format('woff');font-style:normal;font-weight:100 900;font-display:swap}
+/* Additive replacement only. Original headers and their scripts remain intact for rollback. */
+body.rgah-enabled .rgf-header,body.rgah-enabled #rl-redline-home>header,body.rgah-enabled #rl-redline-home header:has(>.topbar),body.rgah-enabled #rg-about .site-header,body.rgah-enabled #rg-terms .rt-bar,body.rgah-enabled #rg-privacy .rp-bar,body.rgah-enabled #rg-shipping .rs-bar,body.rgah-enabled #rg-returns .rr-bar,body.rgra-auth-page #rg-access-root .app-head,body.rgah-enabled #ion-account .sidebar>.brand,body.rgah-enabled #ion-account .mobile-brand{display:none!important}
+#rgah-header,#rgah-header *{box-sizing:border-box}
+#rgah-header{--rgah-accent:#65edf6;--rgah-silver:#d9e0e5;position:relative;isolation:isolate;z-index:80;display:block;width:100%;height:132px;margin:0;padding:0;background:#111416;color:var(--rgah-accent);font:500 13px/1.4 RGAperture,'Exo 2',sans-serif;letter-spacing:.02em;text-transform:none;border:0}
+#rgah-header .rgah-hull{position:absolute;inset:0;width:100%;height:132px;pointer-events:none;overflow:visible;z-index:-1}
+#rgah-header .rgah-metal-line{fill:none;stroke:#555d63;stroke-opacity:.36;stroke-width:.8}
+#rgah-header .rgah-edge{fill:none;stroke:currentColor;stroke-opacity:.35;stroke-width:1.2}
+#rgah-header .rgah-current{fill:none;stroke:currentColor;stroke-width:2;stroke-dasharray:7 93;stroke-linecap:round;animation:rgah-current 8s linear infinite}
+#rgah-header .rgah-tail{stroke-width:5;stroke-opacity:.14;stroke-dasharray:14 86}
+@keyframes rgah-current{to{stroke-dashoffset:-100}}
+#rgah-header .rgah-row{position:relative;display:grid;grid-template-columns:minmax(0,1fr) 320px minmax(0,1fr);align-items:center;gap:26px;width:min(100% - 76px,1480px);height:110px;margin:0 auto;padding:0}
+#rgah-header a{color:var(--rgah-silver);text-decoration:none;font:inherit;letter-spacing:inherit;transition:color .18s,background-color .18s,border-color .18s}
+#rgah-header a:hover,#rgah-header summary:hover{color:var(--rgah-accent)}
+#rgah-header :is(a,button,summary,input):focus-visible{outline:2px solid var(--rgah-accent);outline-offset:4px;border-radius:3px}
+#rgah-header .rgah-logo{display:flex;align-items:center;justify-content:center;grid-column:2;grid-row:1;width:320px;min-height:92px;line-height:0;margin:6px 0 0}
+#rgah-header .rgah-logo img{display:block;width:320px;height:auto;aspect-ratio:1240/307;max-width:100%;object-fit:contain;filter:brightness(1.45);border:0;padding:0;margin:0;background:none}
+#rgah-header .rgah-left{grid-column:1;grid-row:1;display:flex;align-items:center;min-width:0}
+#rgah-header .rgah-desktop-nav{display:flex;align-items:center;gap:clamp(14px,2vw,30px);white-space:nowrap}
+#rgah-header .rgah-desktop-nav>a,#rgah-header .rgah-support>summary{display:flex;gap:6px;align-items:center;min-height:46px;font-size:12px;font-weight:600;letter-spacing:.045em}
+#rgah-header .rgah-tools{display:flex;align-items:center;justify-content:flex-end;gap:9px;grid-column:3;grid-row:1;min-width:0}
+#rgah-header .rgah-control{display:flex;align-items:center;justify-content:center;width:44px;height:44px;min-height:44px;border:1px solid #434b51;background:#242a2e80;border-radius:8px;color:var(--rgah-silver);cursor:pointer;padding:11px;margin:0}
+#rgah-header .rgah-control:hover{background:#30383d;border-color:var(--rgah-accent)}
+#rgah-header svg:not(.rgah-hull){width:20px;height:20px;flex-shrink:0;display:block}
+#rgah-header .rgah-support svg{width:13px;height:13px}
+#rgah-header summary{list-style:none;cursor:pointer;color:var(--rgah-silver)}
+#rgah-header summary::-webkit-details-marker{display:none}
+#rgah-header .rgah-popover{position:relative;margin:0;padding:0;border:0}
+#rgah-header .rgah-panel{position:absolute;z-index:9;top:calc(100% + 16px);right:0;min-width:228px;padding:12px;background:#1b2024;border:1px solid #495158;border-top:2px solid var(--rgah-accent);border-radius:2px 2px 10px 10px;box-shadow:0 18px 36px #0006;color:var(--rgah-silver)}
+#rgah-header .rgah-panel a{display:flex;align-items:center;min-height:44px;padding:10px 14px;border-radius:4px;font-size:13px}
+#rgah-header .rgah-panel a:hover{background:#2a3238}
+#rgah-header .rgah-support .rgah-panel{left:0;right:auto}
+#rgah-header .rgah-menu{display:none}
+#rgah-header .rgah-search-form{width:300px;padding:18px}
+#rgah-header .rgah-mobile-search{position:static;width:100%;margin-top:10px;padding:14px 2px 2px;border-top:1px solid #414a50}
+#rgah-header .rgah-search-form label{display:block;margin-bottom:12px;font-size:12px;color:#d9e0e5}
+#rgah-header .rgah-search-form>div{display:flex;align-items:center;border:1px solid #57636d;border-radius:5px}
+#rgah-header .rgah-search-form input{width:100%;min-width:0;padding:11px 12px;color:#eef2f5;background:#11171b;border:0;border-radius:5px 0 0 5px;font:400 16px/1.4 RGAperture,sans-serif}
+#rgah-header .rgah-search-form button{display:flex;align-items:center;justify-content:center;min-width:44px;min-height:46px;padding:10px;color:var(--rgah-accent);border:0;background:#263339;border-radius:0 5px 5px 0;cursor:pointer}
+#rgah-header .rgah-cart{display:flex;align-items:center;min-width:44px;min-height:44px}
+#rgah-header .wc-block-mini-cart{margin:0;color:var(--rgah-silver)}
+#rgah-header .wc-block-mini-cart__button{display:flex;justify-content:center;align-items:center;min-width:44px;min-height:44px;margin:0;padding:8px;border:1px solid #434b51;border-radius:8px;background:#242a2e80;color:var(--rgah-silver);font:inherit;cursor:pointer}
+#rgah-header .wc-block-mini-cart__button:hover{color:var(--rgah-accent);border-color:var(--rgah-accent)}
+#rgah-header .wc-block-mini-cart__amount{display:none}
+#rgah-header .wc-block-mini-cart__badge{background:var(--rgah-accent);color:#122027;font-size:10px;min-width:15px;min-height:15px}
+#rgah-header .wc-block-mini-cart__icon{width:24px;height:24px}
+body.rgah-enabled #ion-account .topbar .breadcrumbs{margin-right:auto}
+/* Access owns a complete document and intentionally doesn't call body_class(). */
+body.rgra-auth-page #rg-access-root .viewport,body.rgra-auth-page #rg-access-root .app{min-height:calc(100svh - 132px)}
+@media(min-width:1600px){#rgah-header .rgah-row{grid-template-columns:minmax(0,1fr) 348px minmax(0,1fr)}#rgah-header .rgah-logo,#rgah-header .rgah-logo img{width:348px}}
+@media(max-width:1150px){#rgah-header .rgah-row{width:calc(100% - 44px);grid-template-columns:minmax(0,1fr) 290px minmax(0,1fr);gap:18px}#rgah-header .rgah-logo,#rgah-header .rgah-logo img{width:290px}#rgah-header .rgah-desktop-nav{gap:16px}#rgah-header .rgah-wishlist{display:none}#rgah-header .rgah-tools{gap:7px}}
+@media(max-width:930px){#rgah-header .rgah-menu{display:block}#rgah-header .rgah-desktop-nav{display:none}#rgah-header .rgah-menu-panel{left:0;right:auto}#rgah-header .rgah-row{grid-template-columns:minmax(0,1fr) 290px minmax(0,1fr)}}
+@media(max-width:680px){#rgah-header,#rgah-header .rgah-hull{height:100px}#rgah-header .rgah-row{height:85px;width:calc(100% - 24px);grid-template-columns:44px minmax(0,1fr) 44px;gap:6px}#rgah-header .rgah-logo{width:100%;min-height:70px;margin-top:0}#rgah-header .rgah-logo img{width:min(100%,250px)}#rgah-header .rgah-account,#rgah-header .rgah-search{display:none}#rgah-header .rgah-control,#rgah-header .wc-block-mini-cart__button{border-color:#47515880;background:#242a2e66}#rgah-header .rgah-menu-panel{top:calc(100% + 30px);width:min(330px,calc(100vw - 24px));max-height:calc(100svh - 115px);overflow-y:auto;overscroll-behavior:contain}#rgah-header .rgah-menu-panel a{min-height:46px}body.rgra-auth-page #rg-access-root .viewport,body.rgra-auth-page #rg-access-root .app{min-height:calc(100svh - 100px)}}
+@media(prefers-reduced-motion:reduce){#rgah-header .rgah-current{animation:none}#rgah-header a{transition:none}}
+@media print{#rgah-header{display:none!important}}
+</style></head><body style="margin:0;background:#111416">        <header id="rgah-header" class="rgah-header" data-rgah-theme="cyan" style="--rgah-accent:#65edf6">
+          <svg class="rgah-hull" viewBox="0 0 1600 152" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+            <defs><linearGradient id="rgah-metal" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#272b2e"/><stop offset=".17" stop-color="#1b1e21"/><stop offset=".76" stop-color="#121517"/><stop offset="1" stop-color="#24282b"/></linearGradient><radialGradient id="rgah-lift"><stop stop-color="#f0f6f8" stop-opacity=".08"/><stop offset="1" stop-color="#f0f6f8" stop-opacity="0"/></radialGradient></defs>
+            <path d="M0 0H1600V112H1157L1120 147H480L443 112H0Z" fill="url(#rgah-metal)" stroke="#3b4145"/>
+            <path d="M1 2H1599L1575 12H25Z" fill="#d5dadd" opacity=".055"/>
+            <path d="M0 22H385L462 67V100L446 112H0ZM1600 22H1215L1138 67V100L1154 112H1600Z" fill="#303539" opacity=".42"/>
+            <ellipse cx="800" cy="64" rx="390" ry="82" fill="url(#rgah-lift)"/>
+            <path class="rgah-metal-line" d="M0 18H384L454 57M1600 18H1216L1146 57M0 93H300M1600 93H1300M506 18L489 32V99M1094 18L1111 32V99M0 125H424L451 151M1600 125H1176L1149 151"/>
+            <path d="M0 101H447L489 140H1111L1153 101H1600" class="rgah-edge"/>
+            <path pathLength="100" d="M0 101H447L489 140H1111L1153 101H1600" class="rgah-current rgah-tail"/>
+            <path pathLength="100" d="M0 101H447L489 140H1111L1153 101H1600" class="rgah-current"/>
+            <path d="M18 86h56m8 0h10m1416 0h10m8 0h56" stroke="currentColor" stroke-width="1.5" opacity=".5"/>
+          </svg>
+          <div class="rgah-row">
+            <div class="rgah-left">
+              <details class="rgah-menu rgah-popover"><summary class="rgah-control" aria-label="Open navigation menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h12M4 17h16"/></svg></summary><nav class="rgah-panel rgah-menu-panel" aria-label="Main navigation"><a href="https://rg-redline.com/shop/">Equipment</a><a href="https://rg-redline.com/about/">About REDLINE</a><a href="https://rg-redline.com/my-account/wishlist/">Wishlist</a><a href="https://rg-redline.com/my-account/">My account</a><a href="https://rg-redline.com/shipping-policy/">Shipping policy</a><a href="https://rg-redline.com/returns-and-refunds/">Returns &amp; refunds</a><a href="https://rg-redline.com/privacy-policy/">Privacy policy</a><a href="https://rg-redline.com/terms-and-conditions/">Terms &amp; conditions</a><form class="rgah-search-form rgah-mobile-search" role="search" action="https://rg-redline.com/" method="get"><label for="rgah-mobile-query">Search REDLINE</label><div><input id="rgah-mobile-query" name="s" type="search" placeholder="Search equipment" required><button type="submit" aria-label="Search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg></button></div></form></nav></details>
+              <nav class="rgah-desktop-nav" aria-label="Main navigation"><a href="https://rg-redline.com/shop/">Equipment</a><a href="https://rg-redline.com/about/">About REDLINE</a><details class="rgah-support rgah-popover"><summary>Support <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m8 10 4 4 4-4"/></svg></summary><nav class="rgah-panel" aria-label="Support"><a href="https://rg-redline.com/shipping-policy/">Shipping policy</a><a href="https://rg-redline.com/returns-and-refunds/">Returns &amp; refunds</a><a href="https://rg-redline.com/privacy-policy/">Privacy policy</a><a href="https://rg-redline.com/terms-and-conditions/">Terms &amp; conditions</a></nav></details></nav>
+            </div>
+            <a class="rgah-logo" href="https://rg-redline.com/" aria-label="REDLINE home"><img src="../../rg-redline-aperture-header/assets/redline-cyan.svg?ver=1.0.0" alt="REDLINE" width="1240" height="307" loading="eager" fetchpriority="high" decoding="async"></a>
+            <div class="rgah-tools">
+              <details class="rgah-search rgah-popover"><summary class="rgah-control" aria-label="Open search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg></summary><form class="rgah-panel rgah-search-form" role="search" action="https://rg-redline.com/" method="get"><label for="rgah-query">Search REDLINE</label><div><input id="rgah-query" name="s" type="search" placeholder="Search equipment" required><button type="submit" aria-label="Search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg></button></div></form></details>
+              <a class="rgah-control rgah-wishlist" href="https://rg-redline.com/my-account/wishlist/" aria-label="Wishlist"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 20-8-8a5 5 0 0 1 7-7l1 1 1-1a5 5 0 0 1 7 7Z"/></svg></a>
+              <a class="rgah-control rgah-account" href="https://rg-redline.com/my-account/" aria-label="My account"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="8" r="3.5"/><path d="M5 21v-2a7 7 0 0 1 14 0v2"/></svg></a>
+              <div class="rgah-cart"><a class="rgah-control" href="https://rg-redline.com/cart/" aria-label="Open cart"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 4h2l2 11h12l2-8H6"/><circle cx="9" cy="20" r="1"/><circle cx="18" cy="20" r="1"/></svg></a></div>
+            </div>
+          </div>
+        </header>
+        <main style="padding:40px;color:#ddd;font-family:sans-serif">Aperture release candidate</main><script>(() => {
+  'use strict';
+  const header = document.getElementById('rgah-header');
+  if (!header) return;
+  const panels = [...header.querySelectorAll('.rgah-popover')];
+  const close = (panel, focus = false) => {
+    panel.open = false;
+    if (focus) panel.querySelector('summary')?.focus();
+  };
+  panels.forEach(panel => {
+    panel.addEventListener('toggle', () => {
+      panel.querySelector('summary')?.setAttribute('aria-expanded', String(panel.open));
+      if (panel.open) panels.filter(other => other !== panel).forEach(other => close(other));
+    });
+    panel.querySelector('summary')?.setAttribute('aria-expanded', String(panel.open));
+  });
+  document.addEventListener('click', event => {
+    panels.filter(panel => panel.open && !panel.contains(event.target)).forEach(panel => close(panel));
+  });
+  header.addEventListener('keydown', event => {
+    if (event.key !== 'Escape') return;
+    const panel = panels.find(item => item.open);
+    if (panel) { event.preventDefault(); close(panel, true); }
+  });
+  document.addEventListener('focusin', event => {
+    panels.filter(panel => panel.open && !panel.contains(event.target)).forEach(panel => close(panel));
+  });
+})();
+</script></body></html>
