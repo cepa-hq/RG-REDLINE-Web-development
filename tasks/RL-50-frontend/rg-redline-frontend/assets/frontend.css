@@ -91,6 +91,7 @@ body.rgf-standard .wc-block-mini-cart__template-part { color:#d4e1e8; }
 body.rgf-standard .wc-block-components-product-name { color:#d4e1e8; }
 body.rgf-standard .wp-block-separator { border-color:#29414d; }
 body.rgf-standard.search .wp-block-post-template { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:20px; }
+body.rgf-standard.search main .wp-block-query.alignfull,body.rgf-standard.search main .wp-block-post-template.alignfull { margin-inline:0!important; width:100%; max-width:100%; }
 body.rgf-standard.search .wp-block-post-template>li { margin:0; padding:26px; border:1px solid #29414d; border-radius:7px; background:linear-gradient(120deg,#11212b,#0d171e); }
 body.rgf-standard.search .wp-block-post-template>li>.wp-block-group { padding:0!important; }
 body.rgf-standard.search .wp-block-post-title { font-size:26px; line-height:1.25; margin:0 0 18px; }

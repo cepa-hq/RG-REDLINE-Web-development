@@ -2,7 +2,7 @@
 /**
  * Plugin Name: RG REDLINE Frontend
  * Description: REDLINE storefront presentation and frontend identity, with native commerce and account behavior.
- * Version: 1.0.1
+ * Version: 1.0.2
  * Requires at least: 6.3
  * Requires PHP: 7.4
  * Author: CEPA Group
@@ -11,7 +11,7 @@
 if (!defined('ABSPATH')) { exit; }
 
 final class RG_Redline_Frontend {
-    const VERSION = '1.0.1';
+    const VERSION = '1.0.2';
 
     public static function boot() {
         // Presentation applies to everyone. Authentication and data permissions are never changed here.
