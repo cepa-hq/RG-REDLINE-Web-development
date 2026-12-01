@@ -2,7 +2,7 @@
 /**
  * Plugin Name: RG REDLINE Account
  * Description: The approved cyan REDLINE customer account, backed by native WooCommerce and the existing Wishlist.
- * Version: 1.0.0
+ * Version: 1.0.1
  * Requires at least: 6.3
  * Requires PHP: 7.4
  * Requires Plugins: woocommerce
@@ -14,7 +14,7 @@ require_once __DIR__ . '/account-service.php';
 require_once __DIR__ . '/account-view.php';
 
 final class RG_Redline_Account {
-    const VERSION = '1.0.0';
+    const VERSION = '1.0.1';
     const OPTION = 'rg_redline_account_released';
     private static $screen = false;
 
@@ -124,6 +124,7 @@ final class RG_Redline_Account {
         self::$screen = $route;
         wc_nocache_headers(); header('Cache-Control: private, no-store, no-cache, must-revalidate, max-age=0'); header('Vary: Cookie', false); header('X-Robots-Tag: noindex, nofollow'); header('Referrer-Policy: same-origin');
         show_admin_bar(false);
+        remove_action('wp_head', '_wp_render_title_tag', 1);
         $view = new RG_Redline_Account_View($route);
         if ($route['endpoint'] === 'view-order' && !RG_Redline_Account_Service::own_order($route['value'], get_current_user_id())) { status_header(404); }
         if ($route['endpoint'] === 'edit-address' && $route['value'] !== '' && !in_array($route['value'], ['billing','shipping'], true)) { status_header(404); }

@@ -1,5 +1,5 @@
 {
-  "version": "1.0.0",
+  "version": "1.0.1",
   "files": {
     "account-service.php": {
       "bytes": 5252,
@@ -10,12 +10,12 @@
       "sha256": "a0c1e129fc87db564f686e74d752e7c6d7b6974c96e0c65030558ac99e534ca7"
     },
     "assets/account.css": {
-      "bytes": 57490,
-      "sha256": "515461815716e12b44b962b93d0d7d46a33340d57c21b288e45d095df6031aa2"
+      "bytes": 58110,
+      "sha256": "afbc53dba187f5f1319101e0bbb04c8749b10de22e331bc5e3ac48e82ab05a3f"
     },
     "assets/account.js": {
-      "bytes": 11871,
-      "sha256": "7f30fc4c0274d780ea43fb5dd3902118f967dabc1243c74493f916513787581e"
+      "bytes": 12567,
+      "sha256": "68b742fb3cf50bfa631e865ce56fa1650d1eb3984bc0dd08e1678f698b9a4d5f"
     },
     "assets/artwork.js": {
       "bytes": 9693,
@@ -30,16 +30,16 @@
       "sha256": "87289fc4675766fb2228af4debc2fb170aa0a10d73ac8c3c7cae5d6f6d16bdcf"
     },
     "rg-redline-account.php": {
-      "bytes": 11859,
-      "sha256": "bd31b784f1c71a0da0435be3492e63dc0d35feb9c5f92ba19c71ca18a9e7d3f1"
+      "bytes": 11920,
+      "sha256": "44f6bbe988372bdfce717061c0f9c690b3bc12bf62cd5338b578d0ff190d5fb8"
     },
     "templates/document.php": {
-      "bytes": 4335,
-      "sha256": "d4a42027f31572d012fce2b2864a2644d530c428e740aa43a1e474b9d8bf81c1"
+      "bytes": 4420,
+      "sha256": "b47f1a36ede703a4cbc7e95ab2f84ee04e2e16807de73660bdf9d8950e5dac57"
     }
   },
   "zip": {
-    "bytes": 82454,
-    "sha256": "9b43a892889f45103cc73700f8601fd97e269d30c88e75e098f4e9fefbed890f"
+    "bytes": 82839,
+    "sha256": "11acc9540d985384b634d2e7026f2333d55a62816329d58ba97dcfa74cfb9928"
   }
 }

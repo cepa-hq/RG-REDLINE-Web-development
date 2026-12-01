@@ -1,7 +1,7 @@
 <?php if (!defined('ABSPATH')) { exit; } $screen = $view->route['screen']; $logo = plugin_dir_url(dirname(__DIR__) . '/rg-redline-account.php') . 'assets/weighted-wordmark.svg?ver=' . RG_Redline_Account::VERSION; ?>
 <!doctype html>
-<html <?php language_attributes(); ?>>
-<head><meta charset="<?php bloginfo('charset'); ?>"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#080d11"><?php wp_head(); ?></head>
+<html class="rgac-document" <?php language_attributes(); ?>>
+<head><meta charset="<?php bloginfo('charset'); ?>"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#080d11"><title><?php echo esc_html(wp_get_document_title()); ?></title><?php wp_head(); ?></head>
 <body <?php body_class('rgac-shell'); ?>><?php wp_body_open(); ?>
 <div id="ion-account" data-route="<?php echo esc_attr($screen); ?>">
   <div class="account-shell">
