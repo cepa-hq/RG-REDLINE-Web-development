@@ -1,0 +1,97 @@
+{
+  "php_assertions": 42,
+  "guard_regressions": 12,
+  "php_syntax": "pass, PHP8.2.32 CLI",
+  "javascript_syntax": "pass",
+  "assembled_source_guard": "pass",
+  "browser": "Chromium cloud browser; physical iPhone Safari unrun",
+  "responsive": [
+    {
+      "frame": 320,
+      "client": 305,
+      "scroll": 305,
+      "header": 100,
+      "theme": "green",
+      "logo_center": 152.5
+    },
+    {
+      "frame": 375,
+      "client": 360,
+      "scroll": 360,
+      "header": 100,
+      "theme": "cyan",
+      "logo_center": 180
+    },
+    {
+      "frame": 768,
+      "client": 753,
+      "scroll": 753,
+      "header": 132,
+      "theme": "cyan",
+      "logo_center": 376.5
+    }
+  ],
+  "phone_menu": {
+    "left": 12,
+    "right": 293,
+    "client": 305,
+    "link_height": 46,
+    "escape": "pass"
+  },
+  "flows": [
+    "desktop Support",
+    "Escape close/focus",
+    "mobile navigation",
+    "mobile search to real results",
+    "native empty mini-cart/close at desktop and320px",
+    "account header/sidebar integration",
+    "Returns repeated rapid down/up",
+    "anchor/back/forward re-entry"
+  ],
+  "site_health": {
+    "counts": {
+      "good": 20,
+      "recommended": 5,
+      "critical": 0
+    },
+    "recommendations": [
+      {
+        "test": "plugin_version",
+        "label": "You should remove inactive plugins"
+      },
+      {
+        "test": "theme_version",
+        "label": "You should remove inactive themes"
+      },
+      {
+        "test": "scheduled_events",
+        "label": "A scheduled event is late"
+      },
+      {
+        "test": "search_engine_visibility",
+        "label": "Search engines are discouraged from indexing this site."
+      },
+      {
+        "test": "page_cache",
+        "label": "Page cache is not detected but the server response time is OK"
+      }
+    ],
+    "critical": 0
+  },
+  "php_log": {
+    "modified": "2026-12-01T17:40:17Z",
+    "size_bytes": 1601,
+    "returned": 3,
+    "note": "Three unchanged WooCommerce/cron shutdown database entries predate installation; no new log entries during header release."
+  },
+  "diagnostic": {
+    "id": 60,
+    "final_status": "trash",
+    "ever_published": false
+  },
+  "limitations": [
+    "No physical iPhone12 Safari run",
+    "No populated cart/order/payment actions",
+    "WordPress installer has no atomic compare-and-swap lease; release serialized"
+  ]
+}
