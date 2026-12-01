@@ -3,6 +3,7 @@
 define('ABSPATH', __DIR__);
 $state = ['admin'=>false,'feed'=>false,'embed'=>false,'singular'=>true,'id'=>14,'override'=>'','filter'=>null];
 $hooks = [];
+$block_calls = 0;
 function add_action($name,$cb,$priority=10){ global $hooks; $hooks[$name]=$cb; }
 function add_filter($name,$cb,$priority=10){ global $hooks; $hooks[$name]=$cb; }
 function is_admin(){global $state;return $state['admin'];}
@@ -18,6 +19,11 @@ function home_url($path){return 'https://rg-redline.com'.$path;}
 function esc_attr($v){return htmlspecialchars($v,ENT_QUOTES);}
 function esc_html($v){return htmlspecialchars($v,ENT_QUOTES);}
 function esc_url($v){return htmlspecialchars($v,ENT_QUOTES);}
+function WC(){return true;}
+class WP_Block_Type_Registry {public static function get_instance(){return new self;}public function is_registered($name){return $name==='woocommerce/mini-cart';}}
+function do_blocks($markup){global $block_calls;$block_calls++;return '<button data-native-cart-stub>Cart</button>';}
+function wp_enqueue_style(...$args){}
+function wp_enqueue_script(...$args){}
 require __DIR__.'/../../rg-redline-aperture-header/rg-redline-aperture-header.php';
 $checks=0;
 function check($pass,$name){global $checks;if(!$pass){throw new Exception($name);} $checks++;}
@@ -32,12 +38,15 @@ $state['override']='amber';$state['filter']='red';check(RG_Redline_Aperture_Head
 $state['filter']='evil';check(RG_Redline_Aperture_Header::theme()==='amber','invalid filter keeps safe flag');
 $state['filter']=null;$state['override']='';$state['id']=14;
 $_GET['theme']='red';check(RG_Redline_Aperture_Header::theme()==='cyan','URL cannot change flag');
+RG_Redline_Aperture_Header::assets();check($block_calls===1,'native block rendered before head assets print');
+RG_Redline_Aperture_Header::assets();check($block_calls===1,'early renderer caches block');
 ob_start();RG_Redline_Aperture_Header::render();$html=ob_get_clean();
 check(substr_count($html,'id="rgah-header"')===1,'single header');
 check(strpos($html,'redline-cyan.svg')!==false,'correct approved logo');
 check(strpos($html,'Roun Groun')===false,'REDLINE alone');
 check(strpos($html,'theme-choice')===false,'no customer colour picker');
-check(strpos($html,'aria-label="Open cart"')!==false,'cart fallback');
+check(strpos($html,'data-native-cart-stub')!==false,'native cart reused in body');
+check($block_calls===1,'body does not render another block');
 ob_start();RG_Redline_Aperture_Header::render();check(ob_get_clean()==='', 'hook reentry does not duplicate header');
 check(in_array('rgah-enabled',RG_Redline_Aperture_Header::body([]),true),'replacement marker');
 file_put_contents(__DIR__.'/assembled.html','<!doctype html><html><head><meta name="viewport" content="width=device-width,initial-scale=1"><style>'.file_get_contents(__DIR__.'/../../rg-redline-aperture-header/assets/header.css').'</style></head><body style="margin:0;background:#111416">'.$html.'<main style="padding:40px;color:#ddd;font-family:sans-serif">Aperture release candidate</main><script>'.file_get_contents(__DIR__.'/../../rg-redline-aperture-header/assets/header.js').'</script></body></html>');

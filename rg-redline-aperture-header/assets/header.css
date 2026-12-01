@@ -44,6 +44,10 @@ body.rgah-enabled .rgf-header,body.rgah-enabled #rl-redline-home>header,body.rga
 #rgah-header .wc-block-mini-cart__amount{display:none}
 #rgah-header .wc-block-mini-cart__badge{background:var(--rgah-accent);color:#122027;font-size:10px;min-width:15px;min-height:15px}
 #rgah-header .wc-block-mini-cart__icon{width:24px;height:24px}
+/* Native Woo drawer, also available on the custom document pages. */
+body.rgah-enabled .wc-block-mini-cart__drawer,body.rgah-enabled .wc-block-mini-cart__drawer .wc-block-components-drawer__content,body.rgra-auth-page .wc-block-mini-cart__drawer,body.rgra-auth-page .wc-block-mini-cart__drawer .wc-block-components-drawer__content{background:#1b2024;color:#d9e0e5;font-family:RGAperture,'Exo 2',sans-serif}
+body.rgah-enabled .wc-block-mini-cart__drawer .wc-block-components-drawer__close,body.rgra-auth-page .wc-block-mini-cart__drawer .wc-block-components-drawer__close{color:#d9e0e5;min-width:44px;min-height:44px}
+body.rgah-enabled .wc-block-mini-cart__drawer :is(h2,p,a),body.rgra-auth-page .wc-block-mini-cart__drawer :is(h2,p,a){color:inherit}
 body.rgah-enabled #ion-account .topbar .breadcrumbs{margin-right:auto}
 /* Access owns a complete document and intentionally doesn't call body_class(). */
 body.rgra-auth-page #rg-access-root .viewport,body.rgra-auth-page #rg-access-root .app{min-height:calc(100svh - 132px)}

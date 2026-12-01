@@ -2,7 +2,7 @@
 /**
  * Plugin Name: RG REDLINE Aperture Header
  * Description: Compact, centred REDLINE header with internal page colour selection.
- * Version: 1.0.0
+ * Version: 1.0.1
  * Requires at least: 6.3
  * Requires PHP: 7.4
  * Author: CEPA Group
@@ -11,8 +11,9 @@
 if (!defined('ABSPATH')) { exit; }
 
 final class RG_Redline_Aperture_Header {
-    const VERSION = '1.0.0';
+    const VERSION = '1.0.1';
     private static $rendered = false;
+    private static $cart = null;
 
     public static function boot() {
         add_action('wp_enqueue_scripts', [__CLASS__, 'assets'], 130);
@@ -42,8 +43,20 @@ final class RG_Redline_Aperture_Header {
     }
     public static function assets() {
         if (!self::eligible()) { return; }
+        // Render before wp_head prints styles/import maps. Rendering a module block
+        // for the first time in wp_body_open leaves its module imports unresolved.
+        self::cart_html();
         wp_enqueue_style('rg-redline-aperture', plugins_url('assets/header.css', __FILE__), [], self::VERSION);
         wp_enqueue_script('rg-redline-aperture', plugins_url('assets/header.js', __FILE__), [], self::VERSION, ['in_footer'=>true, 'strategy'=>'defer']);
+    }
+    public static function cart_html() {
+        if (self::$cart !== null) { return self::$cart; }
+        if (function_exists('do_blocks') && function_exists('WC') && class_exists('WP_Block_Type_Registry') && WP_Block_Type_Registry::get_instance()->is_registered('woocommerce/mini-cart')) {
+            self::$cart = do_blocks('<!-- wp:woocommerce/mini-cart {"hasHiddenPrice":true,"iconColor":"#d9e0e5"} /-->');
+        } else {
+            self::$cart = '<a class="rgah-control" href="' . esc_url(self::url('cart')) . '" aria-label="Open cart">' . self::icon('cart') . '</a>';
+        }
+        return self::$cart;
     }
     public static function url($name) {
         $commerce = ['shop'=>'shop', 'cart'=>'cart', 'account'=>'myaccount'];
@@ -100,13 +113,7 @@ final class RG_Redline_Aperture_Header {
               <details class="rgah-search rgah-popover"><summary class="rgah-control" aria-label="Open search"><?php echo self::icon('search'); ?></summary><form class="rgah-panel rgah-search-form" role="search" action="<?php echo esc_url(home_url('/')); ?>" method="get"><label for="rgah-query">Search REDLINE</label><div><input id="rgah-query" name="s" type="search" placeholder="Search equipment" required><button type="submit" aria-label="Search"><?php echo self::icon('search'); ?></button></div></form></details>
               <a class="rgah-control rgah-wishlist" href="<?php echo esc_url(self::url('wishlist')); ?>" aria-label="Wishlist"><?php echo self::icon('heart'); ?></a>
               <a class="rgah-control rgah-account" href="<?php echo esc_url(self::url('account')); ?>" aria-label="My account"><?php echo self::icon('person'); ?></a>
-              <div class="rgah-cart"><?php
-                if (function_exists('do_blocks') && function_exists('WC') && class_exists('WP_Block_Type_Registry') && WP_Block_Type_Registry::get_instance()->is_registered('woocommerce/mini-cart')) {
-                    echo do_blocks('<!-- wp:woocommerce/mini-cart {"hasHiddenPrice":true,"iconColor":"#d9e0e5"} /-->');
-                } else {
-                    echo '<a class="rgah-control" href="' . esc_url(self::url('cart')) . '" aria-label="Open cart">' . self::icon('cart') . '</a>';
-                }
-              ?></div>
+              <div class="rgah-cart"><?php echo self::cart_html(); ?></div>
             </div>
           </div>
         </header>
