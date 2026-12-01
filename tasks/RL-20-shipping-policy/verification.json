@@ -1,0 +1,26 @@
+{
+  "pages_total": 4,
+  "customer_policy_pages": 2,
+  "owner_notes_and_sources_pages": 2,
+  "customer_sections": 10,
+  "unique_fill_in_fields": 13,
+  "field_occurrences_and_word_comments": 14,
+  "word_matches_customer_source": true,
+  "pdf_matches_word_customer_policy": true,
+  "source_links": 7,
+  "all_pages_visually_inspected": true,
+  "layout_findings": "All four pages inspected at full-page resolution. No clipping, overlap, blank pages or missing glyphs. Customer policy ends on page2; owner notes begin page3; source register on page4.",
+  "website_published": false,
+  "files": [
+    {
+      "name": "RG-REDLINE-Shipping-Policy-India.docx",
+      "bytes": 67099,
+      "sha256_before_library_metadata": "c41542748d5639b2606448663b0a27e7260e24de6ea8c6f491de2da399393a67"
+    },
+    {
+      "name": "RG-REDLINE-Shipping-Policy-India.pdf",
+      "bytes": 131709,
+      "sha256_before_library_metadata": "6323d1377a0eeea24110bec037428e92b147270e3ea4d96516bf71cbaa5fc187"
+    }
+  ]
+}

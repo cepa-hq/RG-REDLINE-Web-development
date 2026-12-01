@@ -1,0 +1,24 @@
+{
+  "sections": 10,
+  "policy_words": 952,
+  "unique_fields": 13,
+  "field_occurrences": 14,
+  "fields": [
+    "[EFFECTIVE DATE]",
+    "[SELLER LEGAL NAME]",
+    "[DELIVERY AREA]",
+    "[SHIPPING RATE OR FREE SHIPPING RULE]",
+    "[COD AVAILABILITY AND CONDITIONS]",
+    "[DISPATCH TIME]",
+    "[TRANSIT TIME]",
+    "[TOTAL DELIVERY TIME]",
+    "[PROCESSING DAYS AND CUT OFF IN IST]",
+    "[TRACKING NOTIFICATION CHANNELS]",
+    "[RETURNS AND REFUNDS POLICY LINK]",
+    "[SHIPPING SUPPORT EMAIL OR CONTACT PAGE]",
+    "[GRIEVANCE OFFICER NAME AND CONTACT]"
+  ],
+  "docx_sha256": "c41542748d5639b2606448663b0a27e7260e24de6ea8c6f491de2da399393a67",
+  "draft": true,
+  "website_published": false
+}
