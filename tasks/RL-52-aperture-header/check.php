@@ -4,6 +4,7 @@ define('ABSPATH', __DIR__);
 $state = ['admin'=>false,'feed'=>false,'embed'=>false,'singular'=>true,'id'=>14,'override'=>'','filter'=>null];
 $hooks = [];
 $block_calls = 0;
+$enqueued_styles = [];
 function add_action($name,$cb,$priority=10){ global $hooks; $hooks[$name]=$cb; }
 function add_filter($name,$cb,$priority=10){ global $hooks; $hooks[$name]=$cb; }
 function is_admin(){global $state;return $state['admin'];}
@@ -20,9 +21,9 @@ function esc_attr($v){return htmlspecialchars($v,ENT_QUOTES);}
 function esc_html($v){return htmlspecialchars($v,ENT_QUOTES);}
 function esc_url($v){return htmlspecialchars($v,ENT_QUOTES);}
 function WC(){return true;}
-class WP_Block_Type_Registry {public static function get_instance(){return new self;}public function is_registered($name){return $name==='woocommerce/mini-cart';}}
+class WP_Block_Type_Registry {public static function get_instance(){return new self;}public function is_registered($name){return $name==='woocommerce/mini-cart';} public function get_all_registered(){return ['woocommerce/mini-cart'=>(object)['style_handles'=>['native-cart-style'],'view_style_handles'=>['native-cart-view']], 'woocommerce/cart'=>(object)['style_handles'=>['unrelated-checkout-style']]];}}
 function do_blocks($markup){global $block_calls;$block_calls++;return '<button data-native-cart-stub>Cart</button>';}
-function wp_enqueue_style(...$args){}
+function wp_enqueue_style(...$args){global $enqueued_styles;$enqueued_styles[]=$args[0];}
 function wp_enqueue_script(...$args){}
 require __DIR__.'/../../rg-redline-aperture-header/rg-redline-aperture-header.php';
 $checks=0;
@@ -40,6 +41,9 @@ $state['filter']=null;$state['override']='';$state['id']=14;
 $_GET['theme']='red';check(RG_Redline_Aperture_Header::theme()==='cyan','URL cannot change flag');
 RG_Redline_Aperture_Header::assets();check($block_calls===1,'native block rendered before head assets print');
 RG_Redline_Aperture_Header::assets();check($block_calls===1,'early renderer caches block');
+check(in_array('native-cart-style',$enqueued_styles,true),'registered cart stylesheet enqueued');
+check(in_array('native-cart-view',$enqueued_styles,true),'registered cart view stylesheet enqueued');
+check(!in_array('unrelated-checkout-style',$enqueued_styles,true),'unrelated checkout styles excluded');
 ob_start();RG_Redline_Aperture_Header::render();$html=ob_get_clean();
 check(substr_count($html,'id="rgah-header"')===1,'single header');
 check(strpos($html,'redline-cyan.svg')!==false,'correct approved logo');

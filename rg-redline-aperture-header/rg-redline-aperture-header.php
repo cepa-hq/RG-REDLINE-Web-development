@@ -2,7 +2,7 @@
 /**
  * Plugin Name: RG REDLINE Aperture Header
  * Description: Compact, centred REDLINE header with internal page colour selection.
- * Version: 1.0.1
+ * Version: 1.0.2
  * Requires at least: 6.3
  * Requires PHP: 7.4
  * Author: CEPA Group
@@ -11,7 +11,7 @@
 if (!defined('ABSPATH')) { exit; }
 
 final class RG_Redline_Aperture_Header {
-    const VERSION = '1.0.1';
+    const VERSION = '1.0.2';
     private static $rendered = false;
     private static $cart = null;
 
@@ -46,13 +46,24 @@ final class RG_Redline_Aperture_Header {
         // Render before wp_head prints styles/import maps. Rendering a module block
         // for the first time in wp_body_open leaves its module imports unresolved.
         self::cart_html();
+        // Custom documents are outside the theme's parsed block tree. Explicitly
+        // enqueue registered native styles instead of hard-coding Woo asset paths.
+        if (class_exists('WP_Block_Type_Registry')) {
+            foreach (WP_Block_Type_Registry::get_instance()->get_all_registered() as $name => $block) {
+                if (strpos($name, 'woocommerce/') !== 0 || strpos($name, 'mini-cart') === false) { continue; }
+                foreach (array_merge($block->style_handles ?? [], $block->view_style_handles ?? []) as $handle) {
+                    wp_enqueue_style($handle);
+                }
+            }
+        }
         wp_enqueue_style('rg-redline-aperture', plugins_url('assets/header.css', __FILE__), [], self::VERSION);
         wp_enqueue_script('rg-redline-aperture', plugins_url('assets/header.js', __FILE__), [], self::VERSION, ['in_footer'=>true, 'strategy'=>'defer']);
     }
     public static function cart_html() {
         if (self::$cart !== null) { return self::$cart; }
-        if (function_exists('do_blocks') && function_exists('WC') && class_exists('WP_Block_Type_Registry') && WP_Block_Type_Registry::get_instance()->is_registered('woocommerce/mini-cart')) {
-            self::$cart = do_blocks('<!-- wp:woocommerce/mini-cart {"hasHiddenPrice":true,"iconColor":"#d9e0e5"} /-->');
+        $checkout_route = (function_exists('is_cart') && is_cart()) || (function_exists('is_checkout') && is_checkout());
+        if (!$checkout_route && function_exists('do_blocks') && function_exists('WC') && class_exists('WP_Block_Type_Registry') && WP_Block_Type_Registry::get_instance()->is_registered('woocommerce/mini-cart')) {
+            self::$cart = do_blocks('<!-- wp:woocommerce/mini-cart {"hasHiddenPrice":true,"iconColorValue":"#d9e0e5","cartAndCheckoutRenderStyle":"link"} /-->');
         } else {
             self::$cart = '<a class="rgah-control" href="' . esc_url(self::url('cart')) . '" aria-label="Open cart">' . self::icon('cart') . '</a>';
         }
