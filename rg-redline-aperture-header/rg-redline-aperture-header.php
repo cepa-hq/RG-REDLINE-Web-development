@@ -2,7 +2,7 @@
 /**
  * Plugin Name: RG REDLINE Header
  * Description: Float header with internal page colours and smooth delayed sticky return.
- * Version: 1.0.5
+ * Version: 1.0.6
  * Requires at least: 6.3
  * Requires PHP: 7.4
  * Author: CEPA Group
@@ -11,7 +11,7 @@
 if (!defined('ABSPATH')) { exit; }
 
 final class RG_Redline_Aperture_Header {
-    const VERSION = '1.0.5';
+    const VERSION = '1.0.6';
     private static $rendered = false;
     private static $cart = null;
 

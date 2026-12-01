@@ -15,7 +15,12 @@
         y = Math.max(0, y);
         if (y <= 2) { cancel(); active = visible = first = false; travel = 0; direction = 0; previous = y; emit(); return; }
         if (!active) {
-          if (y > height + 8) { active = true; first = true; previous = y; reveal(); }
+          if (y > height + 8) {
+            active = true; previous = y;
+            // Focus/keyboard auto-scroll must never make a live field inert.
+            if (locked) { first = false; visible = true; }
+            else { first = true; reveal(); }
+          }
           emit(); return;
         }
         if (locked || y < height + 8) { cancel(); first = false; visible = true; previous = y; travel = 0; emit(); return; }
@@ -60,6 +65,7 @@
     header.style.setProperty('--rgah-lift', `${lift}px`);
     header.style.setProperty('--rgah-view', `${viewportHeight}px`);
     header.classList.toggle('rgah-top-follow', currentY < height + 8);
+    header.classList.toggle('rgah-focus-lock', locked);
     engine.update(currentY, height, locked);
   };
   const schedule = () => { if (!pending) { pending = true; requestAnimationFrame(update); } };

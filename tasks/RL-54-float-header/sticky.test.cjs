@@ -12,3 +12,5 @@ test('near top follows original slot without a second header',()=>{const f=fixtu
 test('rapid return to top cancels first reveal',()=>{const f=fixture();f.engine.update(300,130);f.engine.update(0,130);assert.equal(f.jobs,0);f.tick();assert.equal(f.state.active,false);});
 test('mobile uses its own height threshold',()=>{const f=fixture();f.engine.update(115,110);assert.equal(f.state.active,false);f.engine.update(120,110);assert.equal(f.state.waiting,true);});
 test('destroy cancels outstanding work',()=>{const f=fixture();f.engine.update(300,130);f.engine.destroy();assert.equal(f.jobs,0);});
+
+test('keyboard auto-scroll on first crossing never hides or delays a focused field',()=>{const f=fixture();f.engine.update(0,110);f.engine.update(132,110,true);assert.equal(f.state.active,true);assert.equal(f.state.visible,true);assert.equal(f.jobs,0);});

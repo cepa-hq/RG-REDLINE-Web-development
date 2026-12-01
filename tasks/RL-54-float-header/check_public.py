@@ -7,7 +7,7 @@ import re
 import urllib.request
 
 task = Path(__file__).resolve().parent
-version = '1.0.5'
+version = '1.0.6'
 routes = {
     '/':'red', '/about/':'red', '/terms-and-conditions/':'green',
     '/privacy-policy/':'green', '/shipping-policy/':'green',
