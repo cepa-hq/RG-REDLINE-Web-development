@@ -1,0 +1,170 @@
+<!doctype html><html><head><meta name="viewport" content="width=device-width,initial-scale=1"><style>@font-face{font-family:RGAperture;src:url(exo2.woff) format('woff');font-style:normal;font-weight:100 900;font-display:swap}
+body.rgah-enabled .rgf-header,body.rgah-enabled #rl-redline-home>header,body.rgah-enabled #rg-about .site-header,body.rgah-enabled #rg-terms .rt-bar,body.rgah-enabled #rg-privacy .rp-bar,body.rgah-enabled #rg-shipping .rs-bar,body.rgah-enabled #rg-returns .rr-bar,body.rgra-auth-page #rg-access-root .app-head,body.rgah-enabled #ion-account .sidebar>.brand,body.rgah-enabled #ion-account .mobile-brand{display:none!important}
+html{scroll-padding-top:112px}
+#rgah-header,#rgah-header *{box-sizing:border-box}
+#rgah-header{--rgah-accent:#65edf6;--rgah-silver:#d9e0e5;--rgah-slot:130px;--rgah-inset:24px;--rgah-pinned:10px;--rgah-lift:116px;--rgah-view:100svh;position:sticky;top:calc(-1 * var(--rgah-slot));z-index:80;display:block;width:100%;height:var(--rgah-slot);margin:0;padding:var(--rgah-inset) 18px 0;background:#070809;color:var(--rgah-silver);font:500 13px/1.4 RGAperture,'Exo 2',sans-serif;letter-spacing:.02em;text-transform:none;border:0;pointer-events:none}
+#rgah-header .rgah-float-shell{position:relative;width:min(100%,1440px);margin:0 auto;pointer-events:auto;border:1px solid #333a3d;border-radius:60px;background:linear-gradient(180deg,#181b1d,#0a0c0d 60%,#111416);box-shadow:0 14px 32px #0009,inset 0 1px #e9f7ff0e;transform:translate3d(0,0,0);opacity:1}
+#rgah-header.rgah-docked .rgah-float-shell{transition:transform .44s cubic-bezier(.22,1,.36,1),opacity .28s ease;transform:translate3d(0,-16px,0);opacity:0;pointer-events:none}
+#rgah-header.rgah-docked.rgah-visible .rgah-float-shell{transform:translate3d(0,var(--rgah-lift),0);opacity:1;pointer-events:auto}
+#rgah-header.rgah-top-follow .rgah-float-shell,#rgah-header.rgah-focus-lock .rgah-float-shell{transition:none}
+#rgah-header .rgah-row{position:relative;display:grid;grid-template-columns:minmax(0,1fr) 226px minmax(0,1fr);align-items:center;gap:18px;height:86px;padding:0 22px}
+#rgah-header a{color:inherit;text-decoration:none;font:inherit;letter-spacing:inherit;transition:color .2s,background-color .2s}
+#rgah-header a:hover,#rgah-header summary:hover{color:var(--rgah-accent)}
+#rgah-header :is(a,button,summary,input):focus-visible{outline:2px solid var(--rgah-accent);outline-offset:4px;border-radius:3px}
+#rgah-header .rgah-logo{display:flex;align-items:center;justify-content:center;grid-column:2;grid-row:1;width:226px;min-height:70px;line-height:0;margin:0}
+#rgah-header .rgah-logo img{display:block;width:226px;height:auto;aspect-ratio:1240/307;max-width:100%;object-fit:contain;filter:brightness(1.4);border:0;padding:0;margin:0;background:none}
+#rgah-header .rgah-left{grid-column:1;grid-row:1;display:flex;align-items:center;gap:13px;min-width:0}
+#rgah-header .rgah-menu{border-right:1px solid #32383c;padding-right:14px!important;margin-right:4px!important}
+#rgah-header .rgah-desktop-nav{display:flex;align-items:center;white-space:nowrap}
+#rgah-header .rgah-desktop-nav>a{display:flex;align-items:center;min-height:44px;font-size:12px;font-weight:500;color:#c0c7cc}
+#rgah-header .rgah-tools{display:flex;align-items:center;justify-content:flex-end;gap:10px;grid-column:3;grid-row:1;min-width:0}
+#rgah-header .rgah-control{display:flex;align-items:center;justify-content:center;width:38px;height:44px;min-height:44px;border:0;background:none;border-radius:6px;color:#c5cbd0;cursor:pointer;padding:10px;margin:0}
+#rgah-header .rgah-control:hover{color:var(--rgah-accent);background:#d9eff906}
+#rgah-header svg{width:19px;height:19px;flex-shrink:0;display:block}
+#rgah-header summary{list-style:none;cursor:pointer;color:var(--rgah-silver)}
+#rgah-header summary::-webkit-details-marker{display:none}
+#rgah-header .rgah-popover{position:static;margin:0;padding:0;border:0}
+#rgah-header .rgah-panel{position:absolute;z-index:9;top:calc(100% + 12px);right:18px;width:min(320px,calc(100% - 36px));padding:14px;background:#15191c;border:1px solid #3d464d;border-radius:8px;box-shadow:0 16px 30px #0009;color:var(--rgah-silver);max-height:min(620px,calc(var(--rgah-view) - 130px));overflow-y:auto;overscroll-behavior:contain}
+#rgah-header .rgah-menu-panel{left:18px;right:auto}
+#rgah-header .rgah-panel a{display:flex;align-items:center;min-height:46px;padding:10px 12px;border-radius:4px;font-size:13px}
+#rgah-header .rgah-panel a:hover{background:#293137;color:var(--rgah-accent)}
+#rgah-header .rgah-search-form{padding:18px}
+#rgah-header .rgah-search-form label{display:block;margin-bottom:12px;font-size:12px;color:#d9e0e5}
+#rgah-header .rgah-search-form>div{display:flex;align-items:center;border:1px solid #57636d;border-radius:5px}
+#rgah-header .rgah-search-form input{width:100%;min-width:0;padding:11px 12px;color:#eef2f5;background:#080b0d;border:0;border-radius:5px 0 0 5px;font:400 16px/1.4 RGAperture,sans-serif}
+#rgah-header .rgah-search-form button{display:flex;align-items:center;justify-content:center;min-width:44px;min-height:46px;padding:10px;color:var(--rgah-accent);border:0;background:#263137;border-radius:0 5px 5px 0;cursor:pointer}
+#rgah-header .rgah-mobile-search{position:static;width:100%;margin-top:10px;padding:14px 2px 2px;border-top:1px solid #414a50;overflow:visible;max-height:none;box-shadow:none;border-radius:0}
+#rgah-header .rgah-wishlist{display:none}
+#rgah-header .rgah-cart{display:flex;align-items:center;min-width:38px;min-height:44px}
+#rgah-header .wc-block-mini-cart{margin:0;color:var(--rgah-silver)}
+#rgah-header .wc-block-mini-cart__button{display:flex;justify-content:center;align-items:center;min-width:38px;min-height:44px;margin:0;padding:8px;border:0;border-radius:6px;background:none;color:#c5cbd0;font:inherit;cursor:pointer}
+#rgah-header .wc-block-mini-cart__button:hover{color:var(--rgah-accent);background:#d9eff906}
+#rgah-header .wc-block-mini-cart__amount{display:none}
+#rgah-header .wc-block-mini-cart__badge{background:var(--rgah-accent);color:#122027;font-size:10px;min-width:15px;min-height:15px}
+#rgah-header .wc-block-mini-cart__icon{width:22px;height:22px}
+#rgah-header .rgah-trace{position:absolute;top:-1px;left:16%;right:16%;height:1px;overflow:hidden;border-radius:50%;pointer-events:none}
+#rgah-header .rgah-trace:after{content:'';display:block;height:1px;width:38%;background:linear-gradient(90deg,transparent,var(--rgah-accent),#efffff,transparent);animation:rgah-float-glint 8s ease-in-out infinite}
+#rgah-header .rgah-bottom-light{position:absolute;left:32%;right:32%;height:1px;bottom:-1px;background:linear-gradient(90deg,transparent,var(--rgah-accent),transparent);opacity:.35;pointer-events:none}
+@keyframes rgah-float-glint{0%{transform:translateX(-110%);opacity:.2}50%{opacity:.9}100%{transform:translateX(370%);opacity:.2}}
+body.rgah-enabled .wc-block-mini-cart__drawer,body.rgah-enabled .wc-block-mini-cart__drawer .wc-block-components-drawer__content,body.rgra-auth-page .wc-block-mini-cart__drawer,body.rgra-auth-page .wc-block-mini-cart__drawer .wc-block-components-drawer__content{background:#1b2024;color:#d9e0e5;font-family:RGAperture,'Exo 2',sans-serif}
+body.rgah-enabled .wc-block-mini-cart__drawer .wc-block-components-drawer__close,body.rgra-auth-page .wc-block-mini-cart__drawer .wc-block-components-drawer__close{color:#d9e0e5;min-width:44px;min-height:44px}
+body.rgah-enabled .wc-block-mini-cart__drawer :is(h2,p,a),body.rgra-auth-page .wc-block-mini-cart__drawer :is(h2,p,a){color:inherit}
+body.rgah-enabled #ion-account .topbar .breadcrumbs{margin-right:auto}
+body.rgra-auth-page #rg-access-root .app{min-height:calc(100svh - 130px)}
+@media(min-width:681px){body.rgah-enabled #ion-account .sidebar{top:108px;height:calc(100svh - 108px)}}
+@media(pointer:coarse){#rgah-header .rgah-control,#rgah-header .wc-block-mini-cart__button{min-width:44px;width:44px}}
+@media(max-width:850px){#rgah-header .rgah-tools{gap:4px}#rgah-header .rgah-left{gap:8px}}
+@media(max-width:680px){#rgah-header{--rgah-slot:110px;--rgah-inset:16px;--rgah-pinned:8px;padding-inline:8px}#rgah-header .rgah-float-shell{border-radius:22px}#rgah-header .rgah-row{height:76px;grid-template-columns:44px minmax(0,1fr) 44px;gap:3px;padding-inline:8px}#rgah-header .rgah-logo{width:100%;min-width:0;min-height:70px}#rgah-header .rgah-logo img{width:min(100%,210px)}#rgah-header .rgah-menu{border:0;padding:0!important;margin:0!important}#rgah-header .rgah-control,#rgah-header .wc-block-mini-cart__button{width:44px;min-width:44px}#rgah-header .rgah-account,#rgah-header .rgah-search,#rgah-header .rgah-desktop-nav{display:none}#rgah-header .rgah-panel{left:8px;right:auto;width:min(330px,calc(100% - 16px));max-height:calc(var(--rgah-view) - 116px)}#rgah-header .rgah-mobile-search{width:100%;max-height:none}body.rgra-auth-page #rg-access-root .app{min-height:calc(100svh - 110px)}}
+@media(prefers-reduced-motion:reduce){#rgah-header .rgah-float-shell,#rgah-header a{transition:none!important}#rgah-header .rgah-trace:after{animation:none}}
+@media print{#rgah-header{display:none!important}}
+</style></head><body style="margin:0;background:#111416">        <header id="rgah-header" class="rgah-header" data-rgah-theme="cyan" style="--rgah-accent:#65edf6">
+          <div class="rgah-float-shell"><span class="rgah-trace" aria-hidden="true"></span>
+          <div class="rgah-row">
+            <div class="rgah-left">
+              <details class="rgah-menu rgah-popover"><summary class="rgah-control" role="button" aria-label="Open navigation menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h12M4 17h16"/></svg></summary><nav class="rgah-panel rgah-menu-panel" aria-label="Main navigation"><a href="https://rg-redline.com/shop/">Equipment</a><a href="https://rg-redline.com/about/">About REDLINE</a><a href="https://rg-redline.com/my-account/wishlist/">Wishlist</a><a href="https://rg-redline.com/my-account/">My account</a><a href="https://rg-redline.com/shipping-policy/">Shipping policy</a><a href="https://rg-redline.com/returns-and-refunds/">Returns &amp; refunds</a><a href="https://rg-redline.com/privacy-policy/">Privacy policy</a><a href="https://rg-redline.com/terms-and-conditions/">Terms &amp; conditions</a><form class="rgah-search-form rgah-mobile-search" role="search" action="https://rg-redline.com/" method="get"><label for="rgah-mobile-query">Search REDLINE</label><div><input id="rgah-mobile-query" name="s" type="search" placeholder="Search equipment" required><button type="submit" aria-label="Search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg></button></div></form></nav></details>
+              <nav class="rgah-desktop-nav" aria-label="Equipment"><a href="https://rg-redline.com/shop/">Equipment</a></nav>
+            </div>
+            <a class="rgah-logo" href="https://rg-redline.com/" aria-label="REDLINE home"><img src="../../rg-redline-aperture-header/assets/redline-cyan.svg?ver=1.0.6" alt="REDLINE" width="1240" height="307" loading="eager" fetchpriority="high" decoding="async"></a>
+            <div class="rgah-tools">
+              <details class="rgah-search rgah-popover"><summary class="rgah-control" role="button" aria-label="Open search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg></summary><form class="rgah-panel rgah-search-form" role="search" action="https://rg-redline.com/" method="get"><label for="rgah-query">Search REDLINE</label><div><input id="rgah-query" name="s" type="search" placeholder="Search equipment" required><button type="submit" aria-label="Search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg></button></div></form></details>
+              <a class="rgah-control rgah-wishlist" href="https://rg-redline.com/my-account/wishlist/" aria-label="Wishlist"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 20-8-8a5 5 0 0 1 7-7l1 1 1-1a5 5 0 0 1 7 7Z"/></svg></a>
+              <a class="rgah-control rgah-account" href="https://rg-redline.com/my-account/" aria-label="My account"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="8" r="3.5"/><path d="M5 21v-2a7 7 0 0 1 14 0v2"/></svg></a>
+              <div class="rgah-cart"><button data-native-cart-stub>Cart</button></div>
+            </div>
+          </div><span class="rgah-bottom-light" aria-hidden="true"></span></div>
+        </header>
+        <main style="padding:40px;color:#ddd;font-family:sans-serif;min-height:4000px"><h1>Float candidate</h1><a href="#deep">Deep section</a><section id="deep" style="margin-top:2000px"><h2>Deep section</h2><a href="#rgah-header">Back to top</a></section></main><script>(() => {
+  'use strict';
+  // Independent state machine: one cancellable delay, no animation clocks or clones.
+  function createSticky({paint, setTimer = setTimeout, clearTimer = clearTimeout, delay = 180}) {
+    let active = false, visible = false, first = false, timer = null;
+    let previous = 0, direction = 0, travel = 0;
+    const cancel = () => { if (timer !== null) clearTimer(timer); timer = null; };
+    const emit = () => paint({active, visible, waiting: timer !== null});
+    const reveal = () => {
+      if (visible || timer !== null) return;
+      timer = setTimer(() => { timer = null; if (!active) return; first = false; visible = true; travel = 0; emit(); }, delay);
+    };
+    return {
+      update(y, height, locked = false) {
+        y = Math.max(0, y);
+        if (y <= 2) { cancel(); active = visible = first = false; travel = 0; direction = 0; previous = y; emit(); return; }
+        if (!active) {
+          if (y > height + 8) {
+            active = true; previous = y;
+            // Focus/keyboard auto-scroll must never make a live field inert.
+            if (locked) { first = false; visible = true; }
+            else { first = true; reveal(); }
+          }
+          emit(); return;
+        }
+        if (locked || y < height + 8) { cancel(); first = false; visible = true; previous = y; travel = 0; emit(); return; }
+        const delta = y - previous;
+        const nextDirection = Math.sign(delta);
+        if (nextDirection && nextDirection !== direction) { direction = nextDirection; travel = 0; }
+        travel += Math.abs(delta); previous = y;
+        if (travel >= 16) {
+          if (direction > 0 && !first) { cancel(); visible = false; }
+          else if (direction < 0) reveal();
+          travel = 0;
+        }
+        emit();
+      },
+      destroy() { cancel(); },
+    };
+  }
+  if (typeof module !== 'undefined' && module.exports) { module.exports = {createSticky}; return; }
+  const header = document.getElementById('rgah-header');
+  if (!header) return;
+  const shell = header.querySelector('.rgah-float-shell');
+  if (!shell) return;
+  const panels = [...header.querySelectorAll('.rgah-popover')];
+  let pending = false, currentY = 0, height = 130;
+  const engine = createSticky({paint(state) {
+    header.classList.toggle('rgah-docked', state.active);
+    header.classList.toggle('rgah-visible', state.visible);
+    const label = !state.active ? 'natural' : state.visible ? 'visible' : state.waiting ? 'waiting' : 'hidden';
+    if (header.dataset.rgahState !== label) header.dataset.rgahState = label;
+    shell.inert = state.active && !state.visible;
+  }});
+  const update = () => {
+    pending = false;
+    const style = getComputedStyle(header);
+    height = header.offsetHeight;
+    const inset = parseFloat(style.getPropertyValue('--rgah-inset')) || 24;
+    const pinned = parseFloat(style.getPropertyValue('--rgah-pinned')) || 10;
+    currentY = Math.max(0, window.scrollY);
+    const lift = Math.max(0, Math.min(currentY, height) + pinned - inset);
+    const viewportHeight = window.visualViewport?.height || window.innerHeight;
+    const locked = panels.some(panel => panel.open) || header.contains(document.activeElement);
+    header.style.setProperty('--rgah-lift', `${lift}px`);
+    header.style.setProperty('--rgah-view', `${viewportHeight}px`);
+    header.classList.toggle('rgah-top-follow', currentY < height + 8);
+    header.classList.toggle('rgah-focus-lock', locked);
+    engine.update(currentY, height, locked);
+  };
+  const schedule = () => { if (!pending) { pending = true; requestAnimationFrame(update); } };
+  const close = (panel, focus = false) => { panel.open = false; if (focus) panel.querySelector('summary')?.focus(); };
+  panels.forEach(panel => {
+    const summary = panel.querySelector('summary');
+    summary?.setAttribute('aria-expanded', String(panel.open));
+    panel.addEventListener('toggle', () => {
+      summary?.setAttribute('aria-expanded', String(panel.open));
+      if (panel.open) panels.filter(other => other !== panel).forEach(other => close(other));
+      schedule();
+    });
+  });
+  document.addEventListener('click', event => { panels.filter(panel => panel.open && !panel.contains(event.target)).forEach(panel => close(panel)); });
+  header.addEventListener('keydown', event => {
+    if (event.key !== 'Escape') return;
+    const panel = panels.find(item => item.open);
+    if (panel) { event.preventDefault(); close(panel, true); }
+  });
+  document.addEventListener('focusin', event => { panels.filter(panel => panel.open && !panel.contains(event.target)).forEach(panel => close(panel)); schedule(); });
+  window.addEventListener('scroll', schedule, {passive:true});
+  window.addEventListener('resize', schedule, {passive:true});
+  window.addEventListener('pageshow', schedule);
+  window.visualViewport?.addEventListener('resize', schedule, {passive:true});
+  update();
+})();
+</script></body></html>
