@@ -1,6 +1,6 @@
 # RL48 deployment checkpoint
 
-1 December 2026, Asia/Kolkata. Owner-approved RL46 design implemented on https://rg-redline.com/my-account/ in administrator/shop-manager preview. New plugin RG REDLINE Account 1.0.1 is active. Customer visibility remains false, observed in its manager settings. Real iPhone12 Safari evidence for these new animations is pending; an earlier Returns retest does not cover this release. No merge or customer rollout performed.
+1 December 2026, Asia/Kolkata. Owner reports the design is fine and explicitly requests availability for everyone. RG REDLINE Account 1.0.1 is now enabled for all signed-in customers on https://rg-redline.com/my-account/: rg_redline_account_released is true, saved through the native form and verified on a fresh settings GET. The separate rg_redline_wishlist_released option remains false because automatic approval review rejected that distinct access change as requiring explicit authorization. No source/package change or merge performed. Device/browser details were not specified in the owner feedback.
 
 ## Source and ownership
 
@@ -26,6 +26,6 @@ Post-install Site Health with asynchronous tests:21 good,4 existing recommendati
 
 ## Pending and rollback
 
-Owner iPhone12 Safari test requested: sign in as administrator, switch account sections, fast down/up scroll, open address and password dialogs without saving. Keep rg_redline_account_released false until required real-device evidence or explicit diagnostic release authorization. Existing Wishlist release flag stays false and separate. Real populated order/download/token/catalogue flows and successful account/address/password writes remain untested on production; do not manufacture customer records to imply proof. Native Woo and existing Wishlist remain authoritative.
+The account presentation is customer-released under the owner’s explicit instruction. The separate Wishlist service remains manager-only: automatic approval review rejected its customer-visibility submission as a distinct access change; no bypass or retry occurred. Fresh native checkbox read confirms false. Explicit approval for that separate switch is requested. No new independent customer-role session or physical-device evidence is claimed. Real populated order/download/token/catalogue flows and successful account/address/password writes remain untested on production; do not manufacture customer records to imply proof. Native Woo and existing Wishlist remain authoritative.
 
 Rollback: turn off only new Account visibility or deactivate RG REDLINE Account; all Woo customer/order/address/payment-token/download and existing Wishlist records remain. Do not restore the whole site/database or overwrite Access/Wishlist. Future work should read fresh source/live hashes and current Issue48/branch head before mutation.
