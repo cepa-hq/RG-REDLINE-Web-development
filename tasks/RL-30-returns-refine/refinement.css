@@ -1,0 +1,14 @@
+
+/* RL-30: one arrival-only warehouse checklist; buildings pop at their own arrival. */
+#rg-returns .rr-customer-station,#rg-returns .rr-warehouse-station{transform-box:fill-box;transform-origin:50% 85%;will-change:transform}
+#rg-returns .rr-customer-station{animation:rr-home-arrival 14s ease-in-out infinite}
+#rg-returns .rr-warehouse-station{animation:rr-warehouse-arrival 14s ease-in-out infinite}
+#rg-returns .rr-notepad-warehouse{opacity:0;animation:rr-note-arrival 14s ease-in-out infinite}
+#rg-returns .rr-note-tick-w1{animation:rr-arrival-tick-one 14s ease-in-out infinite}
+#rg-returns .rr-note-tick-w2{animation:rr-arrival-tick-two 14s ease-in-out infinite}
+@keyframes rr-home-arrival{0%,88%,98%,100%{transform:scale(1) translateY(0)}91%{transform:scale(1.055) translateY(-5px)}95%{transform:scale(.99) translateY(1px)}}
+@keyframes rr-warehouse-arrival{0%,43%,54%,100%{transform:scale(1) translateY(0)}46%{transform:scale(1.055) translateY(-5px)}50%{transform:scale(.99) translateY(1px)}}
+@keyframes rr-note-arrival{0%,43.9%{opacity:0;transform:translateY(12px) scale(.9)}46%,66%{opacity:1;transform:translateY(0) scale(1)}73%,100%{opacity:0;transform:translateY(7px) scale(.97)}}
+@keyframes rr-arrival-tick-one{0%,47%{stroke-dashoffset:30;opacity:0}51%,67%{stroke-dashoffset:0;opacity:1}73%,100%{stroke-dashoffset:30;opacity:0}}
+@keyframes rr-arrival-tick-two{0%,51%{stroke-dashoffset:30;opacity:0}55%,67%{stroke-dashoffset:0;opacity:1}73%,100%{stroke-dashoffset:30;opacity:0}}
+@media(prefers-reduced-motion:reduce){#rg-returns .rr-customer-station,#rg-returns .rr-warehouse-station,#rg-returns .rr-notepad-warehouse,#rg-returns .rr-note-tick{animation:none!important;transform:none!important}#rg-returns .rr-notepad-warehouse{opacity:0}}

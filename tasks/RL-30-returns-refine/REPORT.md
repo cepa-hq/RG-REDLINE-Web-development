@@ -1,0 +1,11 @@
+# RL-30 — Returns animation refinement
+
+Owner-requested visual-only revision to published page9 at https://rg-redline.com/returns-and-refunds/. Agent codex-redline-returns-refine; branch agent/codex-redline-returns-refine/rl-30-returns-refine; base main095c3b135178745e7f762ed114cd5d80c829b4e6. Prior RL28 claim released and open work checked. Existing project instructions remain applicable with later owner motion/visual directions.
+
+Removed human and old building; original cartoon-style pitched-roof house with porch and two pillars replaces them. MountedYour Home andWarehouse nameplates identify the stations. Removed customer notepad, central circle emblem and arrival rings/halo effects. Warehouse notepad alone remains, initially hidden: parcel reaches warehouse at44% of cycle, notepad reveals, first tick begins47%, second51%, then fades away during return travel. Buildings scale/pop at their respective arrivals. Native package loop shortened18 to14seconds with coordinated CSS timings. No libraries, network assets or on-site pause controls added.
+
+Before SHA2563decbf5ecda36316a0ac8b98f019e9f9028ce9ffc35b1f87b331a25eca84fbc5; after598706ea7c3c462245642a9a1612e275bd7bbce73e47121ae7c0d718b16fa85c,172715bytes. Saved content matches. All58 policy text elements,14 cards and12TODOs preserved exactly. No navigation, policy, setting, plugin, commerce or other-page change. Single native HTML block retained; Node syntax passed. Before/checkpoint and reviewable after source included.
+
+Live browser reviewed house/two pillars/nameplates, absent figure and circles, one hidden notepad during travel and visible notepad/ticks with package at warehouse, both named building pop animations and14s motion. Desktop no horizontal overflow. Anonymous HTTP200 preserves all58 exact policy elements andnoindex. Mobile uses unchanged responsive viewBox; physical devices not retested for this focused edit.
+
+Rollback only page9 content from before-page9.html after fresh current-hash/ownership check. API has no atomic precondition; site/hash rechecked immediately before serial save. No database restore. Source PR draft/unmerged; release/file claim released for handoff after completion. Business field completion remains future launch work.

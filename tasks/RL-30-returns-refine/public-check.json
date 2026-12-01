@@ -1,0 +1,13 @@
+{
+  "http_status": 200,
+  "all58_policy_elements_exact": true,
+  "one_warehouse_notepad": true,
+  "noindex_retained": true,
+  "browser_house_and_tags_reviewed": true,
+  "live_notepad_hidden_during_travel": true,
+  "live_notepad_and_ticks_seen_at_warehouse": true,
+  "live_building_pop_animations": true,
+  "cycle_seconds": 14,
+  "desktop_overflow": false,
+  "limits": "Focused animation-only change. Mobile geometry remains inside the same responsive SVG viewBox; physical devices not retested."
+}
