@@ -1,0 +1,21 @@
+{
+  "privacy-native-block.html": {
+    "exact_policy_elements": 134,
+    "text_equality": true,
+    "pending_TODOs": 55,
+    "owner_appendix_excluded": true
+  },
+  "rendered-privacy.html": {
+    "exact_policy_elements": 134,
+    "text_equality": true,
+    "pending_TODOs": 55,
+    "owner_appendix_excluded": true
+  },
+  "release": {
+    "content_sha256": "71416400fa17ff79170b739805736ed09de41178f334f04964391b68c46543a2",
+    "bytes": 213986,
+    "native_html_blocks": 1,
+    "sections": 26,
+    "no_pause_toggle": true
+  }
+}
