@@ -1,0 +1,84 @@
+#rg-shipping{--green:#7df5a4;--silver:#c4c8cd}
+#rg-shipping .rs-ambient{background:radial-gradient(ellipse at 80% 6%,#16362027,transparent 48%),#000}
+#rg-shipping .rs-ambient svg{display:none}
+#rg-shipping .rs-hero{grid-template-columns:.78fr 1.22fr;min-height:680px;gap:20px;padding:38px 0 26px}
+#rg-shipping .rs-hero-copy{padding:0 0 25px;max-width:470px}
+#rg-shipping .rs-eyebrow{font-size:12px;font-weight:500;letter-spacing:.16em;color:#7ba28b;margin-bottom:21px;display:block}
+#rg-shipping h1{font-size:44px;letter-spacing:.035em;margin-bottom:25px;line-height:1.25}
+#rg-shipping .rs-hero-statement{font-size:25px;line-height:1.55;font-weight:500;letter-spacing:.015em;color:#adbbb1;margin-bottom:20px}
+#rg-shipping .rs-hero-statement span{color:#8adaaa}
+#rg-shipping .rs-hero-description{font-size:16px;line-height:1.85;color:#98a49d;max-width:390px}
+#rg-shipping .rs-meta{margin-top:23px;font-size:12px}
+#rg-shipping .rs-hero-qualifier{font-size:12px;line-height:1.8;color:#8d9b92;max-width:390px;margin-top:18px}
+#rg-shipping .rs-read{margin-top:26px;font-size:14px}
+#rg-shipping .rs-map-panel{position:relative;align-self:center;isolation:isolate;border:1px solid #9defb61c;border-radius:32px 12px 32px 32px;background:radial-gradient(ellipse at 45% 47%,#11382127,transparent 65%),linear-gradient(135deg,#111b142f,#03080550);box-shadow:inset 0 1px #c0ffd00b,0 24px 90px #0007;overflow:hidden;perspective:950px}
+#rg-shipping .rs-map-panel:before{content:'';position:absolute;top:0;left:16%;height:1px;width:46%;background:linear-gradient(90deg,transparent,#a4f5be99,transparent);animation:rs-map-edge 8s ease-in-out infinite}
+#rg-shipping .rs-map-top{display:flex;justify-content:space-between;gap:15px;padding:24px 25px 0;color:#7c9c89;font-size:10px;letter-spacing:.12em;font-weight:500}
+#rg-shipping .rs-map-tag{color:#a0dfb6;border:1px solid #8ec9a12c;padding:2px 8px;border-radius:4px;white-space:nowrap}
+#rg-shipping .rs-india{width:100%;height:auto;overflow:visible;position:relative;margin:-3px 0 -6px}
+#rg-shipping .rs-map-orbits{fill:none;stroke:#a8e4bc;stroke-width:.6;opacity:.095;stroke-dasharray:3 10}
+#rg-shipping .rs-land-depth{fill:#1a3b2540;stroke:#163e26;stroke-width:1;transform:translate(0,7px)}
+#rg-shipping .rs-map-surface{fill:url(#rs-mapfill);stroke:none}
+#rg-shipping .rs-map-outline{fill:none;stroke:#63c387;stroke-width:1.1;stroke-linejoin:round;filter:drop-shadow(0 0 3px #62f59b52);animation:rs-outline-breathe 5.5s ease-in-out infinite}
+#rg-shipping .rs-map-charge{fill:none;stroke:#beffd4;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:38 962;filter:drop-shadow(0 0 5px #69f39ca0);animation:rs-map-charge 14s linear infinite}
+#rg-shipping .rs-map-charge use:nth-child(2){stroke-width:1.8;stroke-dasharray:220 780}
+#rg-shipping .rs-map-charge use:nth-child(3){stroke-width:2;stroke-dasharray:350 650}
+#rg-shipping .rs-country-scan{animation:rs-country-scan 10s linear infinite}
+#rg-shipping .rs-country-wave{fill:#74f79d06;stroke:#89f6ae58;stroke-width:.5;transform-origin:276px 332px;animation:rs-country-wave 8s ease-out infinite}
+#rg-shipping .rs-wave-second{animation-delay:-4s}
+#rg-shipping .rs-route{fill:none;stroke:#77d79c;stroke-opacity:.2;stroke-width:1;stroke-dasharray:3 6}
+#rg-shipping .rs-route-signal{fill:none;stroke:#baffd2;stroke-width:1.6;stroke-dasharray:20 440;animation:rs-route-flow 10s linear infinite;opacity:.7}
+#rg-shipping .rs-aircraft{fill:#c7d3ca;stroke:#ebfff033;stroke-width:.5;filter:drop-shadow(0 1px 4px #94ffbd55);offset-rotate:auto;offset-anchor:0 0;animation:rs-flight 10s linear infinite}
+#rg-shipping .rs-node-point{fill:#aaffc8;filter:drop-shadow(0 0 4px #7bf2a5)}
+#rg-shipping .rs-node-echo{fill:none;stroke:#8cf4ad;stroke-width:1;opacity:0;transform-box:fill-box;transform-origin:center;animation:rs-node 4.5s ease-out var(--delay) infinite}
+#rg-shipping .rs-map-labels{font-size:17px;font-weight:500;letter-spacing:.09em;fill:#7eaa90}
+#rg-shipping .rs-map-labels path{fill:none;stroke:#8acfa242;stroke-width:1}
+#rg-shipping .rs-map-small{font-size:13px;letter-spacing:.09em}
+#rg-shipping .rs-inset-frame{fill:#07100bd9;stroke:#8bddaa40;stroke-width:1}
+#rg-shipping .rs-inset-link,#rg-shipping .rs-inset-rule{fill:none;stroke:#91f7b25c;stroke-width:1}
+#rg-shipping .rs-island-inset text{font-size:15px;letter-spacing:.08em;font-weight:500;fill:#a2bfac}
+#rg-shipping .rs-island-inset .rs-map-small{font-size:11px;fill:#60866e}
+#rg-shipping .rs-island-copy{fill:#7df5a412;stroke:#8af2ad;stroke-width:.9;filter:drop-shadow(0 0 2px #7df5a444);animation:rs-outline-breathe 5.5s ease-in-out -2s infinite}
+#rg-shipping .rs-map-corners{stroke:#9beaaf35;stroke-width:.8;fill:none}
+#rg-shipping .rs-map-panel figcaption{padding:0 25px 22px;display:flex;flex-direction:column;gap:4px;font-size:13px;line-height:1.6;color:#a5b8ab}
+#rg-shipping .rs-map-panel figcaption small{font-size:11px;color:#6f8978;line-height:1.7}
+#rg-shipping .rs-journey{display:grid;grid-template-columns:1fr 1.4fr 1fr;gap:0;margin:20px 0 32px;border:1px solid #a5edbc1b;border-radius:20px;overflow:hidden;background:linear-gradient(100deg,#07100aa6,#0c1711b8,#050b07a6);position:relative}
+#rg-shipping .rs-journey:before{content:'';position:absolute;height:1px;top:50%;left:3%;right:3%;background:linear-gradient(90deg,transparent,#8adcaa30,transparent);pointer-events:none}
+#rg-shipping .rs-journey-part{position:relative;display:flex;align-items:center;justify-content:center;gap:17px;min-height:116px;padding:22px;color:#a4b6aa}
+#rg-shipping .rs-journey-part+.rs-journey-part{border-left:1px solid #a0efb315}
+#rg-shipping .rs-journey-part>svg{width:37px;height:37px;stroke:#95b7a0;fill:none;stroke-width:1.15;position:relative;background:#0a130d}
+#rg-shipping .rs-journey-text{display:flex;flex-direction:column;gap:3px;background:#0a130d;position:relative}
+#rg-shipping .rs-journey-text b{font-size:14px;font-weight:500;color:#b0c9b9}
+#rg-shipping .rs-journey-text small{font-size:12px;line-height:1.6;color:#718d7c}
+#rg-shipping .rs-air-cargo{gap:20px;background:linear-gradient(90deg,#07140d40,#1b422332,#07140d40)}
+#rg-shipping .rs-air-cargo>svg{width:65px;height:45px;fill:#a8c4b1;stroke:none;overflow:visible;animation:rs-cargo-lift 6s ease-in-out infinite;background:none}
+#rg-shipping .rs-air-cargo:before{content:'';position:absolute;left:12%;top:57%;width:70%;height:1px;background:linear-gradient(90deg,transparent,#a7ffbf66,transparent);animation:rs-trail 6s ease-in-out infinite;transform-origin:right}
+#rg-shipping .rs-quick{margin-bottom:44px}
+#rg-shipping .rs-jump{min-height:84px;border-radius:17px}
+#rg-shipping .rs-jump-number{font-size:14px;color:#7ba68a}
+#rg-shipping .rs-cards{gap:27px}
+#rg-shipping .rs-card{--card-accent:#91e7b0;background:linear-gradient(135deg,#12251b22,#090e0c90 55%,#06110c55);border-radius:25px 10px 25px 25px}
+#rg-shipping .rs-card:nth-child(3n){--card-accent:#a0cfdf}
+#rg-shipping .rs-card-edge{right:20%;animation:rs-card-strip 8s ease-in-out infinite}
+#rg-shipping .rs-card:nth-child(2n) .rs-card-edge{animation-delay:-4s}
+#rg-shipping .rs-card:hover{transform:translateY(-4px);border-color:#92e7ad77}
+#rg-shipping .rs-card:hover .rs-card-edge{opacity:1;filter:drop-shadow(0 0 9px #a3ffbb);animation-duration:3s}
+#rg-shipping .rs-policy-intro{margin:0 0 27px;font-size:16px;line-height:1.9;color:#a2afa7}
+#rg-shipping .rs-source-note{font-size:11px!important;color:#75847b!important;line-height:1.7!important;margin-top:18px!important}
+@keyframes rs-map-charge{to{stroke-dashoffset:-1000}}
+@keyframes rs-map-edge{0%,100%{left:3%;opacity:.15}50%{left:53%;opacity:.8}}
+@keyframes rs-outline-breathe{0%,100%{opacity:.65}50%{opacity:1}}
+@keyframes rs-country-scan{to{transform:translateY(1000px)}}
+@keyframes rs-country-wave{0%{transform:scale(.1);opacity:0}10%{opacity:1}100%{transform:scale(15);opacity:0}}
+@keyframes rs-route-flow{to{stroke-dashoffset:-460}}
+@keyframes rs-flight{0%{offset-distance:0%;opacity:0}8%,85%{opacity:.9}100%{offset-distance:100%;opacity:0}}
+@keyframes rs-node{0%{opacity:.6;scale:.2}80%,100%{opacity:0;scale:1.6}}
+@keyframes rs-cargo-lift{0%,100%{transform:translate(-5px,3px) rotate(-5deg)}50%{transform:translate(12px,-5px) rotate(-8deg)}}
+@keyframes rs-trail{0%,100%{opacity:.15;scale:.8 1}50%{opacity:.7;scale:1.1 1}}
+@keyframes rs-card-strip{0%,100%{opacity:.18;transform:scaleX(.7)}50%{opacity:.6;transform:scaleX(1)}}
+@media(min-width:1550px){#rg-shipping .rs-hero{min-height:750px}}
+@media(max-width:1100px){#rg-shipping .rs-hero{grid-template-columns:.8fr 1.2fr;min-height:560px;gap:16px}#rg-shipping h1{font-size:37px}#rg-shipping .rs-hero-statement{font-size:21px}#rg-shipping .rs-hero-description{font-size:15px}#rg-shipping .rs-map-top{padding:19px 19px 0;font-size:9px}#rg-shipping .rs-map-panel figcaption{padding:0 19px 19px;font-size:12px}#rg-shipping .rs-journey-part{padding:19px;gap:12px}}
+@media(max-width:800px){#rg-shipping .rs-hero{grid-template-columns:.85fr 1.15fr;padding-top:34px;min-height:480px}#rg-shipping h1{font-size:32px}#rg-shipping .rs-eyebrow{font-size:10px;letter-spacing:.12em;margin-bottom:18px}#rg-shipping .rs-hero-statement{font-size:19px;margin-bottom:16px}#rg-shipping .rs-hero-description{font-size:14px;line-height:1.85}#rg-shipping .rs-hero-qualifier{font-size:11px}#rg-shipping .rs-hero-copy{padding:0}#rg-shipping .rs-map-top{font-size:8px;padding:16px 14px 0;letter-spacing:.06em;gap:7px}#rg-shipping .rs-map-panel figcaption{font-size:11px;padding:0 14px 15px}#rg-shipping .rs-map-panel figcaption small{font-size:10px}#rg-shipping .rs-journey{grid-template-columns:1fr 1.2fr 1fr;margin-top:12px}#rg-shipping .rs-journey-part{gap:10px;min-height:105px;padding:18px 13px}#rg-shipping .rs-journey-part>svg{width:29px;height:29px;flex-shrink:0}#rg-shipping .rs-air-cargo>svg{width:43px;height:37px}#rg-shipping .rs-journey-text b{font-size:12px}#rg-shipping .rs-journey-text small{font-size:11px}#rg-shipping .rs-quick{margin-bottom:29px}#rg-shipping .rs-jump{min-height:80px}}
+@media(max-width:600px){#rg-shipping .rs-hero{display:flex;flex-direction:column;align-items:stretch;padding:36px 0 0;gap:22px}#rg-shipping .rs-hero-copy{max-width:none;padding:0}#rg-shipping h1{font-size:32px;margin-bottom:19px}#rg-shipping .rs-eyebrow{font-size:11px}#rg-shipping .rs-hero-statement{font-size:21px;margin-bottom:16px}#rg-shipping .rs-hero-description{font-size:16px;max-width:none}#rg-shipping .rs-hero-description br{display:none}#rg-shipping .rs-hero-qualifier{font-size:12px;max-width:none;margin-top:15px}#rg-shipping .rs-meta{margin-top:18px}#rg-shipping .rs-read{margin-top:20px}#rg-shipping .rs-map-panel{width:100%;max-width:460px;margin-inline:auto;border-radius:24px 10px 24px 24px}#rg-shipping .rs-map-top{font-size:10px;gap:10px;padding:19px 18px 0}#rg-shipping .rs-map-panel figcaption{font-size:13px;padding:0 18px 19px}#rg-shipping .rs-map-panel figcaption small{font-size:11px}#rg-shipping .rs-journey{margin:20px 0 23px;grid-template-columns:1fr;border-radius:17px}#rg-shipping .rs-journey:before{display:none}#rg-shipping .rs-journey-part{justify-content:flex-start;min-height:85px;padding:18px 24px;gap:22px}#rg-shipping .rs-journey-part+.rs-journey-part{border-left:0;border-top:1px solid #a0efb315}#rg-shipping .rs-journey-part>svg{width:35px;height:35px}#rg-shipping .rs-air-cargo>svg{width:53px;height:35px;margin-left:-9px;margin-right:-9px}#rg-shipping .rs-journey-text b{font-size:14px}#rg-shipping .rs-journey-text small{font-size:12px}#rg-shipping .rs-journey-text{gap:1px}#rg-shipping .rs-quick{grid-template-columns:1fr;gap:8px}#rg-shipping .rs-jump{min-height:63px;grid-template-columns:24px 1fr 17px}#rg-shipping .rs-jump-number{display:block}#rg-shipping .rs-policy-intro{margin-bottom:23px}#rg-shipping .rs-card{padding:27px 22px 30px}}
+@media(prefers-reduced-motion:reduce){#rg-shipping *,#rg-shipping *:before,#rg-shipping *:after{animation:none!important;transition:none!important}#rg-shipping .rs-country-wave,#rg-shipping .rs-country-scan,#rg-shipping .rs-aircraft{display:none}}
+@media print{#rg-shipping .rs-map-panel,#rg-shipping .rs-journey,#rg-shipping .rs-hero-statement,#rg-shipping .rs-hero-description,#rg-shipping .rs-hero-qualifier,#rg-shipping .rs-eyebrow{display:none!important}}

@@ -1,0 +1,17 @@
+{
+  "page_id": 28,
+  "slug": "shipping-policy",
+  "template": "page-no-title",
+  "sections": 10,
+  "policy_text_elements": 28,
+  "pending_fields": 13,
+  "pending_unique": 12,
+  "block_sha256": "b39027f2f80c13ffa510308e78940e0d1d7fc6c14fcc6abfcf3327035b342e63",
+  "block_bytes": 202815,
+  "js_sha256": "7b830aa6de6ee266d6dd3b9bf7da0c858d1d32178a618535eda8963b6822fe88",
+  "font": "Exo 2",
+  "headings": "Brushed Silver #C4C8CD",
+  "external_animation_libraries": 0,
+  "continuous_js_animation_loops": 0,
+  "settings_changes": []
+}

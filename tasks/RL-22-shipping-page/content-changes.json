@@ -1,0 +1,13 @@
+{
+  "source_docx_sha256": "c41542748d5639b2606448663b0a27e7260e24de6ea8c6f491de2da399393a67",
+  "changes": [
+    {
+      "reason": "Owner current instruction confirms India-wide scope including island territories; PIN-code and product restrictions retained.",
+      "before": "We ship to [DELIVERY AREA]. Availability depends on courier serviceability for your PIN code and the product ordered. Remote locations may take longer or have fewer shipping options. Delivery to a home or business does not include delivery to a trail, campsite or expedition location. International delivery requires our written confirmation of availability, charges and conditions before payment.",
+      "after": "We ship to courier-serviceable PIN codes across India, including Andaman and Nicobar and Lakshadweep. Availability depends on courier serviceability for your PIN code and the product ordered. Remote locations may take longer or have fewer shipping options. Delivery to a home or business does not include delivery to a trail, campsite or expedition location. International delivery requires our written confirmation of availability, charges and conditions before payment."
+    }
+  ],
+  "added_to_section_3": "We ship using flight cargo where permitted for the product and destination, with courier delivery for the final journey. Battery restrictions or route availability may require surface transport.",
+  "omitted_cover_only": "Draft for review prepared29November2026; document title replaced by page title",
+  "excluded": "Owner notes and research and source register"
+}
