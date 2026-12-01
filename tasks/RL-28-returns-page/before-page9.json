@@ -1,0 +1,20 @@
+{
+  "id": 9,
+  "title": "Refund and Returns Policy",
+  "excerpt": "",
+  "status": "draft",
+  "date": "2026-11-27T19:43:57",
+  "modified": "2026-11-27T19:43:57",
+  "slug": "refund_returns",
+  "parent": 0,
+  "menu_order": 0,
+  "template": "",
+  "author": 1,
+  "link": "https://rg-redline.com/?page_id=9",
+  "meta": {
+    "_themeisle_gutenberg_block_has_review": false,
+    "footnotes": ""
+  },
+  "content_sha256": "310e36ac14b32cb482dc4fdd092e5445223dbb8188d7f76fe176d75c8127acb5",
+  "content_bytes": 5357
+}

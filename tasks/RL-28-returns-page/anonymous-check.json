@@ -1,0 +1,15 @@
+{
+  "status": 200,
+  "url": "https://rg-redline.com/returns-and-refunds/",
+  "canonical": [
+    "https://rg-redline.com/returns-and-refunds/"
+  ],
+  "robots": [
+    "noindex, nofollow"
+  ],
+  "policy_text_exact": 58,
+  "application_js_matches": true,
+  "native_motion_retained": true,
+  "test_harness_removed": true,
+  "bytes_rendered": 250997
+}

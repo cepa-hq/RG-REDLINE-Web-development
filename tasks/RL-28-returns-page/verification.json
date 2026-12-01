@@ -1,0 +1,15 @@
+{
+  "sections": 14,
+  "customer_text_elements_exact": 58,
+  "field_occurrences_and_TODOs": 12,
+  "unique_fields": 9,
+  "one_native_html_block": true,
+  "unique_ids": true,
+  "all_internal_anchors_resolve": true,
+  "heading_focus_and_shortcut_top_bar_fixes": true,
+  "one_native_svg_package_motion": true,
+  "no_external_animation_or_font_requests": true,
+  "block_sha256": "3decbf5ecda36316a0ac8b98f019e9f9028ce9ffc35b1f87b331a25eca84fbc5",
+  "website_published": true,
+  "live_content_sha256": "3decbf5ecda36316a0ac8b98f019e9f9028ce9ffc35b1f87b331a25eca84fbc5"
+}

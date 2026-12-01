@@ -1,0 +1,17 @@
+{
+  "page_id": 9,
+  "url": "https://rg-redline.com/returns-and-refunds/",
+  "native_blocks": 1,
+  "sections": 14,
+  "policy_text_elements": 58,
+  "pending_unique": 9,
+  "pending_occurrences": 12,
+  "before_sha256": "310e36ac14b32cb482dc4fdd092e5445223dbb8188d7f76fe176d75c8127acb5",
+  "after_sha256": "3decbf5ecda36316a0ac8b98f019e9f9028ce9ffc35b1f87b331a25eca84fbc5",
+  "bytes": 171019,
+  "gzip_bytes": 75025,
+  "scene_cycle_seconds": 18,
+  "external_fonts_or_scripts": 0,
+  "no_pause_ui": true,
+  "settings_changes": []
+}
