@@ -1,0 +1,89 @@
+[
+  {
+    "id": "S01",
+    "title": "Information Technology Act 2000",
+    "note": "India Code official statute portal. Applicable provisions must be read with amendments and the DPDP commencement schedule.",
+    "url": "https://www.indiacode.nic.in/indiacode/handle/123456789/1999?locale=en"
+  },
+  {
+    "id": "S02",
+    "title": "Information Technology SPDI Rules 2011",
+    "note": "GSR 313(E), 11 April 2011, rules 3 to 8; official PDF indexed text and the Government's 24 August 2011 clarification reviewed. Direct PDF retrieval timed out in this session; verify current instrument before publication.",
+    "url": "https://upload.indiacode.nic.in/showfile?actid=AC_CEN_45_76_00001_200021_1517807324077&filename=GSR313E_10511%281%29_0.pdf&type=rule",
+    "support_url": "https://www.pib.gov.in/newsite/erelcontent.aspx?lang=2&reg=48&relid=74990"
+  },
+  {
+    "id": "S03",
+    "title": "DPDP Act commencement notification",
+    "note": "MeitY official Gazette GSR 843(E), 13 November 2025. Institutional, one year and eighteen month tranches; this is the operative source for the staged Act dates.",
+    "url": "https://www.meity.gov.in/static/uploads/2025/11/c56ceae6c383460ca69577428d36828b.pdf"
+  },
+  {
+    "id": "S04",
+    "title": "Digital Personal Data Protection Act 2023",
+    "note": "India Code official text, including commencement footnote and sections 3 to 17, 27 and 44. Duties and rights must be read subject to the notified dates.",
+    "url": "https://www.indiacode.nic.in/bitstream/123456789/22037/1/a2023-22.pdf"
+  },
+  {
+    "id": "S05",
+    "title": "Digital Personal Data Protection Rules 2025",
+    "note": "MeitY final Gazette GSR 846(E), 13 November 2025. English text from Gazette page 24. Rules 3, 6 to 16 and commencement reviewed; the later correction changes specified references to publication in the Official Gazette.",
+    "url": "https://www.meity.gov.in/static/uploads/2025/11/53450e6e5dc0bfa85ebd78686cadad39.pdf"
+  },
+  {
+    "id": "S06",
+    "title": "Corrigendum to the DPDP Rules",
+    "note": "GSR 892(E), 10 December 2025, Gazette published 11 December 2025. Government instrument copy retrieved through eCourtsIndia; MeitY also lists the corrigendum dated 16 December 2025 as its portal publication entry.",
+    "url": "https://indiacode.ecourtsindia.com/doc/fb67b17e-e31c-4407-83ba-59f856dabc69.pdf",
+    "support_url": "https://www.meity.gov.in/documents/act-and-policies/digital-personal-data-protection-rules-2025-gDOxUjMtQWa"
+  },
+  {
+    "id": "S07",
+    "title": "CERT In cyber security directions and official FAQ",
+    "note": "Official directions landing page and May 2022 FAQ reviewed, including incident reporting and ICT log scope. The direction PDF itself timed out; official current advisory CIAD 2026 0062 corroborates the six hour incident reporting duty. Assess applicability and amendments at launch.",
+    "url": "https://www.cert-in.org.in/Directions70B.jsp",
+    "support_url": "https://www.cert-in.org.in/PDF/FAQs_on_CyberSecurityDirections_May2022.pdf"
+  },
+  {
+    "id": "S08",
+    "title": "CGST Act section 36",
+    "note": "CBIC official consolidated Act as on 1 January 2022, section 36: covered accounting records and proceedings extension. Apply only to the relevant registered person and recheck amendments and other accounting duties.",
+    "url": "https://cbic-gst.gov.in/pdf/CGST-Act-2017-amended-01012022.pdf"
+  },
+  {
+    "id": "S09",
+    "title": "TRAI commercial communications and consent",
+    "note": "Official press note 48/2025, 16 June 2025, describing the TCCCPR consent framework and digital consent pilot. Used for channel specific permission principles, not as a complete current messaging compliance manual.",
+    "url": "https://www.trai.gov.in/sites/default/files/2025-06/PR_No.48of2025.pdf"
+  },
+  {
+    "id": "S10",
+    "title": "Roun Groun Privacy Policy",
+    "note": "Published sister brand shopping and website notice retrieved 29 November 2026. Contacts, providers and absolute statements were not inherited by REDLINE.",
+    "url": "https://roungroun.com/privacy-policy/"
+  },
+  {
+    "id": "S11",
+    "title": "Garmin general Privacy Policy",
+    "note": "Current public search indexed policy text states 9 January 2026. Dynamic page body was not returned by the text opener; comparison limited to retrieved indexed text on accounts, purchases, sync, support, choices and scope. Archived connect_privacy.pdf was excluded as current evidence.",
+    "url": "https://www.garmin.com/en-US/privacy/global/policy/"
+  },
+  {
+    "id": "S12",
+    "title": "Garmin Outdoor and Recreation Privacy Policy",
+    "note": "Current indexed text states 9 January 2026 and identifies outdoor and connected service scope. Dynamic full body was unavailable to the text opener. No REDLINE product capability or Indian legal conclusion inferred from Garmin.",
+    "url": "https://www.garmin.com/en-IN/privacy/outdoor/policy/"
+  },
+  {
+    "id": "S13",
+    "title": "Suunto Customer Privacy Policy",
+    "note": "Official India facing notice retrieved 29 November 2026, with an effective date displayed as 10 October 2024. Compared device, sensor, location, permission, recipient and retention subjects; foreign commitments not adopted as law.",
+    "url": "https://www.suunto.com/en-in/Privacy-Policy/"
+  },
+  {
+    "id": "S14",
+    "title": "boAt Privacy Policy",
+    "note": "Current official Indian electronics and wearable notice retrieved 29 November 2026. Compared general and device specific notice structure, data categories, providers and controls. Its actual practices and legal assertions were not treated as REDLINE facts.",
+    "url": "https://www.boat-lifestyle.com/pages/privacy-policy"
+  }
+]
