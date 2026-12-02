@@ -1,0 +1,131 @@
+{
+  "runtime_commit": "8914d9eff3327affd7120df9de2345611a9a164c",
+  "version": "1.0.7",
+  "production": "https://rg-redline.com",
+  "package": {
+    "bytes": 582088,
+    "sha256": "f5cbc404bb091ec37d3a30b5b9e920368fa83ece82b0a3b65e4b292ac6750c7c",
+    "git_blob": "cbe458dd5d80b7448edad80241de7c8e80f2b74f"
+  },
+  "checks": {
+    "php_assertions": 44,
+    "sticky_cases": 7,
+    "stability_regressions": 12,
+    "anonymous_routes": 13,
+    "exact_served_assets": 7,
+    "responsive_frame_widths": [
+      320,
+      360,
+      375,
+      390,
+      430,
+      680,
+      768,
+      1024
+    ],
+    "overflow": false,
+    "logo_center_delta_px": 0,
+    "live_desktop": {
+      "cycles": 2,
+      "fixed_top": 10,
+      "natural_top": 24,
+      "track_width": 1312,
+      "shell_width": 1312,
+      "transition_seconds": [
+        0.9,
+        0.55
+      ]
+    },
+    "live_returns_phone": {
+      "width": 375,
+      "cycles": 2,
+      "fixed_top": 8,
+      "natural_top": 16,
+      "short_viewport": 480,
+      "menu_bottom": 461,
+      "menu_scrollable": true,
+      "input_focus_retained": true
+    },
+    "native_empty_cart": true,
+    "search_escape": true
+  },
+  "page_preservation": [
+    {
+      "id": 14,
+      "hash": "a273873c41ff0dc0ce8890ad21a8a56530e6d40299116a3f35dec0205a7282e5",
+      "modified": "2026-11-29T19:28:33",
+      "unchanged": true
+    },
+    {
+      "id": 19,
+      "hash": "4ac14c939c0437d353c8fc2fa095e95f36ab9757e375a4309e4d3c88c19dd96f",
+      "modified": "2026-11-29T19:28:39",
+      "unchanged": true
+    },
+    {
+      "id": 3,
+      "hash": "ec3f776a96b4f762b5a92c1e91c42fa9b99008edee1a094b8bfcdbefacad3ec0",
+      "modified": "2026-11-29T19:28:48",
+      "unchanged": true
+    },
+    {
+      "id": 21,
+      "hash": "a17d2d826a2f3cf4b6350758c3a62d586795e673e20d17ff4baf09a29e648aff",
+      "modified": "2026-11-29T19:28:43",
+      "unchanged": true
+    },
+    {
+      "id": 28,
+      "hash": "ffa1d1fa2d9c67deae573f3af3686f330d22606ee6bd44596fb8c5788bb22f5d",
+      "modified": "2026-11-29T19:28:53",
+      "unchanged": true
+    },
+    {
+      "id": 9,
+      "hash": "622b0fce9fb68a6fce03a384a529ac3f2bba9810f6aa03e87f11ff3beb63e996",
+      "modified": "2026-11-29T19:42:25",
+      "unchanged": true
+    },
+    {
+      "id": 8,
+      "hash": "91793c7142ce612ecaf0f78a8f87474898a2cd22ca75bd44a7cf04a684f12200",
+      "modified": "2026-11-27T19:43:57",
+      "unchanged": true
+    },
+    {
+      "id": 6,
+      "hash": "eb5aa8dff8888e9386eb2e6216c3b69d67e8214904b6a4da8e9599fd3ffa0a82",
+      "modified": "2026-11-28T02:35:52",
+      "unchanged": true
+    },
+    {
+      "id": 7,
+      "hash": "5beaa3e7a0b206e553928e70dbb82b0d03aea5d0ef911d06e496a106eb4bcf62",
+      "modified": "2026-11-27T19:43:57",
+      "unchanged": true
+    }
+  ],
+  "diagnostic": {
+    "id": 69,
+    "never_published": true,
+    "expected_hash": "f0023c7e44d65f6bb5b46dbaf2cb58bbed5f71e299da02b5841164b030781d97",
+    "final_status": "trash"
+  },
+  "health": {
+    "good": 20,
+    "recommended": 5,
+    "critical": 0,
+    "async": true
+  },
+  "php_log": {
+    "new_entries": 0,
+    "bytes": 1601,
+    "modified": "2026-12-01T17:40:17Z",
+    "old_entries": 3
+  },
+  "limitations": [
+    "Chromium responsive frames are not physical iPhone Safari",
+    "No customer/order/payment/auth data mutations or populated commerce test"
+  ],
+  "rollback": "Reinstall retained1.0.6 ZIP; no database restore"
+}
