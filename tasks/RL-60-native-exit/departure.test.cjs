@@ -7,7 +7,7 @@ function fixture(js){
  let y=0,id=0,reads=0;const frames=new Map(),jobs=new Map();
  Object.defineProperty(w,'scrollY',{get:()=>y});
  Object.defineProperty(h,'offsetHeight',{get(){reads++;return 130}});
- h.getBoundingClientRect=()=>{reads++;return{top:h.classList.contains('rgah-docked')?-14:-y}};
+ h.getBoundingClientRect=()=>{reads++;return{top:-y}};
  w.requestAnimationFrame=fn=>{frames.set(++id,fn);return id};
  w.setTimeout=(fn,ms)=>{jobs.set(++id,{fn,ms});return id};w.clearTimeout=id=>jobs.delete(id);
  w.ResizeObserver=class{observe(){}};
