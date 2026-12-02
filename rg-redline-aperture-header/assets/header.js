@@ -2,13 +2,18 @@
   'use strict';
   // Independent state machine: one cancellable delay, no animation clocks or clones.
   function createSticky({paint, setTimer = setTimeout, clearTimer = clearTimeout, delay = 260}) {
-    let active = false, visible = false, timer = null;
+    let active = false, visible = false, timer = null, previous = '';
     const cancel = () => { if (timer !== null) clearTimer(timer); timer = null; };
-    const emit = () => paint({active, visible, waiting: timer !== null});
+    const emit = () => {
+      const state = {active, visible, waiting: timer !== null};
+      const key = `${active}:${visible}:${state.waiting}`;
+      if (key !== previous) { previous = key; paint(state); }
+      return state;
+    };
     return {
       update(y, height, locked = false) {
         y = Math.max(0, y);
-        if (y <= 2) { cancel(); active = visible = false; emit(); return; }
+        if (y <= 2) { cancel(); active = visible = false; return emit(); }
         if (!active && y > height + 8) {
           active = true;
           if (!locked) timer = setTimer(() => { timer = null; if (active) { visible = true; emit(); } }, delay);
@@ -16,7 +21,7 @@
         // Once returned, stay pinned through every later scroll direction.
         // Keyboard/menu auto-scroll bypasses the decorative entrance delay.
         if (active && (locked || y < height + 8)) { cancel(); visible = true; }
-        emit();
+        return emit();
       },
       destroy() { cancel(); },
     };
@@ -27,31 +32,48 @@
   const shell = header.querySelector('.rgah-float-shell');
   if (!shell) return;
   const panels = [...header.querySelectorAll('.rgah-popover')];
-  let pending = false, currentY = 0, height = 130;
+  // Geometry changes on layout/viewport changes, never on ordinary scroll frames.
+  // The same capsule stays fixed throughout; only its transform follows the top.
+  let pending = false, geometryDirty = true, currentY = 0;
+  let height = 130, inset = 24, pinned = 10, origin = 0, lastView = 0, lastShift = null, wasVisible = false;
+  const shift = state => {
+    const value = !state.active ? origin + inset - pinned - currentY :
+      state.visible ? Math.max(0, origin + inset - pinned - currentY) : -height - pinned - 24;
+    const rounded = Math.round(value * 100) / 100;
+    if (rounded !== lastShift) { lastShift = rounded; shell.style.setProperty('--rgah-shift', `${rounded}px`); }
+  };
   const engine = createSticky({paint(state) {
+    if (state.visible && !wasVisible) header.classList.add('rgah-entering');
+    wasVisible = state.visible;
     header.classList.toggle('rgah-docked', state.active);
     header.classList.toggle('rgah-visible', state.visible);
     const label = !state.active ? 'natural' : state.visible ? 'visible' : state.waiting ? 'waiting' : 'hidden';
     if (header.dataset.rgahState !== label) header.dataset.rgahState = label;
     shell.inert = state.active && !state.visible;
+    shift(state);
   }});
   const update = () => {
     pending = false;
-    const style = getComputedStyle(header);
-    height = header.offsetHeight;
-    const inset = parseFloat(style.getPropertyValue('--rgah-inset')) || 24;
-    const pinned = parseFloat(style.getPropertyValue('--rgah-pinned')) || 10;
     currentY = Math.max(0, window.scrollY);
-    const naturalTop = Math.max(pinned, header.getBoundingClientRect().top + inset);
-    const viewportHeight = window.visualViewport?.height || window.innerHeight;
+    let viewportHeight = lastView;
+    if (geometryDirty) {
+      geometryDirty = false;
+      const style = getComputedStyle(header);
+      height = header.offsetHeight;
+      inset = parseFloat(style.getPropertyValue('--rgah-inset')) || 24;
+      pinned = parseFloat(style.getPropertyValue('--rgah-pinned')) || 10;
+      origin = header.getBoundingClientRect().top + currentY;
+      viewportHeight = Math.round(window.visualViewport?.height || window.innerHeight);
+    }
     const locked = panels.some(panel => panel.open) || header.contains(document.activeElement);
-    header.style.setProperty('--rgah-natural-top', `${naturalTop}px`);
-    header.style.setProperty('--rgah-view', `${viewportHeight}px`);
-    header.classList.toggle('rgah-top-follow', currentY < height + 8);
-    header.classList.toggle('rgah-focus-lock', locked);
-    engine.update(currentY, height, locked);
+    if (viewportHeight !== lastView) { lastView = viewportHeight; header.style.setProperty('--rgah-view', `${lastView}px`); }
+    shift(engine.update(currentY - origin, height, locked));
   };
   const schedule = () => { if (!pending) { pending = true; requestAnimationFrame(update); } };
+  const measure = () => { geometryDirty = true; schedule(); };
+  shell.addEventListener('transitionend', event => {
+    if (event.target === shell && event.propertyName === 'transform') header.classList.remove('rgah-entering');
+  });
   const close = (panel, focus = false) => { panel.open = false; if (focus) panel.querySelector('summary')?.focus(); };
   panels.forEach(panel => {
     const summary = panel.querySelector('summary');
@@ -70,8 +92,9 @@
   });
   document.addEventListener('focusin', event => { panels.filter(panel => panel.open && !panel.contains(event.target)).forEach(panel => close(panel)); schedule(); });
   window.addEventListener('scroll', schedule, {passive:true});
-  window.addEventListener('resize', schedule, {passive:true});
-  window.addEventListener('pageshow', schedule);
-  window.visualViewport?.addEventListener('resize', schedule, {passive:true});
+  window.addEventListener('resize', measure, {passive:true});
+  window.addEventListener('pageshow', measure);
+  window.visualViewport?.addEventListener('resize', measure, {passive:true});
+  if ('ResizeObserver' in window) new ResizeObserver(measure).observe(header);
   update();
 })();

@@ -1,0 +1,138 @@
+{
+  "runtime_commit": "509b048c97defcc057c0983971739af5309962af",
+  "version": "1.0.8",
+  "site": "https://rg-redline.com",
+  "plugin_modified": "2026-12-02T03:26:23Z",
+  "zip": {
+    "bytes": 582400,
+    "sha256": "6ea5708c65a4361cee2756808cd0ec31bcd37b76fffcd61d71f6a919588c4742",
+    "git_blob": "189327e92c1cd8148cb996602c5c2cb2bf171362"
+  },
+  "policies": [
+    {
+      "id": 21,
+      "title": "Terms and Conditions",
+      "hash": "1732e595c48d2c29baef9598419dbc2b2d31f7d84e182ed0c53f690352e7939d",
+      "bytes": 115130,
+      "modified": "2026-12-02T08:56:51"
+    },
+    {
+      "id": 3,
+      "title": "Privacy Policy",
+      "hash": "c2727efee002b252d665c3831e7099acea97139ce24fa4d07ec664e46806d652",
+      "bytes": 164163,
+      "modified": "2026-12-02T08:56:54"
+    },
+    {
+      "id": 28,
+      "title": "Shipping Policy",
+      "hash": "260f7262d0a884400559b8995339f8a6cf0b7416b6cde2c2243910487870b321",
+      "bytes": 161288,
+      "modified": "2026-12-02T08:56:57"
+    },
+    {
+      "id": 9,
+      "title": "Returns and Refunds",
+      "hash": "aa48516ac6ae62a40787bff84c1a0c71190d043737273b74aca6947d1c90c4ca",
+      "bytes": 137379,
+      "modified": "2026-12-02T08:57:00"
+    }
+  ],
+  "other_pages": [
+    {
+      "id": 14,
+      "hash": "a273873c41ff0dc0ce8890ad21a8a56530e6d40299116a3f35dec0205a7282e5",
+      "modified": "2026-11-29T19:28:33"
+    },
+    {
+      "id": 19,
+      "hash": "4ac14c939c0437d353c8fc2fa095e95f36ab9757e375a4309e4d3c88c19dd96f",
+      "modified": "2026-11-29T19:28:39"
+    },
+    {
+      "id": 8,
+      "hash": "91793c7142ce612ecaf0f78a8f87474898a2cd22ca75bd44a7cf04a684f12200",
+      "modified": "2026-11-27T19:43:57"
+    },
+    {
+      "id": 6,
+      "hash": "eb5aa8dff8888e9386eb2e6216c3b69d67e8214904b6a4da8e9599fd3ffa0a82",
+      "modified": "2026-11-28T02:35:52"
+    },
+    {
+      "id": 7,
+      "hash": "5beaa3e7a0b206e553928e70dbb82b0d03aea5d0ef911d06e496a106eb4bcf62",
+      "modified": "2026-11-27T19:43:57"
+    }
+  ],
+  "checks": {
+    "php_assertions": 44,
+    "sticky_tests": 7,
+    "dom_runtime_cases": 11,
+    "stability_regressions": 12,
+    "public_routes": 13,
+    "served_asset_hashes": 7,
+    "exact_saved_policies": 4,
+    "desktop_policies": [
+      "Terms",
+      "Privacy",
+      "Shipping",
+      "Returns"
+    ],
+    "phone_375px_policies": [
+      "Terms",
+      "Privacy",
+      "Shipping",
+      "Returns"
+    ],
+    "responsive_widths": [
+      320,
+      375,
+      390,
+      430,
+      768,
+      1024
+    ],
+    "overflow": false,
+    "logo_center_delta_px": 0,
+    "pinned_top_phone": 8,
+    "pinned_top_desktop": 10,
+    "natural_top_phone": 16,
+    "natural_top_desktop": 24,
+    "terms_anchor_top": 111.59375,
+    "returns_anchor_top": 112.15625,
+    "header_bottom_desktop": 98,
+    "real_back_forward_terms_returns": true,
+    "terms_search_one_none_clear": true,
+    "native_empty_cart_close": true,
+    "short_viewport_menu_and_focus": true,
+    "offscreen_animations_suspended": true,
+    "visible_animation_design_retained": true,
+    "legacy_blur_masks_computed": "none",
+    "site_runtime_errors_observed": 0
+  },
+  "qa": {
+    "id": 72,
+    "never_published": true,
+    "status": "trash",
+    "guarded_hash": "7c3246e3cb05ef4b7edff7c2abaafbd468405c515a1f4305f585fc8426b9e372"
+  },
+  "health": {
+    "good": 20,
+    "recommended": 5,
+    "critical": 0
+  },
+  "php_log": {
+    "bytes": 1601,
+    "modified": "2026-12-01T17:40:17Z",
+    "old_entries": 3,
+    "new_entries": 0
+  },
+  "caches": "Native WooCommerce cache purge; no CDN/object/minified purge",
+  "limits": [
+    "DOM-operation counts are not real-device frame timing",
+    "Physical iPhone Safari unavailable",
+    "No populated purchase/payment/password flow test"
+  ],
+  "rollback": "Reinstall exact1.0.7 ZIP; restore only policy content from before/ after fresh read guards, no database restore"
+}

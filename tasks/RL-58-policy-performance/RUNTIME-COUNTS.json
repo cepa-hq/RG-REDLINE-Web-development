@@ -1,0 +1,63 @@
+{
+  "method": "120 scroll events over12px, after initial layout/entry; jsdom API counts only",
+  "header": {
+    "before": {
+      "layout_queries": 360,
+      "dom_mutations": 0
+    },
+    "after": {
+      "layout_queries": 0,
+      "dom_mutations": 0
+    }
+  },
+  "policies": [
+    {
+      "id": 21,
+      "variant": "before",
+      "layout_queries": 120,
+      "dom_mutations": 598
+    },
+    {
+      "id": 21,
+      "variant": "after",
+      "layout_queries": 0,
+      "dom_mutations": 238
+    },
+    {
+      "id": 3,
+      "variant": "before",
+      "layout_queries": 120,
+      "dom_mutations": 598
+    },
+    {
+      "id": 3,
+      "variant": "after",
+      "layout_queries": 0,
+      "dom_mutations": 238
+    },
+    {
+      "id": 28,
+      "variant": "before",
+      "layout_queries": 120,
+      "dom_mutations": 359
+    },
+    {
+      "id": 28,
+      "variant": "after",
+      "layout_queries": 0,
+      "dom_mutations": 119
+    },
+    {
+      "id": 9,
+      "variant": "before",
+      "layout_queries": 120,
+      "dom_mutations": 0
+    },
+    {
+      "id": 9,
+      "variant": "after",
+      "layout_queries": 0,
+      "dom_mutations": 0
+    }
+  ]
+}
