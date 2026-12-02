@@ -32,25 +32,19 @@
   const shell = header.querySelector('.rgah-float-shell');
   if (!shell) return;
   const panels = [...header.querySelectorAll('.rgah-popover')];
-  // Geometry changes on layout/viewport changes, never on ordinary scroll frames.
-  // The same capsule stays fixed throughout; only its transform follows the top.
+  // The browser scrolls the original slot naturally, then owns its sticky position.
+  // JavaScript changes phases only; it never tries to reproduce document movement.
   let pending = false, geometryDirty = true, currentY = 0;
-  let height = 130, inset = 24, pinned = 10, origin = 0, lastView = 0, lastShift = null, wasVisible = false;
-  const shift = state => {
-    const value = !state.active ? origin + inset - pinned - currentY :
-      state.visible ? Math.max(0, origin + inset - pinned - currentY) : -height - pinned - 24;
-    const rounded = Math.round(value * 100) / 100;
-    if (rounded !== lastShift) { lastShift = rounded; shell.style.setProperty('--rgah-shift', `${rounded}px`); }
-  };
+  let height = 130, origin = 0, lastView = 0, wasVisible = false, docked = false;
   const engine = createSticky({paint(state) {
     if (state.visible && !wasVisible) header.classList.add('rgah-entering');
     wasVisible = state.visible;
+    docked = state.active;
     header.classList.toggle('rgah-docked', state.active);
     header.classList.toggle('rgah-visible', state.visible);
     const label = !state.active ? 'natural' : state.visible ? 'visible' : state.waiting ? 'waiting' : 'hidden';
     if (header.dataset.rgahState !== label) header.dataset.rgahState = label;
     shell.inert = state.active && !state.visible;
-    shift(state);
   }});
   const update = () => {
     pending = false;
@@ -58,16 +52,14 @@
     let viewportHeight = lastView;
     if (geometryDirty) {
       geometryDirty = false;
-      const style = getComputedStyle(header);
       height = header.offsetHeight;
-      inset = parseFloat(style.getPropertyValue('--rgah-inset')) || 24;
-      pinned = parseFloat(style.getPropertyValue('--rgah-pinned')) || 10;
-      origin = header.getBoundingClientRect().top + currentY;
+      // A sticky rect is viewport-relative, so retain the natural origin while docked.
+      if (!docked) origin = header.getBoundingClientRect().top + currentY;
       viewportHeight = Math.round(window.visualViewport?.height || window.innerHeight);
     }
     const locked = panels.some(panel => panel.open) || header.contains(document.activeElement);
     if (viewportHeight !== lastView) { lastView = viewportHeight; header.style.setProperty('--rgah-view', `${lastView}px`); }
-    shift(engine.update(currentY - origin, height, locked));
+    engine.update(currentY - origin, height, locked);
   };
   const schedule = () => { if (!pending) { pending = true; requestAnimationFrame(update); } };
   const measure = () => { geometryDirty = true; schedule(); };
