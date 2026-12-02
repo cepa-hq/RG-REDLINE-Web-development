@@ -1,0 +1,17 @@
+{
+  "version": "1.0.7",
+  "target": "https://rg-redline.com",
+  "zip": "rg-redline-aperture-header-1.0.7.zip",
+  "bytes": 582088,
+  "sha256": "f5cbc404bb091ec37d3a30b5b9e920368fa83ece82b0a3b65e4b292ac6750c7c",
+  "files": {
+    "rg-redline-aperture-header/assets/exo2.woff": "7db49bf2b7df2de93660fe123bca2e4ead92dc89d0708e54306f3d4b29dbaaab",
+    "rg-redline-aperture-header/assets/header.css": "cf99cca36fe95da805267a815b0f5fa9876b5a8ea454024ad2cf6619718c4468",
+    "rg-redline-aperture-header/assets/header.js": "9b6086f8d9c3d584bf51d0b79a6bb8d0fdaf189b62bffb5fb09c458048c00f33",
+    "rg-redline-aperture-header/assets/redline-amber.svg": "7d0a3e964978f4aa8a80707d53fa8252d86b69e7064fcbe6354954cd39f6ef8c",
+    "rg-redline-aperture-header/assets/redline-cyan.svg": "8a3a26bdddf65623b64c1846c5650b9f7df6b8f770581c97f0a17355c34beff9",
+    "rg-redline-aperture-header/assets/redline-green.svg": "30ae06d1db121fb1cd8dd1274c1482521e1f5929071133b4368b0122f6ed6f10",
+    "rg-redline-aperture-header/assets/redline-red.svg": "36e154ec96e625bd8e448263e0a796486b4efa9464ae6002bdf9843733df4a6d",
+    "rg-redline-aperture-header/rg-redline-aperture-header.php": "5914193883e886861316a0196b55483bf18b6f7522902b47dbc63cf30183251d"
+  }
+}

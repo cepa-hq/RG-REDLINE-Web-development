@@ -1,38 +1,21 @@
 (() => {
   'use strict';
   // Independent state machine: one cancellable delay, no animation clocks or clones.
-  function createSticky({paint, setTimer = setTimeout, clearTimer = clearTimeout, delay = 180}) {
-    let active = false, visible = false, first = false, timer = null;
-    let previous = 0, direction = 0, travel = 0;
+  function createSticky({paint, setTimer = setTimeout, clearTimer = clearTimeout, delay = 260}) {
+    let active = false, visible = false, timer = null;
     const cancel = () => { if (timer !== null) clearTimer(timer); timer = null; };
     const emit = () => paint({active, visible, waiting: timer !== null});
-    const reveal = () => {
-      if (visible || timer !== null) return;
-      timer = setTimer(() => { timer = null; if (!active) return; first = false; visible = true; travel = 0; emit(); }, delay);
-    };
     return {
       update(y, height, locked = false) {
         y = Math.max(0, y);
-        if (y <= 2) { cancel(); active = visible = first = false; travel = 0; direction = 0; previous = y; emit(); return; }
-        if (!active) {
-          if (y > height + 8) {
-            active = true; previous = y;
-            // Focus/keyboard auto-scroll must never make a live field inert.
-            if (locked) { first = false; visible = true; }
-            else { first = true; reveal(); }
-          }
-          emit(); return;
+        if (y <= 2) { cancel(); active = visible = false; emit(); return; }
+        if (!active && y > height + 8) {
+          active = true;
+          if (!locked) timer = setTimer(() => { timer = null; if (active) { visible = true; emit(); } }, delay);
         }
-        if (locked || y < height + 8) { cancel(); first = false; visible = true; previous = y; travel = 0; emit(); return; }
-        const delta = y - previous;
-        const nextDirection = Math.sign(delta);
-        if (nextDirection && nextDirection !== direction) { direction = nextDirection; travel = 0; }
-        travel += Math.abs(delta); previous = y;
-        if (travel >= 16) {
-          if (direction > 0 && !first) { cancel(); visible = false; }
-          else if (direction < 0) reveal();
-          travel = 0;
-        }
+        // Once returned, stay pinned through every later scroll direction.
+        // Keyboard/menu auto-scroll bypasses the decorative entrance delay.
+        if (active && (locked || y < height + 8)) { cancel(); visible = true; }
         emit();
       },
       destroy() { cancel(); },
@@ -59,10 +42,10 @@
     const inset = parseFloat(style.getPropertyValue('--rgah-inset')) || 24;
     const pinned = parseFloat(style.getPropertyValue('--rgah-pinned')) || 10;
     currentY = Math.max(0, window.scrollY);
-    const lift = Math.max(0, Math.min(currentY, height) + pinned - inset);
+    const naturalTop = Math.max(pinned, header.getBoundingClientRect().top + inset);
     const viewportHeight = window.visualViewport?.height || window.innerHeight;
     const locked = panels.some(panel => panel.open) || header.contains(document.activeElement);
-    header.style.setProperty('--rgah-lift', `${lift}px`);
+    header.style.setProperty('--rgah-natural-top', `${naturalTop}px`);
     header.style.setProperty('--rgah-view', `${viewportHeight}px`);
     header.classList.toggle('rgah-top-follow', currentY < height + 8);
     header.classList.toggle('rgah-focus-lock', locked);
