@@ -1,0 +1,192 @@
+{
+  "version": "1.0.10",
+  "runtime_commit": "05db72363fbe3b10c326fd89e7a8c19515cbfa26",
+  "site": "https://rg-redline.com",
+  "zip": {
+    "bytes": 582471,
+    "sha256": "e16f6406ab549d284f5535d25f518ad8e5cb2ed442250c685640c7bcd7ccdfca",
+    "git_blob": "adfc0f39d5d507fe124b243493bef9a4de20b1cb"
+  },
+  "release_history": {
+    "rejected_version": "1.0.9",
+    "reason": "Native CSS sticky was trapped by actual Home html/body overflow:hidden auto; About/private candidate did not reveal this",
+    "rollback": "Exact1.0.8 restored successfully before final correction",
+    "final_design": "Native initial flow, viewport-fixed return only after fully offscreen; no global overflow changes"
+  },
+  "checks": {
+    "php_assertions": 44,
+    "sticky_cases": 7,
+    "departure_cases": 5,
+    "guard_regressions": 12,
+    "syntax": true,
+    "assembled_guard": true,
+    "initial_dom_mutations": {
+      "events": 100,
+      "before": 100,
+      "after": 0,
+      "layout_reads": 0,
+      "method": "jsdom DOM-operation regression, not FPS profiling"
+    },
+    "private_overflow_widths": [
+      320,
+      375,
+      390,
+      430,
+      768,
+      1024
+    ],
+    "private_initial_coordinate_error_px": 0,
+    "live_phone_initial_routes": [
+      "Home",
+      "About",
+      "Terms",
+      "Privacy",
+      "Shipping",
+      "Returns",
+      "Account"
+    ],
+    "live_phone_initial": {
+      "width": 375,
+      "y": 12,
+      "top": 4,
+      "error_px": 0
+    },
+    "live_phone_pinned_routes": [
+      "Home",
+      "Terms",
+      "Privacy",
+      "Shipping",
+      "Returns",
+      "Account"
+    ],
+    "live_phone_pinned_top": 8,
+    "live_desktop_initial_routes": [
+      "Home",
+      "About",
+      "Access preview"
+    ],
+    "live_desktop_initial": {
+      "width": 1348,
+      "y": 19,
+      "top": 5,
+      "error_px": 0
+    },
+    "live_desktop_pinned_routes": [
+      "Home",
+      "About"
+    ],
+    "live_desktop_pinned_top": 10,
+    "access_preview_limit": "Short desktop page has56px scroll room; full departure/return threshold is not reached",
+    "responsive_live_returns_widths": [
+      320,
+      375,
+      390,
+      430,
+      768,
+      1024
+    ],
+    "logo_center_delta_px": 0,
+    "horizontal_overflow": false,
+    "short_viewport": {
+      "height": 480,
+      "menu_bottom": 461,
+      "input_focus_retained": true,
+      "inert": false
+    },
+    "native_cart_open_close": true,
+    "desktop_search_escape": true,
+    "returns_anchor": {
+      "id": "returns-6",
+      "top": 112.15625,
+      "header_bottom": 98,
+      "back_forward": true
+    },
+    "repeat_top_reset": {
+      "desktop": 24,
+      "phone": 16
+    },
+    "bottom_strip_present": false,
+    "anonymous_routes": 13,
+    "exact_served_assets": 7,
+    "site_runtime_errors_observed": 0
+  },
+  "health_after_final_update": {
+    "good": 20,
+    "recommended": 5,
+    "critical": 0
+  },
+  "php_log_after_final_update": {
+    "bytes": 1601,
+    "modified": "2026-12-01T17:40:17Z",
+    "old_entries": 3,
+    "new_entries": 0
+  },
+  "original_pages": [
+    {
+      "id": 14,
+      "hash": "a273873c41ff0dc0ce8890ad21a8a56530e6d40299116a3f35dec0205a7282e5",
+      "modified": "2026-11-29T19:28:33",
+      "unchanged": true
+    },
+    {
+      "id": 19,
+      "hash": "4ac14c939c0437d353c8fc2fa095e95f36ab9757e375a4309e4d3c88c19dd96f",
+      "modified": "2026-11-29T19:28:39",
+      "unchanged": true
+    },
+    {
+      "id": 21,
+      "hash": "1732e595c48d2c29baef9598419dbc2b2d31f7d84e182ed0c53f690352e7939d",
+      "modified": "2026-12-02T08:56:51",
+      "unchanged": true
+    },
+    {
+      "id": 3,
+      "hash": "c2727efee002b252d665c3831e7099acea97139ce24fa4d07ec664e46806d652",
+      "modified": "2026-12-02T08:56:54",
+      "unchanged": true
+    },
+    {
+      "id": 28,
+      "hash": "260f7262d0a884400559b8995339f8a6cf0b7416b6cde2c2243910487870b321",
+      "modified": "2026-12-02T08:56:57",
+      "unchanged": true
+    },
+    {
+      "id": 9,
+      "hash": "aa48516ac6ae62a40787bff84c1a0c71190d043737273b74aca6947d1c90c4ca",
+      "modified": "2026-12-02T08:57:00",
+      "unchanged": true
+    },
+    {
+      "id": 8,
+      "hash": "91793c7142ce612ecaf0f78a8f87474898a2cd22ca75bd44a7cf04a684f12200",
+      "modified": "2026-11-27T19:43:57",
+      "unchanged": true
+    },
+    {
+      "id": 6,
+      "hash": "eb5aa8dff8888e9386eb2e6216c3b69d67e8214904b6a4da8e9599fd3ffa0a82",
+      "modified": "2026-11-28T02:35:52",
+      "unchanged": true
+    },
+    {
+      "id": 7,
+      "hash": "5beaa3e7a0b206e553928e70dbb82b0d03aea5d0ef911d06e496a106eb4bcf62",
+      "modified": "2026-11-27T19:43:57",
+      "unchanged": true
+    }
+  ],
+  "qa": {
+    "id": 80,
+    "status": "trash",
+    "never_published": true,
+    "guarded_hash": "02d96c5f977e1129c205a45cf9d576450b994851918682a2887f6cee161f52d6"
+  },
+  "limits": [
+    "Physical iPhone Safari unavailable",
+    "Responsive frames are not physical device tests",
+    "No actual phone software-keyboard or populated purchase/payment/password tests"
+  ],
+  "rollback": "Reinstall exact1.0.8 ZIP only; no database restore"
+}
