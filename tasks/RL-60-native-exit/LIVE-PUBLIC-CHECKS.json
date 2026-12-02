@@ -1,0 +1,204 @@
+{
+  "pages": [
+    {
+      "route": "/",
+      "status": 200,
+      "final_url": "https://rg-redline.com/",
+      "headers": 1,
+      "theme": "red",
+      "expected": "red",
+      "logo_asset": true,
+      "version": true,
+      "cart_link": true,
+      "native_cart": false
+    },
+    {
+      "route": "/about/",
+      "status": 200,
+      "final_url": "https://rg-redline.com/about/",
+      "headers": 1,
+      "theme": "red",
+      "expected": "red",
+      "logo_asset": true,
+      "version": true,
+      "cart_link": true,
+      "native_cart": false
+    },
+    {
+      "route": "/terms-and-conditions/",
+      "status": 200,
+      "final_url": "https://rg-redline.com/terms-and-conditions/",
+      "headers": 1,
+      "theme": "green",
+      "expected": "green",
+      "logo_asset": true,
+      "version": true,
+      "cart_link": true,
+      "native_cart": false
+    },
+    {
+      "route": "/privacy-policy/",
+      "status": 200,
+      "final_url": "https://rg-redline.com/privacy-policy/",
+      "headers": 1,
+      "theme": "green",
+      "expected": "green",
+      "logo_asset": true,
+      "version": true,
+      "cart_link": true,
+      "native_cart": false
+    },
+    {
+      "route": "/shipping-policy/",
+      "status": 200,
+      "final_url": "https://rg-redline.com/shipping-policy/",
+      "headers": 1,
+      "theme": "green",
+      "expected": "green",
+      "logo_asset": true,
+      "version": true,
+      "cart_link": true,
+      "native_cart": false
+    },
+    {
+      "route": "/returns-and-refunds/",
+      "status": 200,
+      "final_url": "https://rg-redline.com/returns-and-refunds/",
+      "headers": 1,
+      "theme": "green",
+      "expected": "green",
+      "logo_asset": true,
+      "version": true,
+      "cart_link": true,
+      "native_cart": false
+    },
+    {
+      "route": "/access/",
+      "status": 200,
+      "final_url": "https://rg-redline.com/access/",
+      "headers": 1,
+      "theme": "cyan",
+      "expected": "cyan",
+      "logo_asset": true,
+      "version": true,
+      "cart_link": true,
+      "native_cart": false
+    },
+    {
+      "route": "/access/register/",
+      "status": 200,
+      "final_url": "https://rg-redline.com/access/register/",
+      "headers": 1,
+      "theme": "cyan",
+      "expected": "cyan",
+      "logo_asset": true,
+      "version": true,
+      "cart_link": true,
+      "native_cart": false
+    },
+    {
+      "route": "/access/recover/",
+      "status": 200,
+      "final_url": "https://rg-redline.com/access/recover/",
+      "headers": 1,
+      "theme": "cyan",
+      "expected": "cyan",
+      "logo_asset": true,
+      "version": true,
+      "cart_link": true,
+      "native_cart": false
+    },
+    {
+      "route": "/my-account/wishlist/",
+      "status": 200,
+      "final_url": "https://rg-redline.com/access/?redirect_to=https://rg-redline.com/my-account/wishlist/",
+      "headers": 1,
+      "theme": "cyan",
+      "expected": "cyan",
+      "logo_asset": true,
+      "version": true,
+      "cart_link": true,
+      "native_cart": false
+    },
+    {
+      "route": "/shop/",
+      "status": 200,
+      "final_url": "https://rg-redline.com/shop/",
+      "headers": 1,
+      "theme": "cyan",
+      "expected": "cyan",
+      "logo_asset": true,
+      "version": true,
+      "cart_link": true,
+      "native_cart": false
+    },
+    {
+      "route": "/cart/",
+      "status": 200,
+      "final_url": "https://rg-redline.com/cart/",
+      "headers": 1,
+      "theme": "cyan",
+      "expected": "cyan",
+      "logo_asset": true,
+      "version": true,
+      "cart_link": true,
+      "native_cart": false
+    },
+    {
+      "route": "/?s=shipping",
+      "status": 200,
+      "final_url": "https://rg-redline.com/?s=shipping",
+      "headers": 1,
+      "theme": "cyan",
+      "expected": "cyan",
+      "logo_asset": true,
+      "version": true,
+      "cart_link": true,
+      "native_cart": false
+    }
+  ],
+  "assets": [
+    {
+      "file": "rg-redline-aperture-header/assets/exo2.woff",
+      "status": 200,
+      "bytes": 38580,
+      "matches": true
+    },
+    {
+      "file": "rg-redline-aperture-header/assets/header.css",
+      "status": 200,
+      "bytes": 8795,
+      "matches": true
+    },
+    {
+      "file": "rg-redline-aperture-header/assets/header.js",
+      "status": 200,
+      "bytes": 5442,
+      "matches": true
+    },
+    {
+      "file": "rg-redline-aperture-header/assets/redline-amber.svg",
+      "status": 200,
+      "bytes": 212999,
+      "matches": true
+    },
+    {
+      "file": "rg-redline-aperture-header/assets/redline-cyan.svg",
+      "status": 200,
+      "bytes": 210944,
+      "matches": true
+    },
+    {
+      "file": "rg-redline-aperture-header/assets/redline-green.svg",
+      "status": 200,
+      "bytes": 212803,
+      "matches": true
+    },
+    {
+      "file": "rg-redline-aperture-header/assets/redline-red.svg",
+      "status": 200,
+      "bytes": 211361,
+      "matches": true
+    }
+  ]
+}
