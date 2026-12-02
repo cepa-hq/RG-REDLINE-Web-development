@@ -28,7 +28,7 @@ function fixture(html,js){
 }
 const evidence={method:'120 scroll events over12px, after initial layout/entry; jsdom API counts only',header:{},policies:[]};
 for(const variant of ['before','after'])test(`${variant}: header steady-scroll operation counts`,()=>{
- const assembled=read(path.join(repo,'tasks/RL-56-sticky-fix/assembled.html'));
+ const assembled=read(path.join(task,'assembled.html'));
  const code=read(variant==='before'?path.join(task,'before/header.js'):path.join(repo,'rg-redline-aperture-header/assets/header.js'));
  const f=fixture(assembled,code);f.scroll(2000);f.timers();f.reset();for(let n=0;n<120;n++)f.scroll(2000+n/10);
  const counts=f.metrics();evidence.header[variant]=counts;
