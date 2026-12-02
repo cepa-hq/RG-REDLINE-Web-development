@@ -1,0 +1,38 @@
+[
+  {
+    "id": 21,
+    "name": "terms",
+    "before_bytes": 166829,
+    "after_bytes": 115130,
+    "before_sha256": "a17d2d826a2f3cf4b6350758c3a62d586795e673e20d17ff4baf09a29e648aff",
+    "after_sha256": "1732e595c48d2c29baef9598419dbc2b2d31f7d84e182ed0c53f690352e7939d",
+    "visible_markup_identical": true
+  },
+  {
+    "id": 3,
+    "name": "privacy",
+    "before_bytes": 215462,
+    "after_bytes": 164163,
+    "before_sha256": "ec3f776a96b4f762b5a92c1e91c42fa9b99008edee1a094b8bfcdbefacad3ec0",
+    "after_sha256": "c2727efee002b252d665c3831e7099acea97139ce24fa4d07ec664e46806d652",
+    "visible_markup_identical": true
+  },
+  {
+    "id": 28,
+    "name": "shipping",
+    "before_bytes": 212592,
+    "after_bytes": 161288,
+    "before_sha256": "ffa1d1fa2d9c67deae573f3af3686f330d22606ee6bd44596fb8c5788bb22f5d",
+    "after_sha256": "260f7262d0a884400559b8995339f8a6cf0b7416b6cde2c2243910487870b321",
+    "visible_markup_identical": true
+  },
+  {
+    "id": 9,
+    "name": "returns",
+    "before_bytes": 189666,
+    "after_bytes": 137379,
+    "before_sha256": "622b0fce9fb68a6fce03a384a529ac3f2bba9810f6aa03e87f11ff3beb63e996",
+    "after_sha256": "aa48516ac6ae62a40787bff84c1a0c71190d043737273b74aca6947d1c90c4ca",
+    "visible_markup_identical": true
+  }
+]
